@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28",
- "titre": "Le point du matin · samedi 28 novembre",
- "maj": "28/11/2026 à 7 h 41",
+ "date": "2026-11-29",
+ "titre": "Le point du matin · dimanche 29 novembre",
+ "maj": "29/11/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -11,67 +11,67 @@
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,52 €",
-   "variation": 0.58,
-   "note": "Ouverture du 27/11 · 9 h 06"
+   "valeur": "15,62 €",
+   "variation": 1.23,
+   "note": "Clôture du 27/11"
   }
  ],
  "actus": [
   {
-   "tag": "Taux",
-   "titre": "S&P maintient la note A+ de la France, perspective négative",
-   "resume": "Vendredi soir, S&P a conservé la note A+ de la dette française mais a abaissé sa perspective de stable à négative, évoquant un déficit difficile à réduire, une croissance faible et un contexte politique polarisé. Fitch et Moody's ont déjà une perspective négative.",
-   "impact": "Une dégradation devient possible dans les prochains mois : les taux longs, et donc le coût du crédit immobilier, pourraient rester sous pression ; à garder en tête lors des simulations.",
-   "source": "Boursorama (AFP)",
-   "url": "https://www.boursorama.com/bourse/actualites/dette-s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-af56fb175f680c54051c9a57983e65f9"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Le CAC 40 gagne 0,58 % vendredi et près de 3 % sur la semaine",
-   "resume": "La Bourse de Paris a clôturé vendredi à 8 156,09 points, soutenue par les valeurs liées à l'intelligence artificielle (Soitec, STMicroelectronics) et par Thales. Sur la semaine, l'indice progresse de 2,88 % après une semaine précédente très négative.",
-   "impact": "Le marché reprend une partie de ses pertes récentes : l'occasion de rappeler aux clients investis que la volatilité de court terme ne doit pas guider seule leurs décisions.",
-   "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : les taux moyens approchent 3,9 % sur 25 ans",
-   "resume": "Selon Meilleurtaux, les taux moyens attendus en décembre sont de 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, hors assurance. Les meilleurs dossiers obtiennent encore autour de 3,40 % à 3,55 %.",
-   "impact": "La hausse réduit la capacité d'emprunt : il faut désormais environ 3 590 € de revenus mensuels pour emprunter 240 000 € sur 25 ans, contre 3 400 € en janvier.",
-   "source": "Meilleurtaux",
-   "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-novembre/credit-immobilier-les-taux-continuent-de-grimper-fin-2026.html"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole Île-de-France relève encore ses barèmes immobiliers",
-   "resume": "La caisse régionale a augmenté ses grilles de 0,20 point le 24 novembre, après une hausse identique fin octobre, tandis que le Crédit Agricole Nord de France a baissé les siennes le 23 novembre. La Caisse d'Épargne Île-de-France annonce aussi +0,20 point au 1er décembre.",
-   "impact": "Les conditions varient d'une caisse régionale à l'autre : bien vérifier la grille en vigueur localement avant de communiquer un taux à un client.",
-   "source": "Meilleurtaux",
-   "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-novembre/credit-immobilier-les-taux-continuent-de-grimper-fin-2026.html"
-  },
-  {
-   "tag": "Politique",
-   "titre": "PIB : la France recule de 0,2 % au troisième trimestre",
-   "resume": "L'Insee a révisé vendredi la baisse du PIB du troisième trimestre à -0,2 %, contre -0,1 % en première estimation ; l'acquis de croissance pour 2026 n'est que de 0,1 %. Le taux d'épargne des ménages reste élevé, à 17,4 %, et le chômage atteint 8,2 %.",
-   "impact": "Un contexte économique fragile peut rendre les clients plus prudents : soigner l'analyse de la stabilité des revenus dans les dossiers de crédit et l'épargne de précaution.",
-   "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/pib-recul-0-2-recession-epargne-credit"
+   "tag": "Réglementation",
+   "titre": "Assurance-vie : le Sénat vote un abattement réduit à 100 000 €",
+   "resume": "Le 25 novembre, les sénateurs ont adopté, contre l'avis du gouvernement, un amendement au budget 2027 qui abaisserait l'abattement successoral de 152 500 € à 100 000 € par bénéficiaire, pour les primes versées à partir de 2027. Ce n'est qu'une première lecture : la commission mixte paritaire est prévue le 9 décembre.",
+   "impact": "Des clients vont poser la question : rien n'est définitif, il faut rester factuel et ne pas pousser à des versements précipités avant le 31 décembre sans analyse de leur situation.",
+   "source": "JeChange",
+   "url": "https://www.jechange.fr/banques/news/assurance-vie-abattement-152500-100000-euros-senat-sauf-argent-verse-31-decembre"
   },
   {
    "tag": "Réglementation",
-   "titre": "Livret A : plafond relevé au 1er février 2027, montant pas encore fixé",
-   "resume": "Le gouvernement a annoncé un relèvement du plafond du Livret A, aujourd'hui de 22 950 €, à un niveau compris entre 25 000 et 30 000 € au 1er février 2027. Le montant exact doit être arrêté après concertation, avec des chiffres attendus en janvier.",
-   "impact": "Les clients au plafond pourront verser davantage, mais il faut attendre le texte officiel avant d'annoncer un montant précis.",
-   "source": "Meilleurtaux Placement",
-   "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-novembre/livret-a-plafond-releve-entre-25000-30-000eur-1er-fevrier-2027-ce-qui-est-acte.html"
+   "titre": "Dispense de prélèvement sur les intérêts 2027 : dernier délai lundi",
+   "resume": "Les clients dont le revenu fiscal de référence 2025 est inférieur à 25 000 € (personne seule) ou 50 000 € (couple) doivent faire parvenir leur demande de dispense à leur banque au plus tard le 30 novembre. La demande est à renouveler chaque année.",
+   "impact": "Point à rappeler dès lundi aux clients modestes détenteurs de PEL, CEL ou livrets fiscalisés : sans dispense, l'acompte d'impôt sera prélevé en 2027 avant régularisation.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/impot/actualites/111321/vous-avez-un-pel-ou-un-livret-un-courrier-a-votre-banque-ici-la-fin-novembre-peut-vous-eviter-impot-2027"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Dette française : le vice-président de la BCE écarte un scénario grec",
+   "resume": "Boris Vujčić juge la situation de la France sans comparaison avec la Grèce de 2010, citant une dette plus faible et un marché obligataire plus liquide. Il estime que les réponses doivent venir de mesures budgétaires, alors que S&P vient de passer la perspective de la note française à négative.",
+   "impact": "Un message rassurant face aux inquiétudes de clients sur leur épargne, sans effacer la pression qui reste sur les taux longs et donc sur le crédit immobilier.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111474/dette-francaise-le-numero-2-de-la-bce-ecarte-un-scenario-a-la-grecque"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "Le CAC 40 finit la semaine à 8 156 points, l'OAT à 4,70 %",
+   "resume": "Vendredi, l'indice parisien a gagné 0,58 % et 2,88 % sur la semaine, porté notamment par STMicroelectronics. Le rendement de l'OAT à 10 ans s'est détendu à 4,70 %, contre 3,26 % pour le Bund allemand.",
+   "impact": "L'écart de taux avec l'Allemagne reste élevé : un repère utile pour expliquer aux clients pourquoi les barèmes de crédit restent hauts malgré le rebond boursier.",
+   "source": "Boursorama (AFP)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda"
   },
   {
    "tag": "Politique",
-   "titre": "Taxe foncière 2027 : une hausse d'au moins 3,2 % se dessine",
-   "resume": "La revalorisation des bases locatives, calculée sur l'indice des prix de novembre publié par l'Insee, devrait atteindre au moins 3,2 % en 2027, hors décisions des communes sur leurs taux. Le chiffre n'est pas encore définitif.",
-   "impact": "Les clients propriétaires peuvent anticiper une charge plus lourde : utile pour ajuster le budget ou le reste à vivre dans une étude de financement.",
-   "source": "MoneyVox",
-   "url": "https://moneyvox.fr/votre-argent/actualites/111469/nouveaux-taux-immobiliers-cheque-energie-a-la-retraite-et-taxe-fonciere-les-3-infos-du-vendredi-27-novembre-2026"
+   "titre": "Ce qui change au 1er décembre : Smic, gaz, échéances d'épargne",
+   "resume": "Le Smic horaire brut passe à 12,51 € (+1,6 %) et le prix repère du gaz augmente de 5,8 % au 1er décembre. Le Livret A et le LDDS restent à 1,7 % jusqu'au 31 janvier 2027, et les versements PER déductibles pour 2026 doivent être faits avant le 31 décembre.",
+   "impact": "Décembre est le mois des versements PER de fin d'année : à anticiper avec les clients imposés concernés, en tenant compte de leur plafond de déduction.",
+   "source": "La Centrale des SCPI",
+   "url": "https://www.centraledesscpi.com/article/ce-qui-change-1er-decembre-2026-argent"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Caisse d'Epargne Normandie augmente plusieurs tarifs au 1er décembre",
+   "resume": "La tenue de compte passe de 19 € à 19,40 € par an et la carte Visa à autorisation systématique de 42 € à 49,30 €. L'assurance des moyens de paiement baisse en revanche à 25,80 €.",
+   "impact": "Les hausses de frais chez la concurrence peuvent amener des clients à comparer : l'occasion de présenter clairement la grille de sa propre caisse régionale.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/110903/caisse-epargne-normandie-voici-les-hausses-de-tarifs-prevues-en-decembre-2026"
+  },
+  {
+   "tag": "Taux",
+   "titre": "BCE : une hausse des taux en décembre reste sur la table",
+   "resume": "Le président de la Bundesbank, Joachim Nagel, a jugé une hausse des taux directeurs en décembre très probablement nécessaire, l'inflation de la zone euro restant élevée. La BCE a maintenu son taux de dépôt à 2,5 % fin octobre, après deux hausses en 2026.",
+   "impact": "Une nouvelle hausse renchérirait encore le crédit et soutiendrait la rémunération des comptes à terme : prudence sur les promesses de taux faites aux emprunteurs.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/actu/111103/bce-difficile-eviter-une-hausse-des-taux-en-decembre-estime-le-president-de-la-bundesbank"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
