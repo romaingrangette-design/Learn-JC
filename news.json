@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29",
- "titre": "Le point du matin · dimanche 29 novembre",
- "maj": "29/11/2026 à 7 h 40",
+ "date": "2026-11-30",
+ "titre": "Le point du matin · lundi 30 novembre",
+ "maj": "30/11/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -18,60 +18,52 @@
  ],
  "actus": [
   {
-   "tag": "Réglementation",
-   "titre": "Assurance-vie : le Sénat vote un abattement réduit à 100 000 €",
-   "resume": "Le 25 novembre, les sénateurs ont adopté, contre l'avis du gouvernement, un amendement au budget 2027 qui abaisserait l'abattement successoral de 152 500 € à 100 000 € par bénéficiaire, pour les primes versées à partir de 2027. Ce n'est qu'une première lecture : la commission mixte paritaire est prévue le 9 décembre.",
-   "impact": "Des clients vont poser la question : rien n'est définitif, il faut rester factuel et ne pas pousser à des versements précipités avant le 31 décembre sans analyse de leur situation.",
-   "source": "JeChange",
-   "url": "https://www.jechange.fr/banques/news/assurance-vie-abattement-152500-100000-euros-senat-sauf-argent-verse-31-decembre"
+   "tag": "Politique",
+   "titre": "Budget 2027 : le Sénat adopte la partie recettes en première lecture",
+   "resume": "Dimanche, les sénateurs ont voté le volet recettes du projet de loi de finances 2027, nettement amendé : l'abattement de 10 % sur les pensions est maintenu mais plafonné à 1 000 € par foyer, et le PTZ « natalité » est élargi. Selon le gouvernement, cette version porterait le déficit à 5,1 % du PIB.",
+   "impact": "Rien n'est définitif avant la fin de la navette parlementaire : face aux questions de clients retraités ou primo-accédants, présenter ces mesures comme des pistes encore en discussion.",
+   "source": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
   },
   {
    "tag": "Réglementation",
-   "titre": "Dispense de prélèvement sur les intérêts 2027 : dernier délai lundi",
-   "resume": "Les clients dont le revenu fiscal de référence 2025 est inférieur à 25 000 € (personne seule) ou 50 000 € (couple) doivent faire parvenir leur demande de dispense à leur banque au plus tard le 30 novembre. La demande est à renouveler chaque année.",
-   "impact": "Point à rappeler dès lundi aux clients modestes détenteurs de PEL, CEL ou livrets fiscalisés : sans dispense, l'acompte d'impôt sera prélevé en 2027 avant régularisation.",
+   "titre": "Dispense de prélèvement sur les intérêts 2027 : c'est aujourd'hui le dernier jour",
+   "resume": "Les clients dont le revenu fiscal de référence 2025 est inférieur à 25 000 € (personne seule) ou 50 000 € (couple) doivent remettre leur attestation de dispense à leur banque au plus tard ce 30 novembre. La demande doit être renouvelée chaque année.",
+   "impact": "Dernier rappel utile pour les clients modestes détenteurs de PEL, CEL ou livrets fiscalisés : sans dispense, l'acompte d'impôt sera prélevé en 2027 puis régularisé plus tard.",
    "source": "Moneyvox",
    "url": "https://www.moneyvox.fr/impot/actualites/111321/vous-avez-un-pel-ou-un-livret-un-courrier-a-votre-banque-ici-la-fin-novembre-peut-vous-eviter-impot-2027"
   },
   {
    "tag": "Taux",
-   "titre": "Dette française : le vice-président de la BCE écarte un scénario grec",
-   "resume": "Boris Vujčić juge la situation de la France sans comparaison avec la Grèce de 2010, citant une dette plus faible et un marché obligataire plus liquide. Il estime que les réponses doivent venir de mesures budgétaires, alors que S&P vient de passer la perspective de la note française à négative.",
-   "impact": "Un message rassurant face aux inquiétudes de clients sur leur épargne, sans effacer la pression qui reste sur les taux longs et donc sur le crédit immobilier.",
+   "titre": "Livret A : plafond et taux relevés en février, une facture pour les banques",
+   "resume": "Le scénario envisagé pour le 1er février 2027 porterait le plafond du Livret A de 22 950 € vers 25 000 à 30 000 € et son taux autour de 2,5 à 2,8 %. Le surcoût pour les banques pourrait approcher 3 milliards d'euros la première année.",
+   "impact": "Ces chiffres ne sont pas encore officiels : à évoquer avec prudence auprès des clients qui hésitent entre livrets, fonds euros ou comptes à terme.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111474/dette-francaise-le-numero-2-de-la-bce-ecarte-un-scenario-a-la-grecque"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Le CAC 40 finit la semaine à 8 156 points, l'OAT à 4,70 %",
-   "resume": "Vendredi, l'indice parisien a gagné 0,58 % et 2,88 % sur la semaine, porté notamment par STMicroelectronics. Le rendement de l'OAT à 10 ans s'est détendu à 4,70 %, contre 3,26 % pour le Bund allemand.",
-   "impact": "L'écart de taux avec l'Allemagne reste élevé : un repère utile pour expliquer aux clients pourquoi les barèmes de crédit restent hauts malgré le rebond boursier.",
-   "source": "Boursorama (AFP)",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-la-semaine-dans-le-vert-8d2f80ab8d5323d596dd7830333e9dda"
-  },
-  {
-   "tag": "Politique",
-   "titre": "Ce qui change au 1er décembre : Smic, gaz, échéances d'épargne",
-   "resume": "Le Smic horaire brut passe à 12,51 € (+1,6 %) et le prix repère du gaz augmente de 5,8 % au 1er décembre. Le Livret A et le LDDS restent à 1,7 % jusqu'au 31 janvier 2027, et les versements PER déductibles pour 2026 doivent être faits avant le 31 décembre.",
-   "impact": "Décembre est le mois des versements PER de fin d'année : à anticiper avec les clients imposés concernés, en tenant compte de leur plafond de déduction.",
-   "source": "La Centrale des SCPI",
-   "url": "https://www.centraledesscpi.com/article/ce-qui-change-1er-decembre-2026-argent"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Caisse d'Epargne Normandie augmente plusieurs tarifs au 1er décembre",
-   "resume": "La tenue de compte passe de 19 € à 19,40 € par an et la carte Visa à autorisation systématique de 42 € à 49,30 €. L'assurance des moyens de paiement baisse en revanche à 25,80 €.",
-   "impact": "Les hausses de frais chez la concurrence peuvent amener des clients à comparer : l'occasion de présenter clairement la grille de sa propre caisse régionale.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/110903/caisse-epargne-normandie-voici-les-hausses-de-tarifs-prevues-en-decembre-2026"
+   "url": "https://www.moneyvox.fr/livret-a/actualites/111409/un-plafond-a-27-500-euros-et-un-taux-a-2-6-en-fevrier-2027-un-scenario-qui-couterait-plusieurs-milliards-aux-banques"
   },
   {
    "tag": "Taux",
-   "titre": "BCE : une hausse des taux en décembre reste sur la table",
-   "resume": "Le président de la Bundesbank, Joachim Nagel, a jugé une hausse des taux directeurs en décembre très probablement nécessaire, l'inflation de la zone euro restant élevée. La BCE a maintenu son taux de dépôt à 2,5 % fin octobre, après deux hausses en 2026.",
-   "impact": "Une nouvelle hausse renchérirait encore le crédit et soutiendrait la rémunération des comptes à terme : prudence sur les promesses de taux faites aux emprunteurs.",
+   "titre": "Crédit immobilier : les taux moyens dépassent 4 % sur 25 ans",
+   "resume": "Selon les courtiers, les barèmes continuent de monter fin novembre, avec des moyennes au-dessus de 4 % sur 25 ans et certaines banques au-delà de 4 % sur 20 ans. La taxe foncière 2027 augmentera d'au moins 3,2 % via la revalorisation des bases, sauf décision locale.",
+   "impact": "Pour les projets en cours, recalculer la capacité d'emprunt avec les barèmes actuels et intégrer la hausse de la taxe foncière dans le budget du futur propriétaire.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/actu/111103/bce-difficile-eviter-une-hausse-des-taux-en-decembre-estime-le-president-de-la-bundesbank"
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111469/nouveaux-taux-immobiliers-cheque-energie-a-la-retraite-et-taxe-fonciere-les-3-infos-du-vendredi-27-novembre-2026"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "Semaine chargée : inflation de la zone euro mardi, emploi américain vendredi",
+   "resume": "L'estimation flash de l'inflation de novembre en zone euro tombe mardi 1er décembre à 11 h, après les chiffres allemands ce lundi ; la production industrielle française est attendue vendredi. Le marché anticipe largement une hausse de taux de la Fed le 9 décembre.",
+   "impact": "Ces chiffres pèseront sur la décision de la BCE en décembre et sur les marchés : utile pour expliquer la volatilité aux clients investis en actions ou en unités de compte.",
+   "source": "ABC Bourse (Agefi-Dow Jones)",
+   "url": "https://www.abcbourse.com/marches/agenda-du-30-novembre-au-4-decembre-l-inflation-europeenne-et-l-emploi-us-en-li_706791"
+  },
+  {
+   "tag": "Banque",
+   "titre": "BoursoBank revoit ses conditions : découvert, crédit et paiement Wero",
+   "resume": "La banque en ligne traite désormais le découvert autorisé comme un crédit à la consommation, avec étude de solvabilité, et remplace son paiement en trois fois par un prêt personnel. Elle déploie aussi Wero depuis le 24 novembre et prépare Click to Pay.",
+   "impact": "Les nouvelles règles sur le découvert, en vigueur depuis le 20 novembre, concernent toutes les banques : bon moment pour vérifier les autorisations de découvert de ses clients.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111335/boursobank-ce-qui-change-pour-les-clients-en-cette-fin-annee"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
