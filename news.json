@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "titre": "Le point du matin · lundi 30 novembre",
- "maj": "30/11/2026 à 7 h 40",
+ "maj": "30/11/2026 à 9 h 08",
  "marches": [
   {
    "nom": "CAC 40",
@@ -11,9 +11,9 @@
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,62 €",
-   "variation": 1.23,
-   "note": "Clôture du 27/11"
+   "valeur": "15,66 €",
+   "variation": 0.26,
+   "note": "Ouverture du 30/11 · 9 h 01"
   }
  ],
  "actus": [
