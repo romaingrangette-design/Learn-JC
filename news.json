@@ -1,70 +1,70 @@
 {
-  "date": "2026-12-01",
-  "titre": "Le point du matin · mardi 1er décembre",
-  "maj": "01/12/2026 à 9 h 07",
-  "marches": [
-    {
-      "nom": "CAC 40",
-      "valeur": "8 205,28 pts",
-      "variation": 0.68,
-      "note": "Ouverture du 01/12 · 9 h 00"
-    },
-    {
-      "nom": "Crédit Agricole S.A.",
-      "valeur": "15,66 €",
-      "variation": 0.26,
-      "note": "Ouverture du 30/11 · 9 h 01"
-    }
-  ],
-  "actus": [
-    {
-      "tag": "Politique",
-      "titre": "Assurance-vie : le Sénat vote un abattement décès ramené à 100 000 €",
-      "resume": "Mercredi 25 novembre, les sénateurs ont adopté contre l'avis du gouvernement un amendement réduisant l'abattement de l'article 990 I de 152 500 € à 100 000 € par bénéficiaire, pour les seules primes versées à partir du 1er janvier 2027. Le budget 2027 n'est pas définitivement adopté : une commission mixte paritaire est prévue le 9 décembre.",
-      "impact": "Mesure encore incertaine : face aux clients qui préparent leur transmission, la présenter comme une piste en débat et rappeler que les versements faits en 2026 ne seraient pas concernés selon le texte voté.",
-      "source": "JeChange",
-      "url": "https://www.jechange.fr/banques/news/assurance-vie-abattement-152500-100000-euros-senat-sauf-argent-verse-31-decembre"
-    },
-    {
-      "tag": "Taux",
-      "titre": "Crédit immobilier : nouvelles hausses de barèmes en décembre",
-      "resume": "Selon le courtier Pretto, les taux moyens de décembre atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans. Crédit Agricole Île-de-France a relevé sa grille de 0,20 point le 24 novembre, tandis que Crédit Agricole Nord de France l'a au contraire baissée.",
-      "impact": "Les grilles varient d'une caisse régionale à l'autre : refaire les simulations des projets en cours et prévenir les clients que leur capacité d'emprunt a pu baisser depuis le début d'année.",
-      "source": "Moneyvox",
-      "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
-    },
-    {
-      "tag": "Bourse",
-      "titre": "Le CAC 40 finit stable lundi mais gagne environ 2,3 % en novembre",
-      "resume": "L'indice parisien a terminé à 8 150,11 points (-0,07 %) dans une séance sans relief. L'inflation de la zone euro de novembre est publiée ce mardi à 11 h ; la Fed se réunit le 9 décembre et le marché attend une hausse de la BCE le 17 décembre.",
-      "impact": "Journée à surveiller pour les clients investis en actions ou en unités de compte : ces publications peuvent faire bouger les marchés et les taux.",
-      "source": "BFM Bourse",
-      "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lundi-sans-relief-pour-le-cac-40-qui-gagne-cependant-pres-de-23-en-novembre-1174652.html"
-    },
-    {
-      "tag": "Réglementation",
-      "titre": "Ce qui change au 1er décembre : Smic, gaz et échéances de fin d'année",
-      "resume": "Le gouvernement a annoncé une hausse du Smic de 1,6 % au 1er décembre et le prix repère du gaz augmente de 5,8 %. Pour les pensions prenant effet en 2027, de nouvelles règles de cumul emploi-retraite ont été publiées au Journal officiel.",
-      "impact": "Bon moment pour rappeler aux clients les dates clés : 31 décembre pour un versement sur PER déductible au titre de 2026, et vérifier les budgets touchés par la hausse du gaz.",
-      "source": "Selectra",
-      "url": "https://selectra.info/finance/actualites/marche/ce-qui-change-1er-decembre-2026-argent-smic"
-    },
-    {
-      "tag": "Groupe",
-      "titre": "Crédit Agricole lance « Véosanté by CA » pour la prévention santé",
-      "resume": "La filiale Crédit Agricole Santé & Territoires renomme son offre Medicalib Prévention en Véosanté by CA, qui propose sensibilisation, dépistages et vaccination. Le groupe met en avant la fragilité de l'accès aux soins sur une grande partie du territoire.",
-      "impact": "Une info utile pour parler de l'engagement du groupe dans la santé et les territoires, notamment auprès des clients professionnels de santé ou des collectivités.",
-      "source": "Zonebourse",
-      "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-s-a-le-credit-agricole-renforce-son-engagement-en-faveur-de-la-prevention-sante-av-ce7851dedf8af423"
-    },
-    {
-      "tag": "Banque",
-      "titre": "Espagne : la fin possible de la taxe bancaire soutient les banques",
-      "resume": "Après la victoire du PP aux législatives espagnoles, les analystes anticipent la suppression de la taxe sur les banques créée en 2022. UBS estime qu'elle pourrait relever d'environ 10 % les bénéfices de CaixaBank et Sabadell.",
-      "impact": "Illustre combien la fiscalité des banques dépend des choix politiques, un sujet à suivre aussi en France pendant les débats budgétaires.",
-      "source": "Moneyvox",
-      "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
-    }
-  ],
-  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
+ "date": "2026-12-01",
+ "titre": "Le point du matin · mardi 1er décembre",
+ "maj": "01/12/2026 à 9 h 15",
+ "marches": [
+  {
+   "nom": "CAC 40",
+   "valeur": "8 205,28 pts",
+   "variation": 0.68,
+   "note": "Ouverture du 01/12 · 9 h 00"
+  },
+  {
+   "nom": "Crédit Agricole S.A.",
+   "valeur": "15,68 €",
+   "variation": 0.55,
+   "note": "Cours du 01/12 · 9 h 14"
+  }
+ ],
+ "actus": [
+  {
+   "tag": "Politique",
+   "titre": "Assurance-vie : le Sénat vote un abattement décès ramené à 100 000 €",
+   "resume": "Mercredi 25 novembre, les sénateurs ont adopté contre l'avis du gouvernement un amendement réduisant l'abattement de l'article 990 I de 152 500 € à 100 000 € par bénéficiaire, pour les seules primes versées à partir du 1er janvier 2027. Le budget 2027 n'est pas définitivement adopté : une commission mixte paritaire est prévue le 9 décembre.",
+   "impact": "Mesure encore incertaine : face aux clients qui préparent leur transmission, la présenter comme une piste en débat et rappeler que les versements faits en 2026 ne seraient pas concernés selon le texte voté.",
+   "source": "JeChange",
+   "url": "https://www.jechange.fr/banques/news/assurance-vie-abattement-152500-100000-euros-senat-sauf-argent-verse-31-decembre"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : nouvelles hausses de barèmes en décembre",
+   "resume": "Selon le courtier Pretto, les taux moyens de décembre atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans. Crédit Agricole Île-de-France a relevé sa grille de 0,20 point le 24 novembre, tandis que Crédit Agricole Nord de France l'a au contraire baissée.",
+   "impact": "Les grilles varient d'une caisse régionale à l'autre : refaire les simulations des projets en cours et prévenir les clients que leur capacité d'emprunt a pu baisser depuis le début d'année.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "Le CAC 40 finit stable lundi mais gagne environ 2,3 % en novembre",
+   "resume": "L'indice parisien a terminé à 8 150,11 points (-0,07 %) dans une séance sans relief. L'inflation de la zone euro de novembre est publiée ce mardi à 11 h ; la Fed se réunit le 9 décembre et le marché attend une hausse de la BCE le 17 décembre.",
+   "impact": "Journée à surveiller pour les clients investis en actions ou en unités de compte : ces publications peuvent faire bouger les marchés et les taux.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lundi-sans-relief-pour-le-cac-40-qui-gagne-cependant-pres-de-23-en-novembre-1174652.html"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Ce qui change au 1er décembre : Smic, gaz et échéances de fin d'année",
+   "resume": "Le gouvernement a annoncé une hausse du Smic de 1,6 % au 1er décembre et le prix repère du gaz augmente de 5,8 %. Pour les pensions prenant effet en 2027, de nouvelles règles de cumul emploi-retraite ont été publiées au Journal officiel.",
+   "impact": "Bon moment pour rappeler aux clients les dates clés : 31 décembre pour un versement sur PER déductible au titre de 2026, et vérifier les budgets touchés par la hausse du gaz.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/ce-qui-change-1er-decembre-2026-argent-smic"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "Crédit Agricole lance « Véosanté by CA » pour la prévention santé",
+   "resume": "La filiale Crédit Agricole Santé & Territoires renomme son offre Medicalib Prévention en Véosanté by CA, qui propose sensibilisation, dépistages et vaccination. Le groupe met en avant la fragilité de l'accès aux soins sur une grande partie du territoire.",
+   "impact": "Une info utile pour parler de l'engagement du groupe dans la santé et les territoires, notamment auprès des clients professionnels de santé ou des collectivités.",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-s-a-le-credit-agricole-renforce-son-engagement-en-faveur-de-la-prevention-sante-av-ce7851dedf8af423"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Espagne : la fin possible de la taxe bancaire soutient les banques",
+   "resume": "Après la victoire du PP aux législatives espagnoles, les analystes anticipent la suppression de la taxe sur les banques créée en 2022. UBS estime qu'elle pourrait relever d'environ 10 % les bénéfices de CaixaBank et Sabadell.",
+   "impact": "Illustre combien la fiscalité des banques dépend des choix politiques, un sujet à suivre aussi en France pendant les débats budgétaires.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+  }
+ ],
+ "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
 }
