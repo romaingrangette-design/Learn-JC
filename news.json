@@ -1,69 +1,85 @@
 {
- "date": "2026-12-01",
- "titre": "Le point du matin · mardi 1er décembre",
- "maj": "01/12/2026 à 9 h 15",
+ "date": "2026-12-02",
+ "titre": "Le point du matin · mercredi 2 décembre",
+ "maj": "02/12/2026 à 7 h 46",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 205,28 pts",
-   "variation": 0.68,
-   "note": "Ouverture du 01/12 · 9 h 00"
+   "valeur": "8 217,69 pts",
+   "variation": 0.83,
+   "note": "Clôture du 01/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,68 €",
-   "variation": 0.55,
-   "note": "Cours du 01/12 · 9 h 14"
+   "valeur": "15,64 €",
+   "variation": 0.35,
+   "note": "Clôture du 01/12"
   }
  ],
  "actus": [
   {
-   "tag": "Politique",
-   "titre": "Assurance-vie : le Sénat vote un abattement décès ramené à 100 000 €",
-   "resume": "Mercredi 25 novembre, les sénateurs ont adopté contre l'avis du gouvernement un amendement réduisant l'abattement de l'article 990 I de 152 500 € à 100 000 € par bénéficiaire, pour les seules primes versées à partir du 1er janvier 2027. Le budget 2027 n'est pas définitivement adopté : une commission mixte paritaire est prévue le 9 décembre.",
-   "impact": "Mesure encore incertaine : face aux clients qui préparent leur transmission, la présenter comme une piste en débat et rappeler que les versements faits en 2026 ne seraient pas concernés selon le texte voté.",
-   "source": "JeChange",
-   "url": "https://www.jechange.fr/banques/news/assurance-vie-abattement-152500-100000-euros-senat-sauf-argent-verse-31-decembre"
-  },
-  {
    "tag": "Taux",
-   "titre": "Crédit immobilier : nouvelles hausses de barèmes en décembre",
-   "resume": "Selon le courtier Pretto, les taux moyens de décembre atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans. Crédit Agricole Île-de-France a relevé sa grille de 0,20 point le 24 novembre, tandis que Crédit Agricole Nord de France l'a au contraire baissée.",
-   "impact": "Les grilles varient d'une caisse régionale à l'autre : refaire les simulations des projets en cours et prévenir les clients que leur capacité d'emprunt a pu baisser depuis le début d'année.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+   "titre": "Inflation de la zone euro en repli à 3,7 % en novembre",
+   "resume": "Selon l'estimation d'Eurostat publiée mardi, la hausse des prix est revenue de 4,0 % à 3,7 % sur un an, grâce au reflux de l'énergie ; l'inflation sous-jacente recule à 2,4 %. La BCE, dont le taux de dépôt est à 2,50 %, se réunit les 16 et 17 décembre.",
+   "impact": "Une hausse de taux de la BCE reste possible mi-décembre : prudence dans les discours sur l'évolution des taux de crédit et d'épargne ; Livret A et LDDS restent à 1,7 % jusqu'au 31 janvier.",
+   "source": "France Épargne",
+   "url": "https://www.france-epargne.fr/news/zone-euro-linflation-ralentit-en-novembre-avec-lenergie-premier-recul-depuis-juin"
   },
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 finit stable lundi mais gagne environ 2,3 % en novembre",
-   "resume": "L'indice parisien a terminé à 8 150,11 points (-0,07 %) dans une séance sans relief. L'inflation de la zone euro de novembre est publiée ce mardi à 11 h ; la Fed se réunit le 9 décembre et le marché attend une hausse de la BCE le 17 décembre.",
-   "impact": "Journée à surveiller pour les clients investis en actions ou en unités de compte : ces publications peuvent faire bouger les marchés et les taux.",
-   "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-lundi-sans-relief-pour-le-cac-40-qui-gagne-cependant-pres-de-23-en-novembre-1174652.html"
+   "titre": "Le CAC 40 démarre décembre en hausse de 0,83 %",
+   "resume": "L'indice parisien a clôturé mardi à 8 217,69 points, porté par STMicroelectronics et Sanofi, tandis que Renault et Airbus ont reculé. Les marchés anticipent une hausse des taux de la Fed le 9 décembre.",
+   "impact": "Séance favorable pour les clients investis en actions ou en unités de compte, dans un contexte qui reste sensible aux décisions des banques centrales.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111513/bonne-surprise-pour-inflation-europeenne-renault-forvia-le-journal-de-la-bourse-du-mardi-1er-decembre-2026"
+  },
+  {
+   "tag": "Politique",
+   "titre": "S&P place la note de la France sous perspective négative",
+   "resume": "L'agence a maintenu la note A+ de la France vendredi 27 novembre mais a abaissé sa perspective de stable à négative, en invoquant la dette publique, une croissance faible et l'incertitude politique.",
+   "impact": "Un risque de dégradation peut peser sur les taux d'emprunt de l'État et, par ricochet, sur le coût du crédit : utile pour expliquer aux clients le contexte des taux.",
+   "source": "Centaure Investissements",
+   "url": "https://www.centaure-investissements.com/quickfi-1-decembre-2026-perspective-negative-bourse-stoique/"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget 2027 : le Sénat a adopté la partie recettes",
+   "resume": "Le 29 novembre, les sénateurs ont adopté la première partie du projet de loi de finances, qui inclut notamment un durcissement de la fiscalité des capitaux décès d'assurance-vie au-delà de 100 000 € par bénéficiaire. L'examen se poursuit jusqu'au 9 décembre ; rien n'est définitivement adopté.",
+   "impact": "Les mesures sur l'assurance-vie restent au stade du débat parlementaire : les présenter aux clients comme des pistes, sans les annoncer comme acquises.",
+   "source": "Legiwatch",
+   "url": "https://www.legiwatch.fr/post/decryptage-plf-2027-2026-12-01/"
   },
   {
    "tag": "Réglementation",
-   "titre": "Ce qui change au 1er décembre : Smic, gaz et échéances de fin d'année",
-   "resume": "Le gouvernement a annoncé une hausse du Smic de 1,6 % au 1er décembre et le prix repère du gaz augmente de 5,8 %. Pour les pensions prenant effet en 2027, de nouvelles règles de cumul emploi-retraite ont été publiées au Journal officiel.",
-   "impact": "Bon moment pour rappeler aux clients les dates clés : 31 décembre pour un versement sur PER déductible au titre de 2026, et vérifier les budgets touchés par la hausse du gaz.",
-   "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/ce-qui-change-1er-decembre-2026-argent-smic"
+   "titre": "Livrets réglementés : le contrôle de la multidétention se renforce",
+   "resume": "Un arrêté du 13 novembre 2026 confirme le renforcement des contrôles pour éviter qu'un client détienne plusieurs Livrets A, LDDS ou autres produits réglementés. Les banques ont jusqu'au 1er juillet 2027 pour s'y conformer.",
+   "impact": "Bien vérifier, à chaque ouverture, que le client ne détient pas déjà le même livret dans un autre établissement, et l'en informer.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111512/succes-de-wero-controle-des-livrets-a-et-budget-de-noel-les-3-infos-argent-du-jour"
   },
   {
    "tag": "Groupe",
-   "titre": "Crédit Agricole lance « Véosanté by CA » pour la prévention santé",
-   "resume": "La filiale Crédit Agricole Santé & Territoires renomme son offre Medicalib Prévention en Véosanté by CA, qui propose sensibilisation, dépistages et vaccination. Le groupe met en avant la fragilité de l'accès aux soins sur une grande partie du territoire.",
-   "impact": "Une info utile pour parler de l'engagement du groupe dans la santé et les territoires, notamment auprès des clients professionnels de santé ou des collectivités.",
+   "titre": "Le Crédit Agricole finalise sa prise de 50 % de Primeo Energie France",
+   "resume": "Crédit Agricole Transitions & Energies détient désormais la moitié du fournisseur d'électricité Primeo Energie France, aux côtés de Primeo Energie Schweiz, après le feu vert de la Commission européenne. Le montant n'a pas été communiqué.",
+   "impact": "Le groupe poursuit sa diversification dans la fourniture d'énergie : un sujet que des clients particuliers ou professionnels peuvent évoquer.",
    "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-s-a-le-credit-agricole-renforce-son-engagement-en-faveur-de-la-prevention-sante-av-ce7851dedf8af423"
+   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-s-a-le-credit-agricole-finalise-l-acquisition-de-50-du-capital-de-primeo-energie-ce7851dfdb8ef421"
   },
   {
-   "tag": "Banque",
-   "titre": "Espagne : la fin possible de la taxe bancaire soutient les banques",
-   "resume": "Après la victoire du PP aux législatives espagnoles, les analystes anticipent la suppression de la taxe sur les banques créée en 2022. UBS estime qu'elle pourrait relever d'environ 10 % les bénéfices de CaixaBank et Sabadell.",
-   "impact": "Illustre combien la fiscalité des banques dépend des choix politiques, un sujet à suivre aussi en France pendant les débats budgétaires.",
+   "tag": "Groupe",
+   "titre": "Crédit Agricole : offre Disney+ pour un premier livret ou une carte Mozaïc",
+   "resume": "Du 1er décembre 2026 au 31 janvier 2027, les caisses régionales offrent six mois de Disney+ aux parents qui ouvrent un premier Livret A ou Livret Jeune pour leur enfant, ou une première carte Mozaïc Black.",
+   "impact": "Argument commercial à connaître pour les rendez-vous avec des familles, en vérifiant les conditions exactes appliquées par sa caisse régionale.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+   "url": "https://www.moneyvox.fr/banque/actualites/111498/nouvelle-offre-du-credit-agricole-pour-les-parents-qui-optent-pour-un-livret-a-un-livret-jeune-ou-une-carte-mozaic-black"
+  },
+  {
+   "tag": "Paiements",
+   "titre": "Téléthon : les dons par Wero majorés de 5 €",
+   "resume": "Jusqu'au 31 décembre, EPI ajoute 5 € à chaque don de plus de 20 € fait via Wero au Téléthon, dans la limite de 10 000 dons. Le Crédit Agricole fait partie des banques éligibles.",
+   "impact": "Occasion de présenter Wero aux clients qui ne l'utilisent pas encore, en rappelant de passer par le site officiel du Téléthon.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111510/la-banque-postale-credit-agricole-caisse-epargne-avec-wero-vos-dons-au-telethon-sont-majores-de-5-euros"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
