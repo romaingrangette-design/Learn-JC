@@ -1,85 +1,85 @@
 {
- "date": "2026-12-02",
- "titre": "Le point du matin · mercredi 2 décembre",
- "maj": "02/12/2026 à 9 h 24",
+ "date": "2026-12-03",
+ "titre": "Le point du matin · jeudi 3 décembre",
+ "maj": "03/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 248,64 pts",
-   "variation": 0.38,
-   "note": "Ouverture du 02/12 · 9 h 00"
+   "valeur": "8 359,09 pts",
+   "variation": 1.72,
+   "note": "Clôture du 02/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,74 €",
-   "variation": 0.61,
-   "note": "Cours du 02/12 · 9 h 08"
+   "valeur": "15,96 €",
+   "variation": 1.98,
+   "note": "Clôture du 02/12"
   }
  ],
  "actus": [
   {
-   "tag": "Taux",
-   "titre": "Inflation de la zone euro en repli à 3,7 % en novembre",
-   "resume": "Selon l'estimation d'Eurostat publiée mardi, la hausse des prix est revenue de 4,0 % à 3,7 % sur un an, grâce au reflux de l'énergie ; l'inflation sous-jacente recule à 2,4 %. La BCE, dont le taux de dépôt est à 2,50 %, se réunit les 16 et 17 décembre.",
-   "impact": "Une hausse de taux de la BCE reste possible mi-décembre : prudence dans les discours sur l'évolution des taux de crédit et d'épargne ; Livret A et LDDS restent à 1,7 % jusqu'au 31 janvier.",
-   "source": "France Épargne",
-   "url": "https://www.france-epargne.fr/news/zone-euro-linflation-ralentit-en-novembre-avec-lenergie-premier-recul-depuis-juin"
-  },
-  {
    "tag": "Bourse",
-   "titre": "Le CAC 40 démarre décembre en hausse de 0,83 %",
-   "resume": "L'indice parisien a clôturé mardi à 8 217,69 points, porté par STMicroelectronics et Sanofi, tandis que Renault et Airbus ont reculé. Les marchés anticipent une hausse des taux de la Fed le 9 décembre.",
-   "impact": "Séance favorable pour les clients investis en actions ou en unités de compte, dans un contexte qui reste sensible aux décisions des banques centrales.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111513/bonne-surprise-pour-inflation-europeenne-renault-forvia-le-journal-de-la-bourse-du-mardi-1er-decembre-2026"
-  },
-  {
-   "tag": "Politique",
-   "titre": "S&P place la note de la France sous perspective négative",
-   "resume": "L'agence a maintenu la note A+ de la France vendredi 27 novembre mais a abaissé sa perspective de stable à négative, en invoquant la dette publique, une croissance faible et l'incertitude politique.",
-   "impact": "Un risque de dégradation peut peser sur les taux d'emprunt de l'État et, par ricochet, sur le coût du crédit : utile pour expliquer aux clients le contexte des taux.",
-   "source": "Centaure Investissements",
-   "url": "https://www.centaure-investissements.com/quickfi-1-decembre-2026-perspective-negative-bourse-stoique/"
-  },
-  {
-   "tag": "Politique",
-   "titre": "Budget 2027 : le Sénat a adopté la partie recettes",
-   "resume": "Le 29 novembre, les sénateurs ont adopté la première partie du projet de loi de finances, qui inclut notamment un durcissement de la fiscalité des capitaux décès d'assurance-vie au-delà de 100 000 € par bénéficiaire. L'examen se poursuit jusqu'au 9 décembre ; rien n'est définitivement adopté.",
-   "impact": "Les mesures sur l'assurance-vie restent au stade du débat parlementaire : les présenter aux clients comme des pistes, sans les annoncer comme acquises.",
-   "source": "Legiwatch",
-   "url": "https://www.legiwatch.fr/post/decryptage-plf-2027-2026-12-01/"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Livrets réglementés : le contrôle de la multidétention se renforce",
-   "resume": "Un arrêté du 13 novembre 2026 confirme le renforcement des contrôles pour éviter qu'un client détienne plusieurs Livrets A, LDDS ou autres produits réglementés. Les banques ont jusqu'au 1er juillet 2027 pour s'y conformer.",
-   "impact": "Bien vérifier, à chaque ouverture, que le client ne détient pas déjà le même livret dans un autre établissement, et l'en informer.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111512/succes-de-wero-controle-des-livrets-a-et-budget-de-noel-les-3-infos-argent-du-jour"
+   "titre": "Le CAC 40 bondit de 1,72 %, tiré par Airbus",
+   "resume": "L'indice parisien a terminé mercredi à 8 359,09 points. Airbus a gagné 6,4 % grâce à des livraisons de novembre jugées solides, tandis qu'Eramet a reculé de près de 8 %.",
+   "impact": "Deuxième séance de hausse d'affilée : un contexte plus favorable pour les clients en actions ou en unités de compte, qui reste suspendu aux décisions des banques centrales.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
   },
   {
    "tag": "Groupe",
-   "titre": "Le Crédit Agricole finalise sa prise de 50 % de Primeo Energie France",
-   "resume": "Crédit Agricole Transitions & Energies détient désormais la moitié du fournisseur d'électricité Primeo Energie France, aux côtés de Primeo Energie Schweiz, après le feu vert de la Commission européenne. Le montant n'a pas été communiqué.",
-   "impact": "Le groupe poursuit sa diversification dans la fourniture d'énergie : un sujet que des clients particuliers ou professionnels peuvent évoquer.",
-   "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-s-a-le-credit-agricole-finalise-l-acquisition-de-50-du-capital-de-primeo-energie-ce7851dfdb8ef421"
+   "titre": "L'action Crédit Agricole S.A. franchit les 15,89 €",
+   "resume": "Le titre a clôturé mercredi à 15,96 €, en hausse de près de 2 %, au-dessus d'un seuil technique surveillé par les analystes. Le groupe vient aussi de finaliser l'achat de 50 % de Primeo Energie France.",
+   "impact": "Information utile si des clients sociétaires ou actionnaires évoquent le cours, sans en tirer de recommandation d'achat ou de vente.",
+   "source": "Idéal Investisseur",
+   "url": "https://ideal-investisseur.fr/actions-b/laction-credit-agricole-franchit-sa-resistance-des-1589-et-grimpe-de-15/30788.html"
   },
   {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole : offre Disney+ pour un premier livret ou une carte Mozaïc",
-   "resume": "Du 1er décembre 2026 au 31 janvier 2027, les caisses régionales offrent six mois de Disney+ aux parents qui ouvrent un premier Livret A ou Livret Jeune pour leur enfant, ou une première carte Mozaïc Black.",
-   "impact": "Argument commercial à connaître pour les rendez-vous avec des familles, en vérifiant les conditions exactes appliquées par sa caisse régionale.",
+   "tag": "Banque",
+   "titre": "Cyberattaque à la BRED : des données de clients dérobées",
+   "resume": "La BRED Banque Populaire a subi une cyberattaque entraînant une fuite de données concernant moins de 3 % de ses clients ; ses services en ligne ont été suspendus par précaution. C'est la troisième banque touchée après Crédit Mutuel Arkéa et Delubac en novembre.",
+   "impact": "Rappeler aux clients qu'une banque ne demande jamais codes ni validations par téléphone ou SMS : les fuites de données alimentent souvent des tentatives d'hameçonnage.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111498/nouvelle-offre-du-credit-agricole-pour-les-parents-qui-optent-pour-un-livret-a-un-livret-jeune-ou-une-carte-mozaic-black"
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111536/loa-ou-credit-nouveau-moyen-de-paiement-du-fisc-cyberattaque-bancaire-les-3-infos-argent-du-jour"
   },
   {
    "tag": "Paiements",
-   "titre": "Téléthon : les dons par Wero majorés de 5 €",
-   "resume": "Jusqu'au 31 décembre, EPI ajoute 5 € à chaque don de plus de 20 € fait via Wero au Téléthon, dans la limite de 10 000 dons. Le Crédit Agricole fait partie des banques éligibles.",
-   "impact": "Occasion de présenter Wero aux clients qui ne l'utilisent pas encore, en rappelant de passer par le site officiel du Téléthon.",
+   "titre": "PayFiP : payer ses factures publiques par virement simplifié",
+   "resume": "Depuis le 27 novembre, la DGFiP déploie sur PayFiP un virement pré-rempli, sans carte ni saisie d'IBAN, pour régler cantine, crèche, eau ou frais hospitaliers : le client choisit sa banque, se connecte et valide.",
+   "impact": "Des clients peuvent demander comment fonctionne ce parcours : il passe par leur espace de banque en ligne habituel et son authentification forte.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111510/la-banque-postale-credit-agricole-caisse-epargne-avec-wero-vos-dons-au-telethon-sont-majores-de-5-euros"
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111536/loa-ou-credit-nouveau-moyen-de-paiement-du-fisc-cyberattaque-bancaire-les-3-infos-argent-du-jour"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : les taux montent encore en décembre",
+   "resume": "Selon Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, et plusieurs banques ont relevé leurs barèmes fin novembre. La BCE pourrait encore relever ses taux le 17 décembre.",
+   "impact": "Préparer les emprunteurs à des conditions plus strictes (taux, apport) et à une possible poursuite de la hausse début 2027.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Livret A : une hausse vers 2,6 à 2,7 % envisagée en février",
+   "resume": "Avec l'inflation et l'€STR en hausse, la formule de calcul pointerait vers 2,60 à 2,70 % au 1er février 2027, contre 1,70 % aujourd'hui, et au moins 3,20 % pour le LEP. Le gouvernement décidera début 2027.",
+   "impact": "Ce ne sont que des projections : on peut en parler comme une tendance possible, sans promettre de taux aux épargnants.",
+   "source": "Meilleurtaux Placement",
+   "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-novembre/livret-a-vers-quel-taux-au-1er-fevrier-2027.html"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget 2027 : le Sénat examine les dépenses, vote prévu le 9 décembre",
+   "resume": "Après avoir adopté la partie recettes le 29 novembre (194 voix contre 119), le Sénat examine depuis le 30 novembre la partie dépenses ; le vote sur l'ensemble est prévu le 9 décembre. Le texte, rejeté à l'Assemblée, n'est pas définitivement adopté.",
+   "impact": "Les mesures fiscales discutées, notamment sur l'assurance-vie, restent incertaines : les présenter comme des pistes, pas comme des règles acquises.",
+   "source": "Médi@terranée",
+   "url": "https://www.mediaterranee.com/0122026-ou-en-est-le-budget-2027-que-le-senat-examine-depuis-le-20-novembre.html"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "Mort de Warren Buffett, investisseur emblématique, à 96 ans",
+   "resume": "L'investisseur américain qui a bâti Berkshire Hathaway est décédé ; sur 1964-2025, le titre a progressé en moyenne de 19,7 % par an, contre 10,5 % pour le S&P 500. Greg Abel dirige le groupe depuis le 1er janvier.",
+   "impact": "Sujet qui peut revenir en rendez-vous : l'occasion de rappeler les vertus de l'investissement de long terme, sans promesse de performance.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
