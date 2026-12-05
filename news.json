@@ -1,85 +1,77 @@
 {
- "date": "2026-12-04",
- "titre": "Le point du matin · vendredi 4 décembre",
- "maj": "04/12/2026 à 9 h 07",
+ "date": "2026-12-05",
+ "titre": "Le point du matin · samedi 5 décembre",
+ "maj": "05/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 376,52 pts",
-   "variation": 0.13,
-   "note": "Ouverture du 04/12 · 9 h 00"
+   "valeur": "8 347,40 pts",
+   "variation": -0.22,
+   "note": "Clôture du 04/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,95 €",
-   "variation": -0.06,
-   "note": "Ouverture du 03/12 · 9 h 09"
+   "valeur": "15,77 €",
+   "variation": -0.19,
+   "note": "Clôture du 04/12"
   }
  ],
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 marque une pause après deux séances de hausse",
-   "resume": "L'indice parisien a fini jeudi quasi stable, à 8 365,59 points (+0,08 %). Thales et STMicroelectronics ont progressé de 5 % environ, tandis que Stellantis a chuté de 6 % après une dégradation par UBS.",
-   "impact": "Marché attentiste avant les chiffres de l'emploi américain de ce vendredi : utile pour contextualiser les questions des clients investis en actions ou en unités de compte.",
-   "source": "Boursorama (AFP)",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-prudemment-610e614279ee51eef1952a584f1c15b0"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Krach des cryptomonnaies : le bitcoin plonge vers 51 000 dollars",
-   "resume": "Le bitcoin a perdu environ 14 % jeudi, à son plus bas depuis août 2024, et la valeur totale des cryptos est repassée sous 2 000 milliards de dollars. En cause : un appel de géants de la tech à adopter une cryptographie résistante à l'informatique quantique.",
-   "impact": "Des clients exposés aux cryptos peuvent s'inquiéter : l'occasion de rappeler la forte volatilité de ces actifs et l'importance de la diversification.",
-   "source": "Boursorama (Reuters)",
-   "url": "https://boursorama.com/bourse/actualites/la-capitalisation-du-marche-des-crypto-plonge-sous-les-2-000-milliards-de-dollars-apres-l-avertissement-des-geants-de-la-tech-concernant-le-chiffrement-d2106a34aedd8b2b8e209934fd8150e0"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Fonds euros « boostés » : l'ACPR met en garde les assureurs",
-   "resume": "Le superviseur adossé à la Banque de France alerte sur les bonus de rendement des fonds euros accordés en échange d'un investissement en unités de compte. Il rappelle que ces offres ne doivent pas dégrader la qualité du conseil.",
-   "impact": "Lors d'une souscription avec bonus, bien expliquer le risque de perte en capital sur la part en unités de compte et documenter l'adéquation au profil du client.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111555/virements-caf-decales-alerte-sur-assurance-vie-les-3-infos-argent-du-3-decembre-2026"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Revolut bascule ses 9 millions de clients français vers sa banque française",
-   "resume": "Le transfert des comptes vers Revolut Bank S.A., agréée en France, est achevé : depuis le 2 décembre, les dépôts éligibles sont couverts par le FGDR jusqu'à 100 000 € par déposant. IBAN et cartes sont conservés.",
-   "impact": "Un concurrent néobanque renforcé en France : utile pour répondre aux clients qui comparent les garanties et les services des banques en ligne.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111555/virements-caf-decales-alerte-sur-assurance-vie-les-3-infos-argent-du-3-decembre-2026"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole offre Disney+ aux parents qui ouvrent un livret enfant",
-   "resume": "Jusqu'au 31 janvier 2027, les caisses régionales offrent six mois de Disney+ pour un premier Livret A ou Livret Jeune ouvert à un enfant, ou une première carte Mozaïc Black pour un mineur de 10 à 17 ans.",
-   "impact": "Argument commercial à avoir en tête en rendez-vous famille, en vérifiant les conditions précises appliquées par sa caisse régionale.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111498/nouvelle-offre-du-credit-agricole-pour-les-parents-qui-optent-pour-un-livret-a-un-livret-jeune-ou-une-carte-mozaic-black"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole Assurances ajoute un fonds PME à son assurance-vie",
-   "resume": "Un fonds investi dans des PME françaises fait son entrée dans le contrat d'assurance-vie de Crédit Agricole Assurances, accessible sans montant minimum d'investissement.",
-   "impact": "Nouveau support à connaître : il s'agit de non coté, peu liquide et à risque de perte en capital, à réserver aux profils adaptés.",
-   "source": "Idéal Investisseur",
-   "url": "https://www.ideal-investisseur.fr/en/stock-news/credit-agricole-assurances-adds-a-fund-investing-in-french-smes-to-its-life-insurance-with-no-minimum-investment/30849.html"
+   "titre": "Le CAC 40 recule légèrement vendredi mais gagne 2,35 % sur la semaine",
+   "resume": "L'indice parisien a terminé à 8 347,40 points (-0,22 %), freiné par les valeurs liées à l'intelligence artificielle comme STMicroelectronics et Schneider Electric. Capgemini a pris la tête de l'indice avec plus de 4 %.",
+   "impact": "Semaine globalement positive malgré la nervosité sur la tech : un repère utile pour les clients investis en actions ou en unités de compte.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
   },
   {
    "tag": "Taux",
-   "titre": "La BCE se prépare à relever ses taux en décembre",
-   "resume": "La Banque centrale européenne laisse entrevoir une hausse de ses taux directeurs lors de sa réunion du 17 décembre, tout en estimant que la remontée des rendements pèsera sur la croissance.",
-   "impact": "Une hausse renchérirait le crédit immobilier et soutiendrait la rémunération de l'épargne : prévenir les emprunteurs que les barèmes peuvent encore bouger.",
-   "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/la-bce-maintient-ses-taux-inchanges-mais-pointe-le-risque-croissant-da-inflation-ce785fdad98df527"
+   "titre": "Emploi américain en recul, la Fed toujours attendue en hausse",
+   "resume": "Les États-Unis ont perdu 6 000 emplois en novembre, bien en dessous des attentes, avec un chômage ramené à 4 %. Le taux d'emprunt français à 10 ans a reculé à 4,53 %, et une hausse de taux de la Fed reste anticipée mercredi.",
+   "impact": "Les marchés de taux restent agités des deux côtés de l'Atlantique : prudence dans les discours sur l'évolution des rendements obligataires et des fonds euros.",
+   "source": "Boursorama (AFP)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-e08bd1ce9089881da28592e24aa9ee31"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Inflation de la zone euro à 3,7 %, la BCE décide le 17 décembre",
+   "resume": "Selon Eurostat, l'inflation a ralenti à 3,7 % sur un an en novembre, contre 4 % en octobre ; elle est estimée à 3,2 % en France. Le taux de dépôt de la BCE est à 2,50 % et sa prochaine décision tombe le 17 décembre.",
+   "impact": "Une nouvelle hausse de la BCE reste possible : de quoi renchérir encore le crédit et soutenir la rémunération des placements de trésorerie.",
+   "source": "Forex.fr",
+   "url": "https://forex.fr/analyses/2026-12-01-inflation-zone-euro-recule-bce/"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : les barèmes des banques remontent encore en décembre",
+   "resume": "Selon Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans. Le Crédit Agricole Île-de-France a relevé ses grilles de 0,20 point depuis le 24 novembre.",
+   "impact": "Les emprunteurs doivent s'attendre à des conditions plus strictes : utile pour caler les simulations et rappeler que les taux peuvent encore bouger début 2027.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Livrets réglementés : le contrôle des doublons avancé au 1er décembre",
+   "resume": "Un arrêté publié au Journal officiel le 29 novembre avance au 1er décembre 2026 le contrôle des livrets détenus en double (Livret A, LDDS, LEP…). Un doublon doit être régularisé dans les deux mois suivant la notification, sous peine de clôture d'office.",
+   "impact": "Des clients peuvent recevoir des alertes de doublon : vérifier leur multibancarisation et les accompagner dans la régularisation.",
+   "source": "FranceTransactions",
+   "url": "https://www.francetransactions.com/actus/news-epargne/livret-a-lep-ldds-pel-pea-chasse-aux-doublons.html"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : le Sénat réduit l'abattement assurance-vie à 100 000 €",
-   "resume": "Les sénateurs ont voté en première lecture la baisse de l'abattement par bénéficiaire sur les capitaux décès de 152 500 € à 100 000 €, hors sommes versées avant le 31 décembre. Le budget n'est pas définitivement adopté.",
-   "impact": "Simple vote d'une chambre : présenter la mesure comme une piste incertaine et ne pas précipiter de décision de versement pour cette seule raison.",
-   "source": "JeChange",
-   "url": "https://www.jechange.fr/banques/news/assurance-vie-abattement-152500-100000-euros-senat-sauf-argent-verse-31-decembre"
+   "titre": "Plafond du Livret A : la Banque de France freine une forte hausse",
+   "resume": "Le gouvernement a annoncé un relèvement du plafond, aujourd'hui de 22 950 €, vers 25 000 à 30 000 € à partir de février 2027, mais aucun décret n'est publié. Le gouverneur de la Banque de France estime qu'une forte hausse pénaliserait l'épargne longue.",
+   "impact": "Rien n'est encore fixé : présenter ce relèvement comme une annonce et non comme une règle en vigueur.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/livret-a-plafond-banque-de-france-lecornu-fevrier"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget de la Sécurité sociale 2027 : pas d'accord entre députés et sénateurs",
+   "resume": "La commission mixte paritaire du 26 novembre a échoué sur le PLFSS 2027. Le texte repart en nouvelle lecture à l'Assemblée nationale et n'est donc pas adopté.",
+   "impact": "Les mesures sociales et fiscales en discussion restent incertaines : éviter de les présenter comme acquises aux clients.",
+   "source": "LégiSocial",
+   "url": "https://www.legisocial.fr/actualites-sociales/8272-plfss-2027-echec-commission-mixte-paritaire-mesures-paie-discussion.html"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
