@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05",
- "titre": "Le point du matin · samedi 5 décembre",
- "maj": "05/12/2026 à 7 h 41",
+ "date": "2026-12-06",
+ "titre": "Le point du matin · dimanche 6 décembre",
+ "maj": "06/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -18,60 +18,60 @@
  ],
  "actus": [
   {
-   "tag": "Bourse",
-   "titre": "Le CAC 40 recule légèrement vendredi mais gagne 2,35 % sur la semaine",
-   "resume": "L'indice parisien a terminé à 8 347,40 points (-0,22 %), freiné par les valeurs liées à l'intelligence artificielle comme STMicroelectronics et Schneider Electric. Capgemini a pris la tête de l'indice avec plus de 4 %.",
-   "impact": "Semaine globalement positive malgré la nervosité sur la tech : un repère utile pour les clients investis en actions ou en unités de compte.",
-   "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
+   "tag": "Groupe",
+   "titre": "Le DG du Crédit Agricole alerte sur l'avenir du crédit à taux fixe",
+   "resume": "Dans un entretien relayé par l'AFP, Olivier Gavalda juge sérieuse la menace d'une disparition des prêts immobiliers à taux fixe en France. Selon lui, la réforme Bâle IV doublerait d'ici 2032 les fonds propres exigés sur ces crédits longs.",
+   "impact": "Rien ne change aujourd'hui pour les offres de prêt, mais le sujet peut revenir chez les clients : rappeler que la période de transition court jusqu'en 2032.",
+   "source": "Moneyvox (AFP)",
+   "url": "https://www.moneyvox.fr/credit/actualites/111583/credit-immobilier-les-taux-fixes-pourraient-disparaitre-selon-le-patron-du-credit-agricole"
   },
   {
-   "tag": "Taux",
-   "titre": "Emploi américain en recul, la Fed toujours attendue en hausse",
-   "resume": "Les États-Unis ont perdu 6 000 emplois en novembre, bien en dessous des attentes, avec un chômage ramené à 4 %. Le taux d'emprunt français à 10 ans a reculé à 4,53 %, et une hausse de taux de la Fed reste anticipée mercredi.",
-   "impact": "Les marchés de taux restent agités des deux côtés de l'Atlantique : prudence dans les discours sur l'évolution des rendements obligataires et des fonds euros.",
-   "source": "Boursorama (AFP)",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-e08bd1ce9089881da28592e24aa9ee31"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Inflation de la zone euro à 3,7 %, la BCE décide le 17 décembre",
-   "resume": "Selon Eurostat, l'inflation a ralenti à 3,7 % sur un an en novembre, contre 4 % en octobre ; elle est estimée à 3,2 % en France. Le taux de dépôt de la BCE est à 2,50 % et sa prochaine décision tombe le 17 décembre.",
-   "impact": "Une nouvelle hausse de la BCE reste possible : de quoi renchérir encore le crédit et soutenir la rémunération des placements de trésorerie.",
-   "source": "Forex.fr",
-   "url": "https://forex.fr/analyses/2026-12-01-inflation-zone-euro-recule-bce/"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : les barèmes des banques remontent encore en décembre",
-   "resume": "Selon Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans. Le Crédit Agricole Île-de-France a relevé ses grilles de 0,20 point depuis le 24 novembre.",
-   "impact": "Les emprunteurs doivent s'attendre à des conditions plus strictes : utile pour caler les simulations et rappeler que les taux peuvent encore bouger début 2027.",
+   "tag": "Paiements",
+   "titre": "Virements classiques suspendus pendant les week-ends de Noël et du Nouvel An",
+   "resume": "Les systèmes de règlement de la BCE seront fermés du 25 au 27 décembre et du 1er au 3 janvier. Les virements classiques émis pendant ces périodes ne seront traités qu'à partir du 28 décembre ou du 4 janvier ; virements instantanés et Wero ne sont pas concernés.",
+   "impact": "Conseiller aux clients d'émettre leurs virements urgents au plus tard les 23 ou 30 décembre, ou de passer par le virement instantané.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+   "url": "https://www.moneyvox.fr/banque/actualites/111499/attention-les-virements-bancaires-classiques-seront-bloques-a-noel-et-au-nouvel-an"
   },
   {
-   "tag": "Réglementation",
-   "titre": "Livrets réglementés : le contrôle des doublons avancé au 1er décembre",
-   "resume": "Un arrêté publié au Journal officiel le 29 novembre avance au 1er décembre 2026 le contrôle des livrets détenus en double (Livret A, LDDS, LEP…). Un doublon doit être régularisé dans les deux mois suivant la notification, sous peine de clôture d'office.",
-   "impact": "Des clients peuvent recevoir des alertes de doublon : vérifier leur multibancarisation et les accompagner dans la régularisation.",
-   "source": "FranceTransactions",
-   "url": "https://www.francetransactions.com/actus/news-epargne/livret-a-lep-ldds-pel-pea-chasse-aux-doublons.html"
+   "tag": "Taux",
+   "titre": "Semaine chargée : la Fed se prononce mercredi 9 décembre",
+   "resume": "Les investisseurs attendent une hausse de 0,25 point des taux de la Fed mercredi soir. Suivront l'inflation américaine de novembre jeudi et l'inflation définitive française vendredi 11 décembre.",
+   "impact": "Volatilité possible sur les marchés en début de semaine : utile pour préparer les échanges avec les clients exposés aux actions ou aux unités de compte.",
+   "source": "ABC Bourse (Agefi-Dow Jones)",
+   "url": "https://www.abcbourse.com/marches/agenda-du-7-au-11-decembre-la-fed-a-l-honneur-parmi-un-concert-de-banques-centr_707177"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Livret A : un taux autour de 2,5 % envisagé pour février 2027",
+   "resume": "D'après la formule de calcul, le Livret A, à 1,7 % depuis août, pourrait passer à 2,50 % ou 2,60 % au 1er février 2027, et le LEP de 2,5 % à environ 3,1 %. Ce ne sont que des estimations : la décision sera prise mi-janvier.",
+   "impact": "Le sujet va intéresser les épargnants : parler d'une hausse probable, sans annoncer de taux définitif.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/livret-a/actualites/111573/quel-sera-le-prochain-taux-du-livret-a-en-fevrier-2027"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Épargne en décembre : livrets stables, fonds euros attendus vers 3 %",
+   "resume": "Au 1er décembre, Livret A et LDDS restent à 1,7 %, le LEP à 2,5 %, le PEL à 2 % brut et le CEL à 1,25 %. Les fonds euros de l'assurance-vie rapporteraient 2,9 % à 3 % en 2026, contre 2,63 % en moyenne en 2025.",
+   "impact": "Un bon repère pour comparer livrets et assurance-vie, en rappelant que les rendements 2026 des fonds euros ne seront connus qu'en début d'année.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027"
   },
   {
    "tag": "Politique",
-   "titre": "Plafond du Livret A : la Banque de France freine une forte hausse",
-   "resume": "Le gouvernement a annoncé un relèvement du plafond, aujourd'hui de 22 950 €, vers 25 000 à 30 000 € à partir de février 2027, mais aucun décret n'est publié. Le gouverneur de la Banque de France estime qu'une forte hausse pénaliserait l'épargne longue.",
-   "impact": "Rien n'est encore fixé : présenter ce relèvement comme une annonce et non comme une règle en vigueur.",
+   "titre": "Assurance-vie : le Sénat vote un abattement au décès réduit à 100 000 €",
+   "resume": "Les sénateurs ont adopté des amendements ramenant de 152 500 € à 100 000 € l'abattement par bénéficiaire, pour les primes versées à partir de 2027. Le gouvernement y est opposé et la mesure n'est pas définitive.",
+   "impact": "Des clients peuvent s'inquiéter pour leur transmission : préciser qu'il s'agit d'un vote d'une seule chambre, susceptible d'être modifié ou supprimé.",
    "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/livret-a-plafond-banque-de-france-lecornu-fevrier"
+   "url": "https://selectra.info/finance/actualites/marche/assurance-vie-abattement-100000-senat"
   },
   {
    "tag": "Politique",
-   "titre": "Budget de la Sécurité sociale 2027 : pas d'accord entre députés et sénateurs",
-   "resume": "La commission mixte paritaire du 26 novembre a échoué sur le PLFSS 2027. Le texte repart en nouvelle lecture à l'Assemblée nationale et n'est donc pas adopté.",
-   "impact": "Les mesures sociales et fiscales en discussion restent incertaines : éviter de les présenter comme acquises aux clients.",
-   "source": "LégiSocial",
-   "url": "https://www.legisocial.fr/actualites-sociales/8272-plfss-2027-echec-commission-mixte-paritaire-mesures-paie-discussion.html"
+   "titre": "Budget 2027 : le Sénat a adopté la partie recettes",
+   "resume": "Le 29 novembre, le Sénat a voté en première lecture le volet recettes du projet de loi de finances 2027, qui vise un déficit public de 5,0 % du PIB. L'examen se poursuit et le texte n'est pas définitivement adopté.",
+   "impact": "Les mesures fiscales touchant l'épargne et les placements restent en discussion : ne pas les présenter comme acquises.",
+   "source": "Legiwatch",
+   "url": "https://www.legiwatch.fr/post/decryptage-plf-2027-2026-12-01/"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
