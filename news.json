@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "titre": "Le point du matin · lundi 7 décembre",
- "maj": "07/12/2026 à 9 h 09",
+ "maj": "07/12/2026 à 9 h 21",
  "marches": [
   {
    "nom": "CAC 40",
@@ -11,9 +11,9 @@
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,77 €",
-   "variation": -0.19,
-   "note": "Clôture du 04/12"
+   "valeur": "15,89 €",
+   "variation": 0.76,
+   "note": "Ouverture du 07/12 · 9 h 05"
   }
  ],
  "actus": [
