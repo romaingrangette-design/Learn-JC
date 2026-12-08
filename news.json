@@ -1,13 +1,13 @@
 {
- "date": "2026-12-07",
- "titre": "Le point du matin · lundi 7 décembre",
- "maj": "07/12/2026 à 9 h 21",
+ "date": "2026-12-08",
+ "titre": "Le point du matin · mardi 8 décembre",
+ "maj": "08/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 334,77 pts",
-   "variation": -0.15,
-   "note": "Ouverture du 07/12 · 9 h 00"
+   "valeur": "8 346,75 pts",
+   "variation": -0.01,
+   "note": "Clôture du 07/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -18,68 +18,68 @@
  ],
  "actus": [
   {
+   "tag": "Bourse",
+   "titre": "Le CAC 40 termine stable, la tech et le luxe pèsent",
+   "resume": "L'indice parisien a fini lundi quasi inchangé à 8 346,75 points. STMicroelectronics a perdu 4,9 % dans le sillage des difficultés de Nvidia, et Hermès 2,5 % après une dégradation de Deutsche Bank.",
+   "impact": "Marché sans direction avant les banques centrales : de quoi rassurer les clients inquiets sans promettre de tendance.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-wall-street-digere-l-echec-de-la-fusion-entre-spacex-et-tesla-le-cac-40-cale-1175102.html"
+  },
+  {
    "tag": "Taux",
-   "titre": "La Fed devrait relever ses taux mercredi 9 décembre",
-   "resume": "Les marchés jugent quasi certaine une hausse d'un quart de point de la Réserve fédérale mercredi soir, après une hausse en septembre et une pause en octobre. L'inflation américaine reste élevée, à 3,8 % sur un an en octobre selon l'indice PCE.",
-   "impact": "Une décision qui peut faire bouger actions et devises en milieu de semaine : utile pour anticiper les questions des clients investis en unités de compte.",
+   "titre": "Fed : une hausse d'un quart de point attendue mercredi",
+   "resume": "La Réserve fédérale américaine annonce sa décision mercredi 9 décembre et les marchés intègrent entièrement une hausse de 0,25 point. Ce serait la deuxième hausse de l'année.",
+   "impact": "Une décision qui peut faire bouger actions et dollar : utile pour répondre aux clients investis en unités de compte ou en fonds internationaux.",
    "source": "Boursorama (Reuters)",
-   "url": "https://www.boursorama.com/bourse/actualites/point-hebdo-tour-de-vis-de-fin-d-annee-sur-les-taux-8d531cfb1a959fe7a32a326fef9bb60c"
+   "url": "https://www.boursorama.com/bourse/actualites/l-europe-s-essouffle-en-fin-de-seance-wall-street-a-nouveau-sous-pression-4c95019fc12145763f789282be0936a4"
+  },
+  {
+   "tag": "Taux",
+   "titre": "BCE : nouvelle hausse jugée quasi certaine le 17 décembre",
+   "resume": "L'inflation de la zone euro a reculé à 3,7 % sur un an en novembre, contre 4,0 % en octobre. Les marchés anticipent malgré tout une hausse d'un quart de point du taux de dépôt, aujourd'hui à 2,50 %.",
+   "impact": "Les taux de crédit immobilier pourraient continuer de monter : inciter les emprunteurs à ne pas laisser traîner leur dossier, sans présenter la hausse comme acquise.",
+   "source": "XTB",
+   "url": "https://www.xtb.com/fr/analyses-marches/inflation-zone-euro-novembre-2026"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Société Générale lance un rachat d'actions de 1,25 milliard d'euros",
+   "resume": "La banque va racheter puis annuler pour 1,25 milliard d'euros de ses propres actions, au titre de la gestion de son capital excédentaire. Le titre a pris 2,87 % lundi, meilleure performance du CAC 40.",
+   "impact": "Signe de la solidité financière des grandes banques françaises, un argument parfois utile face aux clients qui s'interrogent sur le secteur.",
+   "source": "Boursorama",
+   "url": "https://www.boursorama.com/bourse/actualites/societe-generale-annonce-un-programme-de-rachat-d-actions-de-1-25-md-426f1664d025169e0b5c85a53c42cb1f"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Livrets réglementés en double : le contrôle automatisé avancé au 1er décembre",
+   "resume": "Un arrêté publié fin novembre avance au 1er décembre 2026 le contrôle des multidétentions de Livret A, LDDS, LEP, PEL ou PEA, y compris pour les produits déjà ouverts. Le client notifié a deux mois pour régulariser avant une clôture d'office.",
+   "impact": "Vérifier avant toute ouverture qu'un client ne détient pas déjà le même produit ailleurs, et lui rappeler l'amende possible sur un Livret A en double.",
+   "source": "FranceTransactions",
+   "url": "https://www.francetransactions.com/actus/news-epargne/livret-a-lep-ldds-pel-pea-chasse-aux-doublons.html"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Fonds euros : un rendement proche de 2,9 % attendu pour 2026",
+   "resume": "Les experts interrogés anticipent un rendement moyen des fonds en euros autour de 2,8 % à 3 % pour 2026, contre 2,63 % en 2025, porté par la hausse des taux. Les assureurs n'ont encore rien annoncé et l'ACPR appelle à la prudence.",
+   "impact": "Les annonces de taux de janvier vont intéresser les clients en assurance-vie : parler de tendance favorable sans avancer de chiffre pour leur contrat.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/assurance-vie/actualites/111591/taux-de-assurance-vie-pourquoi-annee-2026-signera-le-retour-au-top-des-fonds-euros"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : vote global du Sénat prévu mercredi 9 décembre",
-   "resume": "Après avoir adopté la partie recettes le 29 novembre, le Sénat doit se prononcer sur l'ensemble du texte mercredi. Ce ne sera pas le vote définitif : le Parlement a jusqu'au 17 décembre, faute de quoi une ordonnance reste possible.",
-   "impact": "Les mesures fiscales sur l'épargne évoquées au Sénat ne sont toujours pas acquises : rester prudent avec les clients.",
-   "source": "NosParlementaires",
-   "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : barèmes en hausse et apport davantage exigé",
-   "resume": "Selon Pretto, les taux moyens de décembre atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans ; plusieurs banques, dont le Crédit Agricole Île-de-France, ont relevé leurs grilles. Des courtiers voient le 20 ans dépasser 4 % début 2027 et attendent une hausse de la BCE le 17 décembre.",
-   "impact": "Les emprunteurs, surtout primo-accédants, peuvent avoir intérêt à finaliser leur dossier rapidement ; rappeler que la décision de la BCE n'est qu'une anticipation.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Le DG du Crédit Agricole alerte sur l'avenir du crédit à taux fixe",
-   "resume": "Dans un entretien relayé par l'AFP, Olivier Gavalda juge sérieuse la menace d'une disparition des prêts immobiliers à taux fixe en France. Selon lui, la réforme Bâle IV doublerait d'ici 2032 les fonds propres exigés sur ces crédits longs.",
-   "impact": "Rien ne change aujourd'hui pour les offres de prêt, mais le sujet peut revenir chez les clients : rappeler que la période de transition court jusqu'en 2032.",
-   "source": "Moneyvox (AFP)",
-   "url": "https://www.moneyvox.fr/credit/actualites/111583/credit-immobilier-les-taux-fixes-pourraient-disparaitre-selon-le-patron-du-credit-agricole"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Semaine des banques centrales et inflation française vendredi",
-   "resume": "Après la Fed mercredi, la Banque nationale suisse statue jeudi 10 décembre. L'Insee publie vendredi 11 décembre l'inflation définitive de novembre en France.",
-   "impact": "L'inflation française alimente le calcul du futur taux du Livret A : un chiffre à suivre pour les épargnants.",
-   "source": "Boursorama",
-   "url": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-7-decembre-27326da1509857a98ecb5c5abe72dc46"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Livret A : un taux autour de 2,5 % envisagé pour février 2027",
-   "resume": "D'après la formule de calcul, le Livret A, à 1,7 % depuis août, pourrait passer à 2,50 % ou 2,60 % au 1er février 2027, et le LEP de 2,5 % à environ 3,1 %. Ce ne sont que des estimations : la décision sera prise mi-janvier.",
-   "impact": "Le sujet va intéresser les épargnants : parler d'une hausse probable, sans annoncer de taux définitif.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/livret-a/actualites/111573/quel-sera-le-prochain-taux-du-livret-a-en-fevrier-2027"
+   "titre": "Budget 2027 : le Sénat achève l'examen, rien n'est encore définitif",
+   "resume": "Le Sénat termine cette semaine l'examen du projet de budget, dont il a adopté la partie recettes le 29 novembre avec notamment un abattement assurance-vie réduit à 100 000 € et un plafond de don d'argent relevé à 50 000 €. Ces mesures restent soumises à la suite de la navette parlementaire.",
+   "impact": "Ne pas présenter ces mesures fiscales comme acquises : elles peuvent encore être modifiées ou supprimées avant l'adoption définitive.",
+   "source": "Idéal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/impots-droits/budget-2027-retraites-assurance-vie-donations-immobilier-ce-que-le-senat-a-vote-34113.html"
   },
   {
    "tag": "Paiements",
-   "titre": "Virements classiques suspendus pendant les week-ends de Noël et du Nouvel An",
-   "resume": "Les systèmes de règlement de la BCE seront fermés du 25 au 27 décembre et du 1er au 3 janvier. Les virements classiques émis pendant ces périodes ne seront traités qu'à partir du 28 décembre ou du 4 janvier ; virements instantanés et Wero ne sont pas concernés.",
-   "impact": "Conseiller aux clients d'émettre leurs virements urgents au plus tard les 23 ou 30 décembre, ou de passer par le virement instantané.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111499/attention-les-virements-bancaires-classiques-seront-bloques-a-noel-et-au-nouvel-an"
-  },
-  {
-   "tag": "Politique",
-   "titre": "Assurance-vie : le Sénat vote un abattement au décès réduit à 100 000 €",
-   "resume": "Les sénateurs ont adopté des amendements ramenant de 152 500 € à 100 000 € l'abattement par bénéficiaire, pour les primes versées à partir de 2027. Le gouvernement y est opposé et la mesure n'est pas définitive.",
-   "impact": "Des clients peuvent s'inquiéter pour leur transmission : préciser qu'il s'agit d'un vote d'une seule chambre, susceptible d'être modifié ou supprimé.",
-   "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/assurance-vie-abattement-100000-senat"
+   "titre": "Virements classiques bloqués pendant les week-ends de fêtes",
+   "resume": "Les systèmes de règlement européens fermeront du 25 au 27 décembre et du 1er au 3 janvier : les virements classiques émis pendant ces périodes seront traités ensuite. Les virements instantanés ne sont pas concernés.",
+   "impact": "Prévenir les clients d'anticiper leurs virements urgents ou d'utiliser le virement instantané.",
+   "source": "Journal du Net",
+   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559643-hf1-fermeture-banque-decembre-2026/"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
