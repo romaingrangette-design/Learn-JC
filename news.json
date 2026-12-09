@@ -1,85 +1,77 @@
 {
- "date": "2026-12-08",
- "titre": "Le point du matin · mardi 8 décembre",
- "maj": "08/12/2026 à 9 h 08",
+ "date": "2026-12-09",
+ "titre": "Le point du matin · mercredi 9 décembre",
+ "maj": "09/12/2026 à 7 h 45",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 391,54 pts",
-   "variation": 0.54,
-   "note": "Ouverture du 08/12 · 9 h 00"
+   "valeur": "8 310,46 pts",
+   "variation": -0.43,
+   "note": "Clôture du 08/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,89 €",
-   "variation": 0.76,
-   "note": "Ouverture du 07/12 · 9 h 05"
+   "valeur": "15,78 €",
+   "variation": -1.03,
+   "note": "Clôture du 08/12"
   }
  ],
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 termine stable, la tech et le luxe pèsent",
-   "resume": "L'indice parisien a fini lundi quasi inchangé à 8 346,75 points. STMicroelectronics a perdu 4,9 % dans le sillage des difficultés de Nvidia, et Hermès 2,5 % après une dégradation de Deutsche Bank.",
-   "impact": "Marché sans direction avant les banques centrales : de quoi rassurer les clients inquiets sans promettre de tendance.",
+   "titre": "Troisième séance de baisse pour le CAC 40 avant la Fed",
+   "resume": "L'indice parisien a cédé 0,43 % mardi à 8 310,46 points, après avoir dépassé 8 400 points en séance. Stellantis a chuté d'environ 6 % sous la menace d'une dégradation par Moody's.",
+   "impact": "Un marché hésitant avant les banques centrales : rappeler aux clients investis en actions que ces variations de court terme sont normales.",
    "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-wall-street-digere-l-echec-de-la-fusion-entre-spacex-et-tesla-le-cac-40-cale-1175102.html"
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-entre-debats-budgetaires-et-prudence-avant-la-fed-le-cac-40-manque-de-tonus-1175197.html"
   },
   {
    "tag": "Taux",
-   "titre": "Fed : une hausse d'un quart de point attendue mercredi",
-   "resume": "La Réserve fédérale américaine annonce sa décision mercredi 9 décembre et les marchés intègrent entièrement une hausse de 0,25 point. Ce serait la deuxième hausse de l'année.",
-   "impact": "Une décision qui peut faire bouger actions et dollar : utile pour répondre aux clients investis en unités de compte ou en fonds internationaux.",
-   "source": "Boursorama (Reuters)",
-   "url": "https://www.boursorama.com/bourse/actualites/l-europe-s-essouffle-en-fin-de-seance-wall-street-a-nouveau-sous-pression-4c95019fc12145763f789282be0936a4"
+   "titre": "Fed : décision attendue ce soir à 20 h, hausse probable",
+   "resume": "La Réserve fédérale américaine rend sa décision ce mercredi à 20 h, heure de Paris. Les marchés anticipent très largement une hausse d'un quart de point, qui porterait ses taux entre 4 % et 4,25 %.",
+   "impact": "La réaction des marchés jeudi matin peut susciter des questions de clients en unités de compte ou en fonds internationaux.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
   },
   {
-   "tag": "Taux",
-   "titre": "BCE : nouvelle hausse jugée quasi certaine le 17 décembre",
-   "resume": "L'inflation de la zone euro a reculé à 3,7 % sur un an en novembre, contre 4,0 % en octobre. Les marchés anticipent malgré tout une hausse d'un quart de point du taux de dépôt, aujourd'hui à 2,50 %.",
-   "impact": "Les taux de crédit immobilier pourraient continuer de monter : inciter les emprunteurs à ne pas laisser traîner leur dossier, sans présenter la hausse comme acquise.",
-   "source": "XTB",
-   "url": "https://www.xtb.com/fr/analyses-marches/inflation-zone-euro-novembre-2026"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Société Générale lance un rachat d'actions de 1,25 milliard d'euros",
-   "resume": "La banque va racheter puis annuler pour 1,25 milliard d'euros de ses propres actions, au titre de la gestion de son capital excédentaire. Le titre a pris 2,87 % lundi, meilleure performance du CAC 40.",
-   "impact": "Signe de la solidité financière des grandes banques françaises, un argument parfois utile face aux clients qui s'interrogent sur le secteur.",
-   "source": "Boursorama",
-   "url": "https://www.boursorama.com/bourse/actualites/societe-generale-annonce-un-programme-de-rachat-d-actions-de-1-25-md-426f1664d025169e0b5c85a53c42cb1f"
+   "tag": "Groupe",
+   "titre": "Crédit Agricole : incident sur les virements instantanés et Wero",
+   "resume": "Depuis lundi, des clients du Crédit Agricole ne parvenaient plus à faire de virements instantanés ni à utiliser Wero. La banque a reconnu un incident technique et présenté ses excuses, sans donner d'heure de rétablissement.",
+   "impact": "Avant qu'un client renvoie un paiement, vérifier si son virement est parti en classique pour éviter un doublon, et rappeler de ne jamais donner ses codes à qui promet de débloquer Wero.",
+   "source": "Économie Matin",
+   "url": "https://www.economiematin.fr/panne-credit-agricole-virement-instantane-wero-decembre-2026"
   },
   {
    "tag": "Réglementation",
-   "titre": "Livrets réglementés en double : le contrôle automatisé avancé au 1er décembre",
-   "resume": "Un arrêté publié fin novembre avance au 1er décembre 2026 le contrôle des multidétentions de Livret A, LDDS, LEP, PEL ou PEA, y compris pour les produits déjà ouverts. Le client notifié a deux mois pour régulariser avant une clôture d'office.",
-   "impact": "Vérifier avant toute ouverture qu'un client ne détient pas déjà le même produit ailleurs, et lui rappeler l'amende possible sur un Livret A en double.",
-   "source": "FranceTransactions",
-   "url": "https://www.francetransactions.com/actus/news-epargne/livret-a-lep-ldds-pel-pea-chasse-aux-doublons.html"
+   "titre": "Bâle IV : Olivier Gavalda alerte sur le coût du crédit immobilier",
+   "resume": "Le directeur général de Crédit Agricole S.A., aussi président de la FBF, s'inquiète de la fin en 2032 des aménagements français des règles prudentielles européennes. Selon lui, le capital exigé pour un prêt immobilier pourrait fortement augmenter.",
+   "impact": "Un sujet de long terme, sans effet immédiat sur les offres de prêt, mais qui éclaire la pression sur les marges des prêts à taux fixe.",
+   "source": "Idéal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/actions-b/credit-immobilier-pourquoi-les-nouvelles-regles-bancaires-inquietent-le-patron-du-credit-agricole/31275.html"
   },
   {
    "tag": "Taux",
-   "titre": "Fonds euros : un rendement proche de 2,9 % attendu pour 2026",
-   "resume": "Les experts interrogés anticipent un rendement moyen des fonds en euros autour de 2,8 % à 3 % pour 2026, contre 2,63 % en 2025, porté par la hausse des taux. Les assureurs n'ont encore rien annoncé et l'ACPR appelle à la prudence.",
-   "impact": "Les annonces de taux de janvier vont intéresser les clients en assurance-vie : parler de tendance favorable sans avancer de chiffre pour leur contrat.",
+   "titre": "Crédit immobilier : les barèmes montent encore en décembre",
+   "resume": "Les taux moyens des courtiers tournent autour de 3,8 à 3,9 % sur 20 ans, et dépassent 4 % dans de nombreuses banques. Crédit Agricole Île-de-France a relevé ses barèmes de 0,20 point fin novembre, tandis que Crédit Agricole Nord de France a baissé les siens.",
+   "impact": "Les grilles varient d'une caisse régionale à l'autre : vérifier le barème en vigueur avant de chiffrer un projet et ne pas promettre de taux à un client.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/assurance-vie/actualites/111591/taux-de-assurance-vie-pourquoi-annee-2026-signera-le-retour-au-top-des-fonds-euros"
+   "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : le Sénat achève l'examen, rien n'est encore définitif",
-   "resume": "Le Sénat termine cette semaine l'examen du projet de budget, dont il a adopté la partie recettes le 29 novembre avec notamment un abattement assurance-vie réduit à 100 000 € et un plafond de don d'argent relevé à 50 000 €. Ces mesures restent soumises à la suite de la navette parlementaire.",
-   "impact": "Ne pas présenter ces mesures fiscales comme acquises : elles peuvent encore être modifiées ou supprimées avant l'adoption définitive.",
-   "source": "Idéal Investisseur",
-   "url": "https://www.ideal-investisseur.fr/impots-droits/budget-2027-retraites-assurance-vie-donations-immobilier-ce-que-le-senat-a-vote-34113.html"
+   "titre": "Budget de la Sécurité sociale : le gouvernement engage le 49.3",
+   "resume": "Le Premier ministre Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale 2027. Des motions de censure ont été déposées ; le texte n'est pas encore définitivement adopté.",
+   "impact": "Les mesures budgétaires et fiscales de 2027 restent incertaines : ne rien présenter comme acquis à un client tant que les textes ne sont pas promulgués.",
+   "source": "Boursorama (AFP)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-avant-la-fed-09a45cc144b8402988d190cada844969"
   },
   {
-   "tag": "Paiements",
-   "titre": "Virements classiques bloqués pendant les week-ends de fêtes",
-   "resume": "Les systèmes de règlement européens fermeront du 25 au 27 décembre et du 1er au 3 janvier : les virements classiques émis pendant ces périodes seront traités ensuite. Les virements instantanés ne sont pas concernés.",
-   "impact": "Prévenir les clients d'anticiper leurs virements urgents ou d'utiliser le virement instantané.",
+   "tag": "Banque",
+   "titre": "Livrets réglementés : intérêts annuels crédités le 31 décembre",
+   "resume": "Les intérêts 2026 du Livret A, du LDDS et du LEP seront versés le 31 décembre. Ils sont calculés par quinzaine : un retrait après le 15 décembre fait perdre les intérêts de la dernière quinzaine sur la somme retirée.",
+   "impact": "Pour un retrait non urgent, il peut être utile de signaler au client l'effet de la règle des quinzaines avant de le faire fin décembre.",
    "source": "Journal du Net",
-   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559643-hf1-fermeture-banque-decembre-2026/"
+   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559707-hf1-versement-banque-livret/"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
