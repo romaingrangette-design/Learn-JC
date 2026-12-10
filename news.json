@@ -1,77 +1,77 @@
 {
- "date": "2026-12-09",
- "titre": "Le point du matin · mercredi 9 décembre",
- "maj": "09/12/2026 à 9 h 11",
+ "date": "2026-12-10",
+ "titre": "Le point du matin · jeudi 10 décembre",
+ "maj": "10/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 345,70 pts",
-   "variation": 0.42,
-   "note": "Ouverture du 09/12 · 9 h 00"
+   "valeur": "8 375,78 pts",
+   "variation": 0.79,
+   "note": "Clôture du 09/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,77 €",
-   "variation": -0.1,
-   "note": "Ouverture du 09/12 · 9 h 10"
+   "valeur": "15,84 €",
+   "variation": 0.35,
+   "note": "Clôture du 09/12"
   }
  ],
  "actus": [
   {
+   "tag": "Taux",
+   "titre": "La Fed relève ses taux d'un quart de point",
+   "resume": "La Réserve fédérale américaine a porté mercredi soir ses taux directeurs dans une fourchette de 4 % à 4,25 %, à l'unanimité. Ses membres anticipent en médiane deux hausses supplémentaires en 2027.",
+   "impact": "Des taux américains plus hauts peuvent faire bouger les fonds internationaux et le dollar : s'attendre à des questions de clients détenant des unités de compte exposées aux États-Unis.",
+   "source": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
+  },
+  {
    "tag": "Bourse",
-   "titre": "Troisième séance de baisse pour le CAC 40 avant la Fed",
-   "resume": "L'indice parisien a cédé 0,43 % mardi à 8 310,46 points, après avoir dépassé 8 400 points en séance. Stellantis a chuté d'environ 6 % sous la menace d'une dégradation par Moody's.",
-   "impact": "Un marché hésitant avant les banques centrales : rappeler aux clients investis en actions que ces variations de court terme sont normales.",
+   "titre": "Le CAC 40 rebondit de 0,79 % avant la Fed",
+   "resume": "Après trois séances de baisse, l'indice parisien a terminé mercredi à 8 375,78 points, porté notamment par l'aéronautique. Nexans a plongé d'environ 20 % après l'annonce d'une grosse acquisition financée par augmentation de capital.",
+   "impact": "Des variations quotidiennes de cet ordre restent courantes : utile pour rassurer un client inquiet des à-coups de son PEA ou de son contrat en unités de compte.",
    "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-entre-debats-budgetaires-et-prudence-avant-la-fed-le-cac-40-manque-de-tonus-1175197.html"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Fed : décision attendue ce soir à 20 h, hausse probable",
-   "resume": "La Réserve fédérale américaine rend sa décision ce mercredi à 20 h, heure de Paris. Les marchés anticipent très largement une hausse d'un quart de point, qui porterait ses taux entre 4 % et 4,25 %.",
-   "impact": "La réaction des marchés jeudi matin peut susciter des questions de clients en unités de compte ou en fonds internationaux.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole : incident sur les virements instantanés et Wero",
-   "resume": "Depuis lundi, des clients du Crédit Agricole ne parvenaient plus à faire de virements instantanés ni à utiliser Wero. La banque a reconnu un incident technique et présenté ses excuses, sans donner d'heure de rétablissement.",
-   "impact": "Avant qu'un client renvoie un paiement, vérifier si son virement est parti en classique pour éviter un doublon, et rappeler de ne jamais donner ses codes à qui promet de débloquer Wero.",
-   "source": "Économie Matin",
-   "url": "https://www.economiematin.fr/panne-credit-agricole-virement-instantane-wero-decembre-2026"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Bâle IV : Olivier Gavalda alerte sur le coût du crédit immobilier",
-   "resume": "Le directeur général de Crédit Agricole S.A., aussi président de la FBF, s'inquiète de la fin en 2032 des aménagements français des règles prudentielles européennes. Selon lui, le capital exigé pour un prêt immobilier pourrait fortement augmenter.",
-   "impact": "Un sujet de long terme, sans effet immédiat sur les offres de prêt, mais qui éclaire la pression sur les marges des prêts à taux fixe.",
-   "source": "Idéal Investisseur",
-   "url": "https://www.ideal-investisseur.fr/actions-b/credit-immobilier-pourquoi-les-nouvelles-regles-bancaires-inquietent-le-patron-du-credit-agricole/31275.html"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : les barèmes montent encore en décembre",
-   "resume": "Les taux moyens des courtiers tournent autour de 3,8 à 3,9 % sur 20 ans, et dépassent 4 % dans de nombreuses banques. Crédit Agricole Île-de-France a relevé ses barèmes de 0,20 point fin novembre, tandis que Crédit Agricole Nord de France a baissé les siens.",
-   "impact": "Les grilles varient d'une caisse régionale à l'autre : vérifier le barème en vigueur avant de chiffrer un projet et ne pas promettre de taux à un client.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre"
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-le-verdict-de-la-fed-sur-ses-taux-le-cac-40-a-repris-de-la-hauteur-1175309.html"
   },
   {
    "tag": "Politique",
-   "titre": "Budget de la Sécurité sociale : le gouvernement engage le 49.3",
-   "resume": "Le Premier ministre Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale 2027. Des motions de censure ont été déposées ; le texte n'est pas encore définitivement adopté.",
-   "impact": "Les mesures budgétaires et fiscales de 2027 restent incertaines : ne rien présenter comme acquis à un client tant que les textes ne sont pas promulgués.",
-   "source": "Boursorama (AFP)",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-avant-la-fed-09a45cc144b8402988d190cada844969"
+   "titre": "Budget 2027 : échec de la commission mixte paritaire",
+   "resume": "Députés et sénateurs ne se sont pas mis d'accord mercredi soir sur le projet de loi de finances 2027, qui repart en nouvelle lecture à l'Assemblée. Le gouvernement devrait recourir au 49.3 vendredi, ce qui ouvrirait la voie à des motions de censure.",
+   "impact": "Aucune mesure fiscale 2027 n'est définitivement adoptée : rester prudent et ne rien présenter comme acquis à un client.",
+   "source": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
   },
   {
-   "tag": "Banque",
-   "titre": "Livrets réglementés : intérêts annuels crédités le 31 décembre",
-   "resume": "Les intérêts 2026 du Livret A, du LDDS et du LEP seront versés le 31 décembre. Ils sont calculés par quinzaine : un retrait après le 15 décembre fait perdre les intérêts de la dernière quinzaine sur la somme retirée.",
-   "impact": "Pour un retrait non urgent, il peut être utile de signaler au client l'effet de la règle des quinzaines avant de le faire fin décembre.",
-   "source": "Journal du Net",
-   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559707-hf1-versement-banque-livret/"
+   "tag": "Réglementation",
+   "titre": "Assurance-vie : le Sénat a voté un abattement successoral réduit",
+   "resume": "Dans sa version du budget 2027 adoptée le 9 décembre, le Sénat ramène de 152 500 € à 100 000 € l'abattement de l'article 990 I sur les primes versées à partir de 2027. Cette mesure n'est qu'à l'état de vote en première lecture.",
+   "impact": "Des clients en entendront parler : rappeler que rien n'est voté définitivement et attendre le texte final avant toute réflexion patrimoniale.",
+   "source": "LégiFiscal",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4773-plf-2027-senat-adopte-budget.html"
+  },
+  {
+   "tag": "Taux",
+   "titre": "BCE : une hausse à 2,75 % attendue le 17 décembre",
+   "resume": "La BCE se réunit jeudi prochain et les économistes interrogés par Reuters anticipent unanimement une hausse du taux de dépôt de 2,50 % à 2,75 %. L'inflation de la zone euro reste élevée, à 3,7 % sur un an en novembre selon l'estimation rapide.",
+   "impact": "Un nouveau resserrement soutiendrait la remontée des taux de crédit et la rémunération de certains placements à court terme ; la décision n'est pas encore prise.",
+   "source": "Reuters (via Echos Plus)",
+   "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "Le Crédit Agricole finalise le rachat de Bank Lviv en Ukraine",
+   "resume": "Crédit Agricole Ukraine a bouclé mercredi l'acquisition de Bank Lviv, banque tournée vers les PME de l'ouest du pays, annoncée en mars. Plus de 500 salariés et environ 45 000 clients particuliers et entreprises rejoignent le groupe, pour un effet jugé négligeable sur la solvabilité.",
+   "impact": "Une actualité du groupe à connaître si un client sociétaire ou actionnaire pose la question, sans incidence pour les clients en France.",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/actualite-bourse/le-credit-agricole-se-renforce-en-ukraine-avec-bank-lviv-ce7850dbdb8ff020"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : 3,90 % en moyenne sur 20 ans",
+   "resume": "Selon une simulation relayée par PAP, les taux moyens hors assurance atteignent en décembre 3,70 % sur 15 ans, 3,90 % sur 20 ans et 4,10 % sur 25 ans, en hausse d'environ 0,10 point. La tendance haussière pourrait se poursuivre début 2027.",
+   "impact": "Pour un projet en cours, mieux vaut chiffrer rapidement avec le barème en vigueur de la caisse régionale, sans promettre de taux.",
+   "source": "PAP",
+   "url": "https://www.pap.fr/actualites/credit-immobilier-en-decembre-les-taux-passent-encore-la-barre-des/a32807"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
