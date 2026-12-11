@@ -1,77 +1,77 @@
 {
- "date": "2026-12-10",
- "titre": "Le point du matin · jeudi 10 décembre",
- "maj": "10/12/2026 à 9 h 08",
+ "date": "2026-12-11",
+ "titre": "Le point du matin · vendredi 11 décembre",
+ "maj": "11/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 368,91 pts",
-   "variation": -0.08,
-   "note": "Ouverture du 10/12 · 9 h 00"
+   "valeur": "8 260,81 pts",
+   "variation": -1.37,
+   "note": "Clôture du 10/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,825 €",
-   "variation": -0.06,
-   "note": "Ouverture du 10/12 · 9 h 06"
+   "valeur": "15,64 €",
+   "variation": -1.23,
+   "note": "Clôture du 10/12"
   }
  ],
  "actus": [
   {
-   "tag": "Taux",
-   "titre": "La Fed relève ses taux d'un quart de point",
-   "resume": "La Réserve fédérale américaine a porté mercredi soir ses taux directeurs dans une fourchette de 4 % à 4,25 %, à l'unanimité. Ses membres anticipent en médiane deux hausses supplémentaires en 2027.",
-   "impact": "Des taux américains plus hauts peuvent faire bouger les fonds internationaux et le dollar : s'attendre à des questions de clients détenant des unités de compte exposées aux États-Unis.",
-   "source": "ABC Bourse",
-   "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
-  },
-  {
    "tag": "Bourse",
-   "titre": "Le CAC 40 rebondit de 0,79 % avant la Fed",
-   "resume": "Après trois séances de baisse, l'indice parisien a terminé mercredi à 8 375,78 points, porté notamment par l'aéronautique. Nexans a plongé d'environ 20 % après l'annonce d'une grosse acquisition financée par augmentation de capital.",
-   "impact": "Des variations quotidiennes de cet ordre restent courantes : utile pour rassurer un client inquiet des à-coups de son PEA ou de son contrat en unités de compte.",
+   "titre": "Le CAC 40 recule de 1,37 % après la hausse de la Fed",
+   "resume": "L'indice parisien a fini jeudi à 8 260,81 points, repassant sous les 8 300 points. Le relèvement des taux américains la veille et des doutes sur le financement de l'intelligence artificielle ont pesé sur les marchés.",
+   "impact": "Des clients en PEA ou en unités de compte peuvent voir leur valorisation baisser cette semaine : rappeler l'horizon de placement plutôt que réagir à une séance.",
    "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-le-verdict-de-la-fed-sur-ses-taux-le-cac-40-a-repris-de-la-hauteur-1175309.html"
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : échec de la commission mixte paritaire",
-   "resume": "Députés et sénateurs ne se sont pas mis d'accord mercredi soir sur le projet de loi de finances 2027, qui repart en nouvelle lecture à l'Assemblée. Le gouvernement devrait recourir au 49.3 vendredi, ce qui ouvrirait la voie à des motions de censure.",
-   "impact": "Aucune mesure fiscale 2027 n'est définitivement adoptée : rester prudent et ne rien présenter comme acquis à un client.",
-   "source": "Public Sénat",
-   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Assurance-vie : le Sénat a voté un abattement successoral réduit",
-   "resume": "Dans sa version du budget 2027 adoptée le 9 décembre, le Sénat ramène de 152 500 € à 100 000 € l'abattement de l'article 990 I sur les primes versées à partir de 2027. Cette mesure n'est qu'à l'état de vote en première lecture.",
-   "impact": "Des clients en entendront parler : rappeler que rien n'est voté définitivement et attendre le texte final avant toute réflexion patrimoniale.",
+   "titre": "Budget 2027 : retour à l'Assemblée et 49.3 attendu ce vendredi",
+   "resume": "Après l'échec de la commission mixte paritaire, le projet de loi de finances revient en nouvelle lecture à l'Assemblée ce vendredi, où le gouvernement devrait engager sa responsabilité sur la partie recettes. Des motions de censure sont prévues lundi 14 décembre, et l'exécutif vise une adoption définitive vers le 18 ou 19 décembre.",
+   "impact": "Aucune mesure fiscale 2027 n'est encore adoptée définitivement : ne rien présenter comme acquis à un client, notamment sur l'épargne et la transmission.",
    "source": "LégiFiscal",
-   "url": "https://www.legifiscal.fr/actualites-fiscales/4773-plf-2027-senat-adopte-budget.html"
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html"
+  },
+  {
+   "tag": "Paiements",
+   "titre": "Crédit Agricole : panne des virements instantanés et de Wero",
+   "resume": "Depuis lundi 7 décembre, un incident technique chez Crédit Agricole Payment Services a rendu indisponibles les virements instantanés et Wero ; certains virements sont partis en virement classique, crédité en 1 à 3 jours ouvrés. La banque a reconnu l'incident et présenté ses excuses, sans donner de date de rétablissement.",
+   "impact": "S'attendre à des appels de clients au débit déjà passé mais aux fonds non reçus : vérifier le statut de l'opération avant de conseiller de refaire un virement.",
+   "source": "Économie Matin",
+   "url": "https://www.economiematin.fr/panne-credit-agricole-virement-instantane-wero-decembre-2026"
   },
   {
    "tag": "Taux",
-   "titre": "BCE : une hausse à 2,75 % attendue le 17 décembre",
-   "resume": "La BCE se réunit jeudi prochain et les économistes interrogés par Reuters anticipent unanimement une hausse du taux de dépôt de 2,50 % à 2,75 %. L'inflation de la zone euro reste élevée, à 3,7 % sur un an en novembre selon l'estimation rapide.",
-   "impact": "Un nouveau resserrement soutiendrait la remontée des taux de crédit et la rémunération de certains placements à court terme ; la décision n'est pas encore prise.",
-   "source": "Reuters (via Echos Plus)",
-   "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Le Crédit Agricole finalise le rachat de Bank Lviv en Ukraine",
-   "resume": "Crédit Agricole Ukraine a bouclé mercredi l'acquisition de Bank Lviv, banque tournée vers les PME de l'ouest du pays, annoncée en mars. Plus de 500 salariés et environ 45 000 clients particuliers et entreprises rejoignent le groupe, pour un effet jugé négligeable sur la solvabilité.",
-   "impact": "Une actualité du groupe à connaître si un client sociétaire ou actionnaire pose la question, sans incidence pour les clients en France.",
-   "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/le-credit-agricole-se-renforce-en-ukraine-avec-bank-lviv-ce7850dbdb8ff020"
+   "titre": "BCE : Philip Lane prépare le terrain pour une hausse le 17 décembre",
+   "resume": "Dans un entretien au Monde publié le 8 décembre, ce membre du directoire indique que la BCE prévoit de relever à nouveau ses taux, après les hausses de juin et septembre. L'énergie reste selon lui le principal moteur de l'inflation.",
+   "impact": "Une hausse renchérirait encore le crédit et pourrait soutenir la rémunération de l'épargne à court terme ; la décision ne sera connue que jeudi prochain.",
+   "source": "BCE",
+   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html"
   },
   {
    "tag": "Taux",
-   "titre": "Crédit immobilier : 3,90 % en moyenne sur 20 ans",
-   "resume": "Selon une simulation relayée par PAP, les taux moyens hors assurance atteignent en décembre 3,70 % sur 15 ans, 3,90 % sur 20 ans et 4,10 % sur 25 ans, en hausse d'environ 0,10 point. La tendance haussière pourrait se poursuivre début 2027.",
-   "impact": "Pour un projet en cours, mieux vaut chiffrer rapidement avec le barème en vigueur de la caisse régionale, sans promettre de taux.",
-   "source": "PAP",
-   "url": "https://www.pap.fr/actualites/credit-immobilier-en-decembre-les-taux-passent-encore-la-barre-des/a32807"
+   "titre": "Crédit immobilier : 3,80 % en moyenne sur 20 ans en décembre",
+   "resume": "Selon Meilleurtaux, les taux moyens négociés passent à 3,55 % sur 15 ans, 3,80 % sur 20 ans et 3,90 % sur 25 ans, en hausse sur un mois. Les offres bancaires ne restent valables que 5 à 7 jours et le taux d'usure est attendu vers 5,60 % au 1er janvier.",
+   "impact": "Pour un projet immobilier, chiffrer vite avec le barème en vigueur de la caisse régionale et prévenir le client que les conditions évoluent rapidement.",
+   "source": "Meilleurtaux",
+   "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Salaires 2027 : des augmentations très inégales selon les banques",
+   "resume": "Les caisses régionales du Crédit Agricole appliquent une hausse générale de 2,2 % depuis le 1er novembre, quand BPCE propose 1,6 % et BNP Paribas ou Société Générale des montants forfaitaires. À Crédit Agricole Assurances, les syndicats dénoncent un refus d'augmentation générale et une cinquantaine de salariés ont fait grève jeudi.",
+   "impact": "Information interne au secteur, utile pour comprendre le climat social du groupe, sans incidence directe pour les clients.",
+   "source": "MoneyVox (AFP)",
+   "url": "https://www.moneyvox.fr/banque/actualites/111666/negociations-salariales-a-deux-vitesses-dans-les-banques-francaises"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "TF1 et M6 signent leur projet de rapprochement",
+   "resume": "Le projet, signé le 9 décembre, valorise M6 à 1,9 milliard d'euros et ferait de Bouygues l'actionnaire de contrôle avec environ 45 % du nouvel ensemble, visé pour 2028. Jeudi, TF1 a progressé et M6 a reculé à la Bourse de Paris.",
+   "impact": "Des clients actionnaires de ces titres peuvent poser des questions sur l'opération : renvoyer vers les communications officielles des sociétés.",
+   "source": "Boursorama",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-flanche-apres-la-fed-1b48a715dd81711bafc80253c427675e"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
