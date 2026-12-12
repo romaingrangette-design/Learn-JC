@@ -464,17 +464,27 @@ ul.plain.pieges li::marker{color:var(--bad)}
 .f-mots dd{margin:0;font-size:13.5px;color:#3D4743;line-height:1.45}
 @media (min-width:560px){.f-chif{grid-template-columns:1fr 1fr}}
 
-/* DCI */
-.dci-prog .bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}
-.dci-prog .bar i{display:block;height:100%;background:var(--green);border-radius:99px}
-.dci-prog p{margin-top:8px;font-size:13.5px}
-.dci-actions{display:flex;flex-direction:column;gap:8px;margin-top:4px}
-.dci-actions .ghost{display:flex;align-items:center;justify-content:center;gap:8px}
-.dci-actions .ghost svg{width:18px;height:18px;flex:none}
+/* Crédit immobilier */
+details.formule{background:var(--soft);border-radius:14px;padding:0 14px}
+details.formule>summary{padding:11px 0;font-weight:600;font-size:14.5px;cursor:pointer;color:var(--green)}
+details.formule p{padding:0 0 12px;font-size:15px;font-variant-numeric:tabular-nums;line-height:1.5}
+.corrige{background:var(--green-soft);border-radius:16px;padding:14px 16px}
+.corrige small{display:block;font-size:12px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.corrige ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.45;font-variant-numeric:tabular-nums}
+.corrige p{margin-top:10px;font-size:14.5px;font-weight:600}
+.lvlseg{margin:0 0 4px}.lvlseg button{flex:1}
+.formules dt{font-weight:600;font-size:14.5px;margin-top:10px}.formules dt:first-child{margin-top:0}
+.formules dd{margin:2px 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.45}
+.immo-prog .bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}
+.immo-prog .bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+.immo-prog p{margin-top:8px;font-size:13.5px}
+.immo-actions{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.immo-actions .ghost{display:flex;align-items:center;justify-content:center;gap:8px}
+.immo-actions .ghost svg{width:18px;height:18px;flex:none}
 .block{min-width:0}
 .schema-app{min-width:0;overflow-x:auto}
 .dtab-wrap{max-width:100%;-webkit-overflow-scrolling:touch}
-.dci-n{background:var(--green-soft);color:var(--green);font-weight:700}
+.immo-n{background:var(--green-soft);color:var(--green);font-weight:700}
 .row .score{font-size:12.5px;font-weight:700;border-radius:99px;padding:3px 8px;background:var(--soft);color:var(--muted);white-space:nowrap}
 .row .score.ok{background:var(--green-soft);color:var(--green)}
 .row .score.mid{background:var(--gold-soft);color:var(--gold)}
@@ -496,7 +506,7 @@ ul.plain.pieges li::marker{color:var(--bad)}
 .dtab-hint{font-size:12px;color:var(--muted);margin-top:6px}
 .dtab td:first-child{font-weight:600}
 .actions-row.end{justify-content:center}
-.dci-switch{margin:-4px 0 18px}.dci-switch button{flex:1;padding:10px 14px;font-size:15px}
+.immo-switch{margin:-4px 0 18px}.immo-switch button{flex:1;padding:10px 14px;font-size:15px}
 .corr{width:100%;max-width:640px;text-align:left;display:flex;flex-direction:column;gap:10px;margin-top:22px}
 .corr-head{display:flex;flex-direction:column;gap:8px}
 .corr-item{border:1px solid var(--line);border-left:4px solid var(--green);border-radius:var(--r);padding:12px 14px;background:var(--surface)}
@@ -506,15 +516,15 @@ ul.plain.pieges li::marker{color:var(--bad)}
 .missed>b{font-size:14px}
 .missed .ic.r{font-weight:700;font-size:13px}
 @media (min-width:960px){
-  .wrap.v-dci:not(.detail){display:block;column-count:2;column-gap:24px}
-  .wrap.v-dci:not(.detail)>*{break-inside:avoid;margin:0 0 24px;display:flex}
-  .wrap.v-dci>.ptitle,.wrap.v-dci>.foot-note{column-span:all;display:block}
-  .wrap.v-dci.detail{display:block;column-count:2;column-gap:24px}
-  .wrap.v-dci.detail>*{break-inside:avoid;margin:0 0 24px}
-  .wrap.v-dci.detail>section{display:flex}
-  .wrap.v-dci.detail>.backbar,.wrap.v-dci.detail>.ptitle,.wrap.v-dci.detail>.actions-row,.wrap.v-dci.detail>.f-intro,.wrap.v-dci.detail>.story{column-span:all}
-  .wrap.v-dci.detail>.actions-row{max-width:420px;display:flex}
-  .wrap.v-dci.detail .f-chif{grid-template-columns:1fr}
+  .wrap.v-immo:not(.detail){display:block;column-count:2;column-gap:24px}
+  .wrap.v-immo:not(.detail)>*{break-inside:avoid;margin:0 0 24px;display:flex}
+  .wrap.v-immo>.ptitle,.wrap.v-immo>.foot-note{column-span:all;display:block}
+  .wrap.v-immo.detail{display:block;column-count:2;column-gap:24px}
+  .wrap.v-immo.detail>*{break-inside:avoid;margin:0 0 24px}
+  .wrap.v-immo.detail>section{display:flex}
+  .wrap.v-immo.detail>.backbar,.wrap.v-immo.detail>.ptitle,.wrap.v-immo.detail>.actions-row,.wrap.v-immo.detail>.f-intro,.wrap.v-immo.detail>.story{column-span:all}
+  .wrap.v-immo.detail>.actions-row{max-width:420px;display:flex}
+  .wrap.v-immo.detail .f-chif{grid-template-columns:1fr}
 }
 /* ===== Ordinateur : toute la largeur ===== */
 .tool-right{display:flex;flex-direction:column;gap:16px}
@@ -578,6 +588,7 @@ ul.plain.pieges li::marker{color:var(--bad)}
 <div class="app" id="app"><p class="wrap muted">Chargement…</p></div>
 <script src="calc.js"></script>
 <script src="fiches.js"></script>
+<script src="immo-calc.js"></script>
 <script>
 (function(){
 "use strict";
@@ -587,7 +598,7 @@ const LVL = ["Découverte","Bases","Pratique","Expert","Maître"];
 const TYPES = {qcm:"QCM", vf:"Vrai ou faux", calc:"Calcul", phrase:"Phrase client", cas:"Cas pratique", paires:"Associer", ordre:"Remettre dans l'ordre"};
 const app = document.getElementById("app");
 const C = window.Calc;
-let DATA = null, S = null, tab = "news", L = null, toolOpen = null; let dciOpen = null, dciPart = "cours";
+let DATA = null, S = null, tab = "news", L = null, toolOpen = null; let immoOpen = null, immoPart = "cours";
 
 /* ---------- utilitaires ---------- */
 function h(tag, attrs, ...kids){
@@ -649,7 +660,7 @@ function normalize(){
   }
   S.xp = S.xp || 0; S.streak = S.streak || 0; S.last = S.last || null; S.day = S.day || {};
   S.cards = S.cards || {}; S.done = S.done || {}; S.cours = S.cours || {}; S.goal = S.goal || 150;
-  S.stats = S.stats || {answered:0, correct:0, lessons:0}; S.best = S.best || {chrono:0, exam:0}; S.badges = S.badges || {}; S.name = S.name || ""; S.dci = S.dci || {}; if (S.best.dciExam === undefined) S.best.dciExam = 0;
+  S.stats = S.stats || {answered:0, correct:0, lessons:0}; S.best = S.best || {chrono:0, exam:0}; S.badges = S.badges || {}; S.name = S.name || ""; S.immo = S.immo || {}; if (S.best.immoExam === undefined) S.best.immoExam = 0;
   if (S.last && S.last !== today() && S.last !== addDays(today(), -1)) S.streak = 0;
 }
 function save(){ try { localStorage.setItem(LS, JSON.stringify(S)); } catch(e){} }
@@ -658,8 +669,8 @@ function gainXp(n){ S.xp += n; S.day[today()] = todayXp() + n; }
 const isDone = (u, l) => !!(S.done[u] && S.done[u][l] !== undefined);
 const isOpen = (u, l) => l === 1 || isDone(u, l-1);
 const qsFor = (u, l) => DATA.questions.filter(q => q.u === u && q.l === l);
-const isDci = q => String(q.u).startsWith("dci");
-function dueIds(filter){ const t = today(), f = filter || (q => !isDci(q)); return Object.keys(S.cards).filter(id => S.cards[id].due <= t && DATA.byId[id] && f(DATA.byId[id])); }
+const isImmo = q => String(q.u).startsWith("immo");
+function dueIds(filter){ const t = today(), f = filter || (q => !isImmo(q)); return Object.keys(S.cards).filter(id => S.cards[id].due <= t && DATA.byId[id] && f(DATA.byId[id])); }
 function mastery(u){ const qs = DATA.questions.filter(q => !u || q.u === u); return Math.round(100 * qs.filter(q => S.cards[q.id] && S.cards[q.id].box >= 3).length / qs.length); }
 function updateCard(id, ok){ const c = S.cards[id] || {box:0, due:today()}; if (ok){ c.box = Math.min(5, c.box+1); c.due = addDays(today(), INTERVALS[c.box]); } else { c.box = 0; c.due = today(); } S.cards[id] = c; }
 function markActive(){ const t = today(); if (S.last !== t){ S.streak = (S.last === addDays(t, -1)) ? S.streak + 1 : 1; S.last = t; } }
@@ -686,12 +697,12 @@ let ficheOpen = null;
 function render(){
   if (L) return renderLesson();
   app.innerHTML = "";
-  const body = h("main", {class:"wrap v-" + tab + ((tab === "tools" && toolOpen) || (tab === "fiches" && ficheOpen) || (tab === "dci" && dciOpen) ? " detail" : "")});
+  const body = h("main", {class:"wrap v-" + tab + ((tab === "tools" && toolOpen) || (tab === "fiches" && ficheOpen) || (tab === "immo" && immoOpen) ? " detail" : "")});
   if (tab === "news") newsView(body);
   if (tab === "home") homeView(body);
   if (tab === "tools") toolsView(body);
   if (tab === "fiches") fichesView(body);
-  if (tab === "dci") dciView(body);
+  if (tab === "immo") immoView(body);
   if (tab === "profile") profileView(body);
   app.append(band(), body, nav());
   window.scrollTo(0,0);
@@ -715,8 +726,8 @@ function row(icon, color, title, sub, onclick, extra){
   return h("button", {class:"row", onclick}, h("span", {class:"ic " + color}, svg(icon)), h("span", {class:"tx"}, h("b", null, title), sub ? h("small", null, sub) : null), extra || null, svg(ICON.chev));
 }
 function nav(){
-  const item = (id, label, icon) => h("button", {"aria-current": tab === id ? "page" : null, onclick:() => { tab = id; toolOpen = null; ficheOpen = null; dciOpen = null; render(); }}, svg(icon), label);
-  return h("nav", {class:"nav"}, h("div", {class:"nav-brand"}, h("span", {class:"logo", "aria-hidden":"true"}, "JC"), h("span", null, "Learn JC", h("small", null, "Le coach du conseiller"))), item("news","Accueil",ICON.news), item("home","Apprendre",ICON.path), item("dci","DCI",ICON.house), item("tools","Outils",ICON.calc), item("fiches","Fiches",ICON.book), item("profile","Profil",ICON.user));
+  const item = (id, label, icon) => h("button", {"aria-current": tab === id ? "page" : null, onclick:() => { tab = id; toolOpen = null; ficheOpen = null; immoOpen = null; render(); }}, svg(icon), label);
+  return h("nav", {class:"nav"}, h("div", {class:"nav-brand"}, h("span", {class:"logo", "aria-hidden":"true"}, "JC"), h("span", null, "Learn JC", h("small", null, "Le coach du conseiller"))), item("news","Accueil",ICON.news), item("home","Apprendre",ICON.path), item("immo","Immo",ICON.house), item("tools","Outils",ICON.calc), item("fiches","Fiches",ICON.book), item("profile","Profil",ICON.user));
 }
 
 /* ---------- Accueil : marchés et actualités ---------- */
@@ -746,7 +757,10 @@ function homeView(body){
   body.append(block(ICON.target, "g", "Ta journée", x + " / " + S.goal + " XP",
     h("div", {class:"day"}, h("div", {class:"ringwrap"}, ring, h("b", null, pct + "%")),
       h("div", null, h("b", null, pct >= 100 ? "Objectif atteint 🎉" : x ? "Encore " + (S.goal - x) + " XP" : "Prêt à commencer ?"), h("p", {class:"muted"}, "Série : " + S.streak + " jour" + (S.streak > 1 ? "s" : "") + " · environ 20 min par jour")))));
-  body.append(block(ICON.house, "v", "Préparer la DCI", "crédit immobilier", row(ICON.house, "v", "Cours et fiches DCI", "Les 12 modules de la formation", () => { tab = "dci"; dciPart = "cours"; dciOpen = null; render(); }), row(ICON.target, "o", "Quiz et examens DCI", "Une partie à part, avec examen en conditions réelles", () => { tab = "dci"; dciPart = "quiz"; dciOpen = null; render(); })));
+  body.append(block(ICON.house, "v", "Crédit immobilier", "cours complet",
+    row(ICON.house, "v", "Le cours complet", "13 modules : règles nationales, couple, prêts, garanties, calculs", () => { tab = "immo"; immoPart = "cours"; immoOpen = null; render(); }),
+    row(ICON.target, "o", "Quiz et examens", "Une partie à part, avec examen en conditions réelles", () => { tab = "immo"; immoPart = "quiz"; immoOpen = null; render(); }),
+    row(ICON.calc, "b", "Atelier calculs", "Des chiffres neufs à chaque exercice, corrigés pas à pas", () => { tab = "immo"; immoPart = "calc"; immoOpen = null; render(); })));
   const due = dueIds().length;
   body.append(block(ICON.bolt, "o", "S'entraîner", null,
     row(ICON.loop, "g", "Révisions", due ? due + " question" + (due > 1 ? "s" : "") + " à revoir" : "Rien d'urgent, tes points faibles", startReview, due ? h("span", {class:"badge-n"}, due) : null),
@@ -798,9 +812,9 @@ function fichesView(body){
   groups.forEach(([g, ids], gi) => body.append(block(ICON.book, ["g","b","v","o","g"][gi], g, ids.length + " fiches",
     ...ids.map(id => { const u = DATA.unitById[id], i = DATA.units.indexOf(u), col = UCOL[i % UCOL.length];
       return h("button", {class:"row", onclick:() => { ficheOpen = id; render(); }}, h("span", {class:"unit-badge sm", style:"background:" + col[1] + ";color:" + col[0]}, String(i+1).padStart(2,"0")), h("span", {class:"tx"}, h("b", null, u.titre), h("small", null, u.fiche.intro.split(". ")[0] + ".")), svg(ICON.chev)); }))));
-  if (DATA.dci) body.append(block(ICON.house, "v", "Fiches DCI · crédit immobilier", "12 fiches",
-    h("button", {class:"dl", onclick:() => downloadFile("dci-recueil.pdf", "Fiches DCI - recueil.pdf")}, svg(ICON.dl), "Les 12 fiches DCI en PDF"),
-    ...DATA.dci.modules.map(m => h("button", {class:"row", onclick:() => { tab = "dci"; dciOpen = m.id; render(); }}, h("span", {class:"unit-badge sm dci-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, m.intro.split(". ")[0] + ".")), svg(ICON.chev)))));
+  if (DATA.immo) body.append(block(ICON.house, "v", "Fiches crédit immobilier", DATA.immo.modules.length + " fiches",
+    h("button", {class:"dl", onclick:() => downloadFile("immo-recueil.pdf", "Credit immobilier - fiches.pdf")}, svg(ICON.dl), "Les " + DATA.immo.modules.length + " fiches en PDF"),
+    ...DATA.immo.modules.map(m => h("button", {class:"row", onclick:() => { tab = "immo"; immoOpen = m.id; render(); }}, h("span", {class:"unit-badge sm immo-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, m.intro.split(". ")[0] + ".")), svg(ICON.chev)))));
 }
 function ficheDetail(body, u){
   const f = u.fiche, idx = DATA.units.indexOf(u) + 1;
@@ -1757,88 +1771,130 @@ const TOOL_SPECS_V4 = {
 Object.assign(TOOL_SPECS, TOOL_SPECS_V4);
 
 
-/* ---------- DCI : partie dédiée au crédit immobilier ---------- */
-const dciPdf = m => "dci-" + String(m.n).padStart(2,"0") + "-" + m.id + ".pdf";
-function startDci(id){
-  const pool = DATA.dci.questions.filter(q => q.u === id);
+/* ---------- Crédit immobilier : cours complet, quiz, examens et atelier calculs ---------- */
+const immoPdf = m => "immo-" + String(m.n).padStart(2,"0") + ".pdf";
+function startImmo(id){
+  const pool = DATA.immo.questions.filter(q => q.u === id);
   const due = new Set(dueIds(q => q.u === id));
   const pick = shuffle(pool.filter(q => due.has(q.id))).concat(shuffle(pool.filter(q => !due.has(q.id)))).slice(0, 12);
-  newLesson("dci", shuffle(pick), {du:id});
+  newLesson("immo", shuffle(pick), {du:id});
 }
-function startDciQuick(){ newLesson("dciquick", shuffle(DATA.dci.questions).slice(0, 10)); }
-function startDciRev(){
-  let ids = dueIds(isDci);
-  if (!ids.length) ids = Object.keys(S.cards).filter(id => DATA.byId[id] && isDci(DATA.byId[id]) && S.cards[id].box <= 2);
+function startImmoQuick(){ newLesson("immoquick", shuffle(DATA.immo.questions).slice(0, 10)); }
+function startImmoRev(){
+  let ids = dueIds(isImmo);
+  if (!ids.length) ids = Object.keys(S.cards).filter(id => DATA.byId[id] && isImmo(DATA.byId[id]) && S.cards[id].box <= 2);
   if (!ids.length){ toast("Rien à revoir pour l'instant : fais d'abord un quiz"); return; }
-  newLesson("dcirev", shuffle(ids).slice(0, 15).map(id => DATA.byId[id]));
+  newLesson("immorev", shuffle(ids).slice(0, 15).map(id => DATA.byId[id]));
 }
-function weakMods(){ return DATA.dci.modules.slice().sort((a, b) => (S.dci[a.id] ?? -1) - (S.dci[b.id] ?? -1) || a.n - b.n).slice(0, 3); }
-function startDciWeak(){ const w = new Set(weakMods().map(m => m.id)); newLesson("dciweak", shuffle(DATA.dci.questions.filter(q => w.has(q.u))).slice(0, 12)); }
-function startDciChrono(){
-  newLesson("dcichrono", shuffle(DATA.dci.questions.filter(q => q.t === "qcm" || q.t === "vf")), {end: Date.now() + 90000, chrono:true});
+function weakMods(){ return DATA.immo.modules.slice().sort((a, b) => (S.immo[a.id] ?? -1) - (S.immo[b.id] ?? -1) || a.n - b.n).slice(0, 3); }
+function startImmoWeak(){ const w = new Set(weakMods().map(m => m.id)); newLesson("immoweak", shuffle(DATA.immo.questions.filter(q => w.has(q.u))).slice(0, 12)); }
+function startImmoChrono(){
+  newLesson("immochrono", shuffle(DATA.immo.questions.filter(q => q.t === "qcm" || q.t === "vf")), {end: Date.now() + 90000, chrono:true});
   L.timer = setInterval(() => { if (!L || !L.chrono) return; const left = Math.max(0, Math.ceil((L.end - Date.now())/1000)); const el = document.getElementById("timer"); if (el) el.textContent = left + " s"; if (left <= 0) finish(); }, 250);
 }
-function startDciReal(){
-  const Q = DATA.dci.questions.filter(q => q.t !== "paires"), out = [];
-  DATA.dci.modules.forEach(m => out.push(...shuffle(Q.filter(q => q.u === m.id)).slice(0, 4)));
-  const used = new Set(out.map(q => q.id)); out.push(...shuffle(Q.filter(q => !used.has(q.id))).slice(0, 2));
-  newLesson("dcireal", shuffle(out));
-  L.timer = setInterval(() => { if (!L || L.mode !== "dcireal" || L.state === "end") return; const el = document.getElementById("timer"); if (el) el.textContent = (L.i + 1) + " / " + L.total + " · " + mmss((Date.now() - L.t0) / 1000); }, 1000);
+function startImmoReal(){
+  // 4 questions par module, correction seulement à la fin
+  const Q = DATA.immo.questions.filter(q => q.t !== "paires"), out = [];
+  DATA.immo.modules.forEach(m => out.push(...shuffle(Q.filter(q => q.u === m.id)).slice(0, 4)));
+  newLesson("immoreal", shuffle(out));
+  L.timer = setInterval(() => { if (!L || L.mode !== "immoreal" || L.state === "end") return; const el = document.getElementById("timer"); if (el) el.textContent = (L.i + 1) + " / " + L.total + " · " + mmss((Date.now() - L.t0) / 1000); }, 1000);
 }
-const DCI_START = {dciquick:startDciQuick, dcirev:startDciRev, dciweak:startDciWeak};
-function startDciExam(){
-  // 30 questions réparties sur les 12 modules (2 ou 3 par module)
-  const Q = DATA.dci.questions, out = [];
-  DATA.dci.modules.forEach((m, i) => out.push(...shuffle(Q.filter(q => q.u === m.id)).slice(0, i < 6 ? 3 : 2)));
-  newLesson("dciexam", shuffle(out));
+const IMMO_START = {immoquick:startImmoQuick, immorev:startImmoRev, immoweak:startImmoWeak};
+function startImmoExam(){
+  // 30 questions : 3 pour les 4 premiers modules, 2 pour les autres
+  const Q = DATA.immo.questions, out = [];
+  DATA.immo.modules.forEach((m, i) => out.push(...shuffle(Q.filter(q => q.u === m.id)).slice(0, i < 4 ? 3 : 2)));
+  newLesson("immoexam", shuffle(out));
 }
-function dciView(body){
-  if (!DATA.dci){ body.append(pageTitle("DCI", "Chargement…")); return; }
-  if (dciOpen) return dciDetail(body, DATA.unitById[dciOpen]);
-  const M = DATA.dci.modules, done = M.filter(m => (S.dci[m.id] || 0) >= 80).length;
-  body.append(pageTitle("DCI · Crédit immobilier", "Une partie à part : ta progression ici ne se mélange pas avec le reste de l'appli."));
-  body.append(h("div", {class:"seg dci-switch", role:"group", "aria-label":"Partie DCI"}, [["cours", "Cours et fiches"], ["quiz", "Quiz et examens"]].map(([k, lab]) => h("button", {"aria-pressed": dciPart === k ? "true" : "false", onclick:() => { dciPart = k; render(); }}, lab))));
-  if (dciPart === "quiz") return dciQuiz(body);
+
+/* Atelier calculs : exercices générés par immo-calc.js */
+const CLVL = ["Facile", "Normal", "Expert"];
+const CALC_MODES = ["icalc", "icalcfam", "idossier", "icalcdefi"];
+const isCalcMode = m => CALC_MODES.includes(m);
+const calcLvl = () => S.calcLvl || 2;
+const calcFamTitle = id => { const f = window.ImmoCalc && window.ImmoCalc.families.find(x => x.id === id); return f ? f.titre : "Calcul"; };
+function calcReady(){ if (!window.ImmoCalc){ toast("L'atelier se charge, réessaie dans un instant"); return false; } return true; }
+function startCalcSerie(){ if (!calcReady()) return; const lv = calcLvl(); newLesson("icalc", window.ImmoCalc.serie(10, lv), {clvl:lv}); }
+function startCalcFam(f){ if (!calcReady()) return; const lv = calcLvl(); newLesson("icalcfam", window.ImmoCalc.serie(8, lv, [f]), {clvl:lv, cfam:f}); }
+function startDossier(){ if (!calcReady()) return; const d = window.ImmoCalc.dossier(); newLesson("idossier", d.qs, {clvl:3}); }
+function startCalcDefi(){ if (!calcReady()) return; newLesson("icalcdefi", window.ImmoCalc.serie(10, 3), {clvl:3, nohint:true}); }
+const CALC_START = {icalc:startCalcSerie, icalcfam:startCalcFam, idossier:startDossier, icalcdefi:startCalcDefi};
+
+function immoView(body){
+  if (!DATA.immo){ body.append(pageTitle("Crédit immobilier", "Chargement…")); return; }
+  if (immoOpen) return immoDetail(body, DATA.unitById[immoOpen]);
+  const M = DATA.immo.modules, done = M.filter(m => (S.immo[m.id] || 0) >= 80).length;
+  body.append(pageTitle("Crédit immobilier", "Le cours complet : les règles nationales, valables dans toutes les banques. Ta progression ici est suivie à part."));
+  body.append(h("div", {class:"seg immo-switch", role:"group", "aria-label":"Partie crédit immobilier"}, [["cours", "Cours"], ["quiz", "Quiz"], ["calc", "Calculs"]].map(([k, lab]) => h("button", {"aria-pressed": immoPart === k ? "true" : "false", onclick:() => { immoPart = k; render(); }}, lab))));
+  if (immoPart === "quiz") return immoQuiz(body);
+  if (immoPart === "calc") return immoCalc(body);
   const pct = Math.round(100 * done / M.length);
-  body.append(block(ICON.target, "g", "Ta préparation", done + " / " + M.length + " modules",
-    h("div", {class:"dci-prog"}, h("div", {class:"bar"}, h("i", {style:"width:" + pct + "%"})),
-      h("p", {class:"muted"}, "Un module est maîtrisé à 80 % de bonnes réponses du premier coup. Meilleur examen blanc : " + (S.best.dciExam || 0) + " %.")),
-    h("div", {class:"dci-actions"},
-      h("button", {class:"big", onclick:() => { dciPart = "quiz"; render(); window.scrollTo(0,0); }}, "Aller aux quiz et examens"),
-      h("button", {class:"ghost", onclick:() => downloadFile("dci-recueil.pdf", "Fiches DCI - recueil.pdf")}, svg(ICON.dl), "Toutes les fiches en PDF"))));
-  const groups = [["Le cadre", [1,2]], ["Le projet et les prêts réglementés", [3,4,5,6]], ["Les autres prêts et les techniques", [7,8]], ["Assurance et garanties", [9,10]], ["Le dossier, de l'étude au suivi", [11,12]]];
-  groups.forEach(([g, ns], gi) => body.append(block(ICON.house, ["g","b","v","o","g"][gi], g, null, ...ns.map(n => {
-    const m = M.find(x => x.n === n), sc = S.dci[m.id], col = sc === undefined ? "" : sc >= 80 ? "ok" : "mid";
-    return h("button", {class:"row", onclick:() => { dciOpen = m.id; render(); window.scrollTo(0,0); }},
-      h("span", {class:"unit-badge sm dci-n"}, String(n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, DATA.dci.questions.filter(q => q.u === m.id).length + " questions")),
-      sc === undefined ? null : h("span", {class:"score " + col}, sc + " %"), svg(ICON.chev)); }))));
-  body.append(h("p", {class:"foot-note"}, DATA.dci.meta.avertissement));
+  body.append(block(ICON.target, "g", "Ta progression", done + " / " + M.length + " modules",
+    h("div", {class:"immo-prog"}, h("div", {class:"bar"}, h("i", {style:"width:" + pct + "%"})),
+      h("p", {class:"muted"}, "Un module est maîtrisé à 80 % de bonnes réponses du premier coup. Meilleur examen blanc : " + (S.best.immoExam || 0) + " %.")),
+    h("div", {class:"immo-actions"},
+      h("button", {class:"big", onclick:() => { immoPart = "quiz"; render(); window.scrollTo(0,0); }}, "Aller aux quiz et examens"),
+      h("button", {class:"ghost", onclick:() => downloadFile("immo-recueil.pdf", "Credit immobilier - fiches.pdf")}, svg(ICON.dl), "Toutes les fiches en PDF"))));
+  const groups = [["Les règles du jeu", [1,2,3]], ["Le couple et le projet", [4,5]], ["Les prêts", [6,7,8]], ["Protéger le prêt", [9,10]], ["Après l'offre, et l'investisseur", [11,12]], ["Les calculs", [13]]];
+  groups.forEach(([g, ns], gi) => body.append(block(gi === 5 ? ICON.calc : ICON.house, ["g","b","v","o","g","b"][gi], g, null, ...ns.map(n => {
+    const m = M.find(x => x.n === n); if (!m) return null; const sc = S.immo[m.id], col = sc === undefined ? "" : sc >= 80 ? "ok" : "mid";
+    return h("button", {class:"row", onclick:() => { immoOpen = m.id; render(); window.scrollTo(0,0); }},
+      h("span", {class:"unit-badge sm immo-n"}, String(n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, DATA.immo.questions.filter(q => q.u === m.id).length + " questions")),
+      sc === undefined ? null : h("span", {class:"score " + col}, sc + " %"), svg(ICON.chev)); }),
+    gi === 5 ? row(ICON.bolt, "o", "Atelier calculs", "16 types d'exercices, 3 niveaux, dossier client complet", () => { immoPart = "calc"; render(); window.scrollTo(0,0); }) : null)));
+  body.append(h("p", {class:"foot-note"}, DATA.immo.meta.avertissement + " Mise à jour : " + DATA.immo.meta.maj + "."));
 }
-function dciQuiz(body){
-  const Q = DATA.dci.questions, st = S.dciStats || {answered:0, correct:0}, due = dueIds(isDci).length;
-  const seen = Object.keys(S.cards).filter(id => DATA.byId[id] && isDci(DATA.byId[id])).length;
-  body.append(block(ICON.target, "g", "Tes chiffres DCI", null, h("div", {class:"tiles"},
+function immoQuiz(body){
+  const Q = DATA.immo.questions, st = S.immoStats || {answered:0, correct:0}, due = dueIds(isImmo).length, nm = DATA.immo.modules.length;
+  const seen = Object.keys(S.cards).filter(id => DATA.byId[id] && isImmo(DATA.byId[id])).length;
+  body.append(block(ICON.target, "g", "Tes chiffres", null, h("div", {class:"tiles"},
     h("div", {class:"tile"}, h("b", null, seen + " / " + Q.length), h("small", null, "questions déjà vues")),
     h("div", {class:"tile"}, h("b", null, st.answered ? Math.round(100 * st.correct / st.answered) + " %" : "—"), h("small", null, "de bonnes réponses")),
-    h("div", {class:"tile"}, h("b", null, (S.best.dciReal || 0) + " %"), h("small", null, "meilleur examen")),
+    h("div", {class:"tile"}, h("b", null, (S.best.immoReal || 0) + " %"), h("small", null, "meilleur examen")),
     h("div", {class:"tile"}, h("b", null, String(due)), h("small", null, "à revoir aujourd'hui")))));
   const wk = weakMods();
   body.append(block(ICON.bolt, "b", "Quiz", "s'entraîner",
-    row(ICON.bolt, "b", "Quiz rapide", "10 questions au hasard sur les 12 modules", startDciQuick),
-    row(ICON.refresh || ICON.bolt, "o", "Mes erreurs", due ? due + " question" + (due > 1 ? "s" : "") + " à revoir aujourd'hui" : "Les questions ratées reviennent ici", startDciRev),
-    row(ICON.target, "v", "Mes points faibles", "12 questions sur " + wk.map(m => "DCI " + m.n).join(", "), startDciWeak),
-    row(ICON.clock || ICON.bolt, "g", "Sprint 90 secondes", "Un maximum de bonnes réponses · record " + (S.best.dciChrono || 0), startDciChrono)));
-  body.append(block(ICON.house, "v", "Quiz par module", "12 modules", ...DATA.dci.modules.map(m => { const sc = S.dci[m.id];
-    return h("button", {class:"row", onclick:() => startDci(m.id)}, h("span", {class:"unit-badge sm dci-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, "12 questions")),
+    row(ICON.bolt, "b", "Quiz rapide", "10 questions au hasard sur les " + nm + " modules", startImmoQuick),
+    row(ICON.refresh || ICON.bolt, "o", "Mes erreurs", due ? due + " question" + (due > 1 ? "s" : "") + " à revoir aujourd'hui" : "Les questions ratées reviennent ici", startImmoRev),
+    row(ICON.target, "v", "Mes points faibles", "12 questions sur les modules " + wk.map(m => m.n).join(", "), startImmoWeak),
+    row(ICON.clock || ICON.bolt, "g", "Sprint 90 secondes", "Un maximum de bonnes réponses · record " + (S.best.immoChrono || 0), startImmoChrono)));
+  body.append(block(ICON.house, "v", "Quiz par module", nm + " modules", ...DATA.immo.modules.map(m => { const sc = S.immo[m.id], nq = Q.filter(q => q.u === m.id).length;
+    return h("button", {class:"row", onclick:() => startImmo(m.id)}, h("span", {class:"unit-badge sm immo-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, Math.min(12, nq) + " questions par série")),
       sc === undefined ? null : h("span", {class:"score " + (sc >= 80 ? "ok" : "mid")}, sc + " %"), svg(ICON.chev)); })));
   body.append(block(ICON.target, "o", "Examens", "se tester",
-    row(ICON.target, "o", "Examen en conditions réelles", "50 questions sur tous les modules · chrono · correction seulement à la fin", startDciReal),
-    row(ICON.target, "b", "Examen blanc guidé", "30 questions · correction après chaque question", startDciExam),
-    h("p", {class:"muted", style:"font-size:13px;margin-top:6px"}, "Pas de note officielle ici : vise 80 % ou plus avant l'examen.")));
-  const H = (S.dciHist || []).slice(0, 10), NAMES = {dcireal:"Examen réel", dciexam:"Examen guidé", dciquick:"Quiz rapide", dcirev:"Mes erreurs", dciweak:"Points faibles", dcichrono:"Sprint 90 s", dci:"Module"};
+    row(ICON.target, "o", "Examen en conditions réelles", (nm * 4) + " questions sur tous les modules · chrono · correction seulement à la fin", startImmoReal),
+    row(ICON.target, "b", "Examen blanc guidé", "30 questions · correction après chaque question", startImmoExam),
+    h("p", {class:"muted", style:"font-size:13px;margin-top:6px"}, "Vise 80 % ou plus. Pour les calculs, l'atelier propose des exercices sans fin.")));
+  const H = (S.immoHist || []).slice(0, 10), NAMES = {immoreal:"Examen réel", immoexam:"Examen guidé", immoquick:"Quiz rapide", immorev:"Mes erreurs", immoweak:"Points faibles", immochrono:"Sprint 90 s", immo:"Module"};
   body.append(block(ICON.book, "g", "Historique", H.length ? H.length + " dernières séries" : null,
-    H.length ? h("div", {class:"hist"}, ...H.map(x => h("div", {class:"hist-row"}, h("span", null, x.d.split("-").reverse().slice(0, 2).join("/")), h("b", null, NAMES[x.m] + (x.du ? " " + DATA.unitById[x.du].n : "")), h("span", {class:"muted"}, x.s ? mmss(x.s) : ""), h("span", {class:"score " + (x.pct >= 80 ? "ok" : "mid")}, x.m === "dcichrono" ? x.n + " rép." : x.pct + " %"))))
-      : h("p", {class:"muted"}, "Tes quiz et examens DCI s'afficheront ici.")));
+    H.length ? h("div", {class:"hist"}, ...H.map(x => h("div", {class:"hist-row"}, h("span", null, x.d.split("-").reverse().slice(0, 2).join("/")), h("b", null, (NAMES[x.m] || "Série") + (x.du && DATA.unitById[x.du] ? " " + DATA.unitById[x.du].n : "")), h("span", {class:"muted"}, x.s ? mmss(x.s) : ""), h("span", {class:"score " + (x.pct >= 80 ? "ok" : "mid")}, x.m === "immochrono" ? x.n + " rép." : x.pct + " %"))))
+      : h("p", {class:"muted"}, "Tes quiz et examens s'afficheront ici.")));
+}
+function immoCalc(body){
+  if (!window.ImmoCalc){ body.append(h("p", {class:"muted"}, "Chargement de l'atelier…")); return; }
+  const st = S.calcStats || {answered:0, correct:0}, lv = calcLvl(), F = window.ImmoCalc.families;
+  body.append(block(ICON.calc, "g", "Atelier calculs", "calculatrice autorisée", h("div", {class:"tiles"},
+    h("div", {class:"tile"}, h("b", null, String(st.answered)), h("small", null, "calculs faits")),
+    h("div", {class:"tile"}, h("b", null, st.answered ? Math.round(100 * st.correct / st.answered) + " %" : "—"), h("small", null, "de réussite")),
+    h("div", {class:"tile"}, h("b", null, (S.best.dossier || 0) + " %"), h("small", null, "meilleur dossier")),
+    h("div", {class:"tile"}, h("b", null, (S.best.defi || 0) + " %"), h("small", null, "meilleur défi expert"))),
+    h("p", {class:"muted", style:"font-size:13.5px;margin-top:10px"}, "Les chiffres changent à chaque exercice. Après chaque réponse : le corrigé pas à pas. Une erreur ? Un nouvel exercice du même type revient en fin de série.")));
+  body.append(block(ICON.target, "b", "Ton niveau", CLVL[lv - 1],
+    h("div", {class:"seg lvlseg", role:"group", "aria-label":"Niveau des calculs"}, CLVL.map((lab, i) => h("button", {"aria-pressed": lv === i + 1 ? "true" : "false", onclick:() => { S.calcLvl = i + 1; save(); render(); }}, lab))),
+    h("p", {class:"muted", style:"font-size:13.5px;margin-top:8px"}, ["Pourcentages, taux d'effort, frais, IRA, rendement : sans formule de prêt.", "La formule de la mensualité et du capital, les tranches du PTZ, l'assurance à deux.", "Capital restant dû, capacité avec assurance, révision de taux, rachat, durée, PTZ complet."][lv - 1])));
+  body.append(block(ICON.bolt, "o", "S'entraîner", null,
+    row(ICON.bolt, "o", "Série de 10 calculs", "Tous les thèmes mélangés · niveau " + CLVL[lv - 1], startCalcSerie),
+    row(ICON.house, "v", "Dossier client complet", "7 étapes : frais, besoin, mensualité, assurance, taux d'effort, reste à vivre, coût", startDossier),
+    row(ICON.target, "g", "Défi expert", "10 calculs difficiles, sans la formule affichée", startCalcDefi)));
+  body.append(block(ICON.percent, "b", "Par thème", F.length + " thèmes · 8 calculs",
+    ...F.map(f => row(ICON.calc, "b", f.titre, f.sub, () => startCalcFam(f.id)))));
+  body.append(block(ICON.book, "v", "Le formulaire", "à garder sous la main",
+    h("dl", {class:"formules"}, ...F.flatMap(f => [h("dt", null, f.titre), h("dd", null, f.formule)])),
+    h("div", {class:"actions-row", style:"margin-top:12px"}, h("button", {class:"dl", onclick:() => { immoOpen = "immo13"; immoPart = "cours"; render(); window.scrollTo(0,0); }}, svg(ICON.book), "Le cours des calculs"))));
+  const H = (S.calcHist || []).slice(0, 10), NAMES = {icalc:"Série", icalcfam:"Thème", idossier:"Dossier client", icalcdefi:"Défi expert"};
+  body.append(block(ICON.book, "g", "Historique", H.length ? H.length + " dernières séries" : null,
+    H.length ? h("div", {class:"hist"}, ...H.map(x => h("div", {class:"hist-row"}, h("span", null, x.d.split("-").reverse().slice(0, 2).join("/")), h("b", null, (NAMES[x.m] || "Série") + (x.f ? " · " + calcFamTitle(x.f) : "") + (x.m === "icalc" || x.m === "icalcfam" ? " · " + CLVL[(x.lv || 2) - 1] : "")), h("span", {class:"muted"}, x.s ? mmss(x.s) : ""), h("span", {class:"score " + (x.pct >= 80 ? "ok" : "mid")}, x.pct + " %"))))
+      : h("p", {class:"muted"}, "Tes séries de calculs s'afficheront ici.")));
 }
 function dtable(t){
   const num = t.lignes.every(r => r.slice(1).every(c => /^[\d≤ \u202f\u00a0,.%€+—-]+$/.test(c) || c.length < 12));
@@ -1847,12 +1903,12 @@ function dtable(t){
     h("tbody", null, t.lignes.map(r => h("tr", null, r.map(c => h("td", null, c))))))),
     t.entetes.length > 4 ? h("p", {class:"dtab-hint"}, "Fais glisser le tableau sur le côté pour tout voir.") : null);
 }
-function dciDetail(body, m){
-  body.append(h("div", {class:"backbar"}, h("button", {class:"iconbtn", "aria-label":"Retour aux modules", onclick:() => { dciOpen = null; render(); }}, svg(ICON.back)), h("span", null, "DCI")));
-  body.append(pageTitle(m.titre, "Module " + m.n + " sur 12" + (S.dci[m.id] !== undefined ? " · ton meilleur score : " + S.dci[m.id] + " %" : "")));
+function immoDetail(body, m){
+  body.append(h("div", {class:"backbar"}, h("button", {class:"iconbtn", "aria-label":"Retour aux modules", onclick:() => { immoOpen = null; render(); }}, svg(ICON.back)), h("span", null, "Crédit immobilier")));
+  body.append(pageTitle(m.titre, "Module " + m.n + " sur " + DATA.immo.modules.length + (S.immo[m.id] !== undefined ? " · ton meilleur score : " + S.immo[m.id] + " %" : "")));
   body.append(h("div", {class:"actions-row"},
-    h("button", {class:"dl alt", onclick:() => startDci(m.id)}, svg(ICON.bolt), "M'entraîner"),
-    h("button", {class:"dl", onclick:() => downloadFile(dciPdf(m), "DCI " + String(m.n).padStart(2,"0") + " - " + m.titre.replace(/[:\/]/g, "") + ".pdf")}, svg(ICON.dl), "PDF")));
+    h("button", {class:"dl alt", onclick:() => startImmo(m.id)}, svg(ICON.bolt), "M'entraîner"),
+    h("button", {class:"dl", onclick:() => downloadFile(immoPdf(m), "Credit immo " + String(m.n).padStart(2,"0") + " - " + m.court.replace(/[:\/,']/g, "") + ".pdf")}, svg(ICON.dl), "PDF")));
   body.append(h("div", {class:"f-intro"}, h("small", null, "En bref"), h("p", null, m.intro)));
   if (m.histoire) body.append(h("div", {class:"story"}, h("small", null, "En situation"), h("p", null, m.histoire)));
   body.append(block(ICON.spark, "g", "Comment ça marche", null, h("div", {class:"f-points"}, m.points.map((p, i) => h("div", {class:"f-point"}, h("span", null, i + 1), h("div", null, h("b", null, p[0]), h("p", null, p[1])))))));
@@ -1863,8 +1919,9 @@ function dciDetail(body, m){
   body.append(block(ICON.alert, "r", "Les pièges", null, h("div", {class:"f-pieges"}, m.pieges.map(p => h("div", null, h("b", null, p[0]), h("p", null, p[1]))))));
   body.append(block(ICON.book, "v", "Les mots à comprendre", null, h("dl", {class:"f-mots"}, ...m.mots.flatMap(x => [h("dt", null, x[0]), h("dd", null, x[1])]))));
   body.append(h("div", {class:"memo"}, h("small", null, "Le mémo"), h("p", null, m.memo)));
-  if (m.maj && m.maj.length) body.append(h("div", {class:"maj"}, h("small", null, "À jour 2026 · différent du support"), h("ul", null, m.maj.map(x => h("li", null, x)))));
-  body.append(h("div", {class:"actions-row end"}, h("button", {class:"dl alt", onclick:() => startDci(m.id)}, svg(ICON.bolt), "M'entraîner sur ce module")));
+  if (m.n === 13) body.append(h("div", {class:"actions-row"}, h("button", {class:"dl alt", onclick:() => { immoOpen = null; immoPart = "calc"; render(); window.scrollTo(0,0); }}, svg(ICON.calc), "Ouvrir l'atelier calculs")));
+  if (m.maj && m.maj.length) body.append(h("div", {class:"maj"}, h("small", null, "À jour 2026"), h("ul", null, m.maj.map(x => h("li", null, x)))));
+  body.append(h("div", {class:"actions-row end"}, h("button", {class:"dl alt", onclick:() => startImmo(m.id)}, svg(ICON.bolt), "M'entraîner sur ce module")));
 }
 
 /* ---------- Leçons ---------- */
@@ -1887,7 +1944,7 @@ function startLesson(u, l){
 }
 function startReview(){
   let ids = dueIds();
-  if (!ids.length) ids = Object.keys(S.cards).filter(id => DATA.byId[id] && !isDci(DATA.byId[id])).sort((a,b) => S.cards[a].box - S.cards[b].box).slice(0, 30);
+  if (!ids.length) ids = Object.keys(S.cards).filter(id => DATA.byId[id] && !isImmo(DATA.byId[id])).sort((a,b) => S.cards[a].box - S.cards[b].box).slice(0, 30);
   if (!ids.length){ toast("Fais d'abord une leçon"); tab = "home"; return render(); }
   newLesson("review", shuffle(ids).slice(0, 15).map(id => DATA.byId[id]));
 }
@@ -1923,19 +1980,20 @@ function check(){
   else if (q.t === "paires") ok = L.pm.errors === 0;
   else if (q.t === "ordre") ok = L.om.seq.every((v, k) => v === k);
   else ok = L.pick === q.a;
-  const st = L.mode.startsWith("dci") ? (S.dciStats = S.dciStats || {answered:0, correct:0}) : S.stats;
+  const st = isCalcMode(L.mode) ? (S.calcStats = S.calcStats || {answered:0, correct:0}) : L.mode.startsWith("immo") ? (S.immoStats = S.immoStats || {answered:0, correct:0}) : S.stats;
   st.answered++; if (ok) st.correct++;
-  if (L.mode === "dcireal"){
+  if (L.mode === "immoreal"){
     L.answers.push({q, ok, pick: q.t === "ordre" ? L.om.seq.slice() : L.pick});
     if (!ok){ L.missed = L.missed || {}; L.missed[q.u] = (L.missed[q.u] || 0) + 1; }
-    updateCard(q.id, ok); if (ok){ L.firstOk++; L.xp += 10; gainXp(10); }
+    if (!q.gen) updateCard(q.id, ok); if (ok){ L.firstOk++; L.xp += 10; gainXp(10); }
     save(); return next();
   }
   L.ok = ok; L.state = "shown";
   if (!it.retry && !ok){ L.missed = L.missed || {}; L.missed[q.u] = (L.missed[q.u] || 0) + 1; }
-  if (!it.retry){ updateCard(q.id, ok); if (ok){ L.firstOk++; const g = L.chrono ? 5 : 10; L.xp += g; gainXp(g); } }
+  if (!it.retry){ if (!q.gen) updateCard(q.id, ok); if (ok){ L.firstOk++; const g = L.chrono ? 5 : 10; L.xp += g; gainXp(g); } }
   else if (ok){ L.xp += 5; gainXp(5); }
-  if (!ok && ["lesson","review","calcs","dci","dciquick","dcirev","dciweak"].includes(L.mode) && (L.requeued[q.id] || 0) < 2){ L.requeued[q.id] = (L.requeued[q.id] || 0) + 1; L.queue.push({q, retry:true, review:it.review}); }
+  if (!ok && !it.retry && (L.mode === "icalc" || L.mode === "icalcfam") && q.fam){ const nq = window.ImmoCalc.gen(q.fam, q.l); L.queue.push({q:nq, retry:true}); }
+  if (!ok && ["lesson","review","calcs","immo","immoquick","immorev","immoweak"].includes(L.mode) && (L.requeued[q.id] || 0) < 2){ L.requeued[q.id] = (L.requeued[q.id] || 0) + 1; L.queue.push({q, retry:true, review:it.review}); }
   save();
   if (L.chrono){ L.answeredChrono = (L.answeredChrono || 0) + 1; if (Date.now() >= L.end) return finish(); return next(); }
   renderLesson();
@@ -1957,12 +2015,14 @@ function finish(){
     if (!was && L.l < 5) unlocked = LVL[L.l];
   }
   if (L.mode === "chrono") S.best.chrono = Math.max(S.best.chrono, L.firstOk);
-  if (L.mode === "dcichrono") S.best.dciChrono = Math.max(S.best.dciChrono || 0, L.firstOk);
+  if (L.mode === "immochrono") S.best.immoChrono = Math.max(S.best.immoChrono || 0, L.firstOk);
   if (L.mode === "exam") S.best.exam = Math.max(S.best.exam, pct);
-  if (L.mode === "dci"){ S.dci[L.du] = Math.max(S.dci[L.du] || 0, pct); }
-  if (L.mode === "dciexam") S.best.dciExam = Math.max(S.best.dciExam || 0, pct);
-  if (L.mode === "dcireal") S.best.dciReal = Math.max(S.best.dciReal || 0, pct);
-  if (L.mode.startsWith("dci")){ L.dur = Math.round((Date.now() - L.t0) / 1000); S.dciHist = S.dciHist || []; S.dciHist.unshift({d:today(), m:L.mode, du:L.du || null, pct, n:total, s:L.dur}); S.dciHist = S.dciHist.slice(0, 30); }
+  if (L.mode === "immo"){ S.immo[L.du] = Math.max(S.immo[L.du] || 0, pct); }
+  if (L.mode === "immoexam") S.best.immoExam = Math.max(S.best.immoExam || 0, pct);
+  if (L.mode === "immoreal") S.best.immoReal = Math.max(S.best.immoReal || 0, pct);
+  if (isCalcMode(L.mode)){ L.dur = Math.round((Date.now() - L.t0) / 1000); S.calcHist = S.calcHist || []; S.calcHist.unshift({d:today(), m:L.mode, f:L.cfam || null, lv:L.clvl || 3, pct, n:total, s:L.dur}); S.calcHist = S.calcHist.slice(0, 30);
+    if (L.mode === "idossier") S.best.dossier = Math.max(S.best.dossier || 0, pct); if (L.mode === "icalcdefi") S.best.defi = Math.max(S.best.defi || 0, pct); }
+  if (L.mode.startsWith("immo")){ L.dur = Math.round((Date.now() - L.t0) / 1000); S.immoHist = S.immoHist || []; S.immoHist.unshift({d:today(), m:L.mode, du:L.du || null, pct, n:total, s:L.dur}); S.immoHist = S.immoHist.slice(0, 30); }
   L.won = checkBadges();
   save();
   L.state = "end"; L.pct = pct; L.unlocked = unlocked; L.totalShown = total;
@@ -1990,15 +2050,16 @@ function renderLesson(){
   const progress = L.chrono ? 0 : Math.round(100 * L.i / L.queue.length);
   const top = h("div", {class:"lesson-top"}, h("button", {class:"iconbtn", "aria-label":"Quitter", onclick:quit}, svg(ICON.x)));
   if (L.chrono) top.append(h("div", {style:"flex:1;font-weight:700"}, "Bonnes réponses : " + L.firstOk), h("span", {class:"timer", id:"timer"}, Math.max(0, Math.ceil((L.end - Date.now())/1000)) + " s"));
-  else if (L.mode === "dcireal") top.append(h("div", {class:"bar", role:"progressbar", "aria-label":"Progression", "aria-valuenow":progress, "aria-valuemin":0, "aria-valuemax":100}, h("span", {style:"width:" + progress + "%"})), h("span", {class:"timer", id:"timer"}, (L.i + 1) + " / " + L.total + " · " + mmss((Date.now() - L.t0) / 1000)));
+  else if (L.mode === "immoreal") top.append(h("div", {class:"bar", role:"progressbar", "aria-label":"Progression", "aria-valuenow":progress, "aria-valuemin":0, "aria-valuemax":100}, h("span", {style:"width:" + progress + "%"})), h("span", {class:"timer", id:"timer"}, (L.i + 1) + " / " + L.total + " · " + mmss((Date.now() - L.t0) / 1000)));
   else top.append(h("div", {class:"bar", role:"progressbar", "aria-label":"Progression", "aria-valuenow":progress, "aria-valuemin":0, "aria-valuemax":100}, h("span", {style:"width:" + progress + "%"})));
   const body = h("div", {class:"lesson-body pop"});
   const chips = h("div", {class:"chips"}, h("span", {class:"chip"}, TYPES[q.t]));
   if (it.retry) chips.append(h("span", {class:"chip gold"}, "Deuxième chance"));
-  else if (it.review || L.mode === "review" || L.mode === "dcirev") chips.append(h("span", {class:"chip gold"}, "Révision"));
-  if (L.mode === "dcireal") chips.append(h("span", {class:"chip gold"}, "Examen · correction à la fin"));
-  chips.append(h("span", {class:"chip plain"}, String(q.u).startsWith("dci") ? "DCI " + DATA.unitById[q.u].n + " · " + DATA.unitById[q.u].court : DATA.unitById[q.u].court + " · " + LVL[q.l-1]));
+  else if (it.review || L.mode === "review" || L.mode === "immorev") chips.append(h("span", {class:"chip gold"}, "Révision"));
+  if (L.mode === "immoreal") chips.append(h("span", {class:"chip gold"}, "Examen · correction à la fin"));
+  chips.append(h("span", {class:"chip plain"}, q.gen ? (q.fam === "dossier" ? "Dossier client · étape " + (L.i + 1) + " / " + L.total : calcFamTitle(q.fam) + " · " + CLVL[q.l - 1]) : String(q.u).startsWith("immo") ? "Immo " + DATA.unitById[q.u].n + " · " + DATA.unitById[q.u].court : DATA.unitById[q.u].court + " · " + LVL[q.l-1]));
   body.append(chips, h("div", {class:"qtext"}, q.q));
+  if (q.gen && q.hint && !L.nohint && !shown) body.append(h("details", {class:"formule"}, h("summary", null, "Voir la formule"), h("p", null, q.hint)));
 
   if (q.t === "vf"){
     const g = h("div", {class:"vf"});
@@ -2012,6 +2073,7 @@ function renderLesson(){
     inp.addEventListener("keydown", e => { if (e.key === "Enter") check(); });
     body.append(h("label", {class:"calc", for:"calc-input"}, inp, q.suf ? h("span", null, q.suf) : null), h("p", {class:"hint"}, "Chiffres seulement, virgule acceptée."));
     if (!shown) setTimeout(() => { try{ inp.focus({preventScroll:true}); }catch(e){} }, 50);
+    if (shown && q.steps) body.append(h("div", {class:"corrige"}, h("small", null, "Corrigé pas à pas"), h("ol", null, ...q.steps.map(t => h("li", null, t))), q.x ? h("p", null, q.x) : null));
   } else if (q.t === "paires"){
     const P = L.pm, wrap = h("div", {class:"pairs"}), lc = h("div", {class:"col"}), rc = h("div", {class:"col"});
     P.left.forEach(k => lc.append(h("button", {class:"tile-btn" + (P.matched.has(k) ? " matched" : "") + (P.flash && P.flash[0] === k ? " flash" : ""), disabled: (P.matched.has(k) || shown) ? true : null, "aria-pressed": P.sel === k ? "true" : "false",
@@ -2042,10 +2104,11 @@ function renderLesson(){
         let good = q.t === "calc" ? nf.format(q.a) + (q.suf ? " " + q.suf : "") : q.t === "vf" ? (q.a ? "Vrai" : "Faux") : q.t === "ordre" ? q.o.map((x, i) => (i+1) + ". " + x).join("  ") : q.t === "paires" ? q.p.map(p => p[0] + " → " + p[1]).join(" · ") : q.c[q.a];
         foot.append(h("div", {class:"answer"}, (q.t === "paires" ? "" : "Bonne réponse : ") + good));
       }
-      if (q.t === "calc"){ const parts = q.x.split(/(?<=[.;])\s+(?=[A-ZÀ-ÖØ-Þ0-9(])/).map(t => t.replace(/[;.]$/, "")).filter(Boolean); foot.append(parts.length > 1 ? h("ol", {class:"xsteps"}, ...parts.map(t => h("li", null, t))) : h("p", {class:"explain"}, q.x)); } else foot.append(h("p", {class:"explain"}, q.x));
-      if (!L.ok && !it.retry && ["lesson","review","calcs","dci","dciquick","dcirev","dciweak"].includes(L.mode)) foot.append(h("small", {class:"muted"}, "Elle reviendra en fin de série."));
+      if (q.steps){ foot.append(h("p", {class:"explain"}, "Le corrigé détaillé est juste au-dessus.")); }
+      else if (q.t === "calc"){ const parts = q.x.split(/(?<=[.;])\s+(?=[A-ZÀ-ÖØ-Þ0-9(])/).map(t => t.replace(/[;.]$/, "")).filter(Boolean); foot.append(parts.length > 1 ? h("ol", {class:"xsteps"}, ...parts.map(t => h("li", null, t))) : h("p", {class:"explain"}, q.x)); } else foot.append(h("p", {class:"explain"}, q.x));
+      if (!L.ok && !it.retry && ["lesson","review","calcs","immo","immoquick","immorev","immoweak"].includes(L.mode)) foot.append(h("small", {class:"muted"}, "Elle reviendra en fin de série."));
       footBtn = h("button", {class:"big", onclick:next}, "Continuer");
-    } else footBtn = h("button", {class:"big", onclick:check, disabled: canCheck() ? null : true}, L.mode === "dcireal" ? (L.i + 1 === L.total ? "Terminer l'examen" : "Valider et passer à la suivante") : "Vérifier");
+    } else footBtn = h("button", {class:"big", onclick:check, disabled: canCheck() ? null : true}, L.mode === "immoreal" ? (L.i + 1 === L.total ? "Terminer l'examen" : "Valider et passer à la suivante") : "Vérifier");
     foot.append(footBtn); wrap.append(foot);
   }
   app.append(wrap);
@@ -2072,31 +2135,37 @@ function renderEnd(){
     if (L.unlocked) actions.prepend(h("button", {class:"big", onclick:() => openLevel(L.u, L.l + 1)}, "Niveau suivant : " + L.unlocked));
   }
   if (M === "chrono") actions.append(h("button", {class:"ghost", onclick:startChrono}, "Rejouer"));
-  if (M === "dci"){
+  if (isCalcMode(M)){
+    title = M === "idossier" ? "Dossier client terminé" : M === "icalcdefi" ? "Défi expert terminé" : "Série de calculs terminée";
+    msg = pct >= 80 ? "Très solide. Monte d'un niveau ou passe au dossier complet." : pct >= 50 ? "Relis les corrigés de tes erreurs, puis relance une série." : "Ouvre le module 13 pour revoir les formules, puis retente au niveau Facile.";
+    actions.append(h("button", {class:"ghost", onclick:() => CALC_START[M](L.cfam)}, M === "idossier" ? "Nouveau dossier" : "Nouvelle série"));
+    actions.append(h("button", {class:"ghost", onclick:() => { L = null; tab = "immo"; immoPart = "calc"; immoOpen = null; render(); }}, "Retour à l'atelier calculs"));
+  }
+  if (M === "immo"){
     title = pct >= 80 ? "Module maîtrisé" : pct >= 60 ? "Presque" : "À retravailler"; msg = pct >= 80 ? "Tes erreurs reviendront dans les révisions." : "Relis la fiche du module, puis relance une série.";
-    actions.append(h("button", {class:"ghost", onclick:() => startDci(L.du)}, "Nouvelle série"));
-    actions.append(h("button", {class:"ghost", onclick:() => { const u = L.du; L = null; tab = "dci"; dciOpen = u; render(); }}, "Voir la fiche du module"));
+    actions.append(h("button", {class:"ghost", onclick:() => startImmo(L.du)}, "Nouvelle série"));
+    actions.append(h("button", {class:"ghost", onclick:() => { const u = L.du; L = null; tab = "immo"; immoOpen = u; render(); }}, "Voir la fiche du module"));
   }
-  if (["dciquick","dcirev","dciweak"].includes(M)){
-    title = M === "dcirev" ? "Révision DCI terminée" : M === "dciweak" ? "Points faibles travaillés" : "Quiz DCI terminé"; msg = pct >= 80 ? "Très bien. Tes erreurs reviendront dans « Mes erreurs »." : "Tes erreurs reviendront dans « Mes erreurs ». Relis les fiches des modules concernés.";
-    actions.append(h("button", {class:"ghost", onclick:() => DCI_START[M]()}, "Relancer"));
-    actions.append(h("button", {class:"ghost", onclick:() => { L = null; tab = "dci"; dciPart = "quiz"; dciOpen = null; render(); }}, "Retour aux quiz DCI"));
+  if (["immoquick","immorev","immoweak"].includes(M)){
+    title = M === "immorev" ? "Révision terminée" : M === "immoweak" ? "Points faibles travaillés" : "Quiz crédit immobilier terminé"; msg = pct >= 80 ? "Très bien. Tes erreurs reviendront dans « Mes erreurs »." : "Tes erreurs reviendront dans « Mes erreurs ». Relis les fiches des modules concernés.";
+    actions.append(h("button", {class:"ghost", onclick:() => IMMO_START[M]()}, "Relancer"));
+    actions.append(h("button", {class:"ghost", onclick:() => { L = null; tab = "immo"; immoPart = "quiz"; immoOpen = null; render(); }}, "Retour aux quiz"));
   }
-  if (M === "dcichrono"){ title = L.firstOk + " bonnes réponses"; msg = "En 90 secondes, sur la DCI. Record : " + (S.best.dciChrono || 0) + "."; actions.append(h("button", {class:"ghost", onclick:startDciChrono}, "Rejouer")); }
-  if (M === "dcireal"){
-    title = "Examen DCI terminé"; msg = (pct >= 80 ? "Très bon niveau. " : pct >= 60 ? "Correct, mais revois les modules ci-dessous. " : "Il faut retravailler les modules ci-dessous. ") + "Durée : " + mmss(L.dur) + ".";
-    actions.append(h("button", {class:"ghost", onclick:startDciReal}, "Repasser un examen"));
+  if (M === "immochrono"){ title = L.firstOk + " bonnes réponses"; msg = "En 90 secondes, sur le crédit immobilier. Record : " + (S.best.immoChrono || 0) + "."; actions.append(h("button", {class:"ghost", onclick:startImmoChrono}, "Rejouer")); }
+  if (M === "immoreal"){
+    title = "Examen terminé"; msg = (pct >= 80 ? "Très bon niveau. " : pct >= 60 ? "Correct, mais revois les modules ci-dessous. " : "Il faut retravailler les modules ci-dessous. ") + "Durée : " + mmss(L.dur) + ".";
+    actions.append(h("button", {class:"ghost", onclick:startImmoReal}, "Repasser un examen"));
   }
-  if (M === "dciexam"){
-    title = "Examen blanc DCI"; msg = pct >= 80 ? "Très bon niveau." : pct >= 60 ? "Correct : revois les modules ci-dessous." : "Reprends les fiches des modules ci-dessous.";
-    actions.append(h("button", {class:"ghost", onclick:startDciExam}, "Nouvel examen blanc"));
+  if (M === "immoexam"){
+    title = "Examen blanc terminé"; msg = pct >= 80 ? "Très bon niveau." : pct >= 60 ? "Correct : revois les modules ci-dessous." : "Reprends les fiches des modules ci-dessous.";
+    actions.append(h("button", {class:"ghost", onclick:startImmoExam}, "Nouvel examen blanc"));
   }
   app.append(h("div", {class:"lesson"}, h("div", {class:"result pop"},
     M === "chrono" ? null : ring(pct), h("h2", null, title), h("p", {class:"muted", style:"max-width:40ch"}, msg),
     L.won && L.won.length ? h("div", {class:"chips", style:"justify-content:center"}, L.won.map(w => h("span", {class:"chip gold"}, "Badge : " + w))) : null,
-    (M === "dciexam" || M === "dcireal") && L.missed ? h("div", {class:"missed"}, h("b", null, "À revoir en priorité"), ...Object.entries(L.missed).sort((a,b) => b[1] - a[1]).map(([id, n]) => { const m = DATA.unitById[id]; return h("button", {class:"row", onclick:() => { L = null; tab = "dci"; dciOpen = id; render(); }}, h("span", {class:"ic r"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, n + " erreur" + (n > 1 ? "s" : ""))), svg(ICON.chev)); })) : null,
+    (M === "immoexam" || M === "immoreal") && L.missed ? h("div", {class:"missed"}, h("b", null, "À revoir en priorité"), ...Object.entries(L.missed).sort((a,b) => b[1] - a[1]).map(([id, n]) => { const m = DATA.unitById[id]; return h("button", {class:"row", onclick:() => { L = null; tab = "immo"; immoOpen = id; render(); }}, h("span", {class:"ic r"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, n + " erreur" + (n > 1 ? "s" : ""))), svg(ICON.chev)); })) : null,
     h("div", {class:"tiles"}, h("div", {class:"tile"}, h("b", null, "+" + L.xp), h("small", null, "XP gagnés")), h("div", {class:"tile"}, h("b", null, L.firstOk + " / " + L.totalShown), h("small", null, "du premier coup"))),
-    actions, M === "dcireal" ? correction() : null)));
+    actions, M === "immoreal" ? correction() : null)));
   window.scrollTo(0,0);
 }
 function mmss(sec){ sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + " min " + String(sec % 60).padStart(2, "0"); }
@@ -2117,7 +2186,7 @@ function correction(){
       h("div", {class:"seg", role:"group", "aria-label":"Filtre"}, [[true, "Mes erreurs (" + ko + ")"], [false, "Toutes (" + L.answers.length + ")"]].map(([v, lab]) => h("button", {"aria-pressed": onlyKo === v ? "true" : "false", onclick:() => { onlyKo = v; draw(); }}, lab)))));
     L.answers.forEach((a, i) => { if (onlyKo && a.ok) return; const q = a.q, m = DATA.unitById[q.u];
       box.append(h("div", {class:"corr-item " + (a.ok ? "ok" : "ko")},
-        h("small", {class:"muted"}, "Question " + (i+1) + " · DCI " + m.n + " · " + m.court),
+        h("small", {class:"muted"}, "Question " + (i+1) + " · Immo " + m.n + " · " + m.court),
         h("p", {class:"corr-q"}, q.q),
         h("p", null, h("b", null, a.ok ? "✓ Ta réponse : " : "✗ Ta réponse : "), fmtAns(q, a.pick)),
         a.ok ? null : h("p", null, h("b", null, "Bonne réponse : "), goodAns(q)),
@@ -2134,7 +2203,7 @@ document.addEventListener("keydown", e => {
 /* ---------- démarrage ---------- */
 fetch("questions.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   DATA = d; DATA.byId = {}; d.questions.forEach(q => DATA.byId[q.id] = q); DATA.unitById = {}; d.units.forEach(u => DATA.unitById[u.id] = u);
-  fetch("dci.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(x => { if (!x) return; DATA.dci = x; x.modules.forEach(m => DATA.unitById[m.id] = m); x.questions.forEach(q => DATA.byId[q.id] = q); if (!L && tab === "dci") render(); }).catch(() => {});
+  fetch("immo.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(x => { if (!x) return; DATA.immo = x; x.modules.forEach(m => DATA.unitById[m.id] = m); x.questions.forEach(q => DATA.byId[q.id] = q); if (!L && tab === "immo") render(); }).catch(() => {});
   if (!C) throw new Error("calc");
   load(); save(); render();
   const loadNews = () => fetch("news.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(n => { if (n && JSON.stringify(n) !== JSON.stringify(DATA.news)){ DATA.news = n; if (!L && tab === "news") render(); } }).catch(() => {});

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fiches DCI · Learn JC</title>
+<title>Fiches crédit immobilier · Learn JC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -79,15 +79,15 @@ dd{margin:0;color:#3C4642;font-size:8.7pt}
 (function(){
 const root = document.getElementById("root");
 const e = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
-fetch("dci.json").then(r => r.json()).then(d => {
+fetch("immo.json").then(r => r.json()).then(d => {
   const only = location.hash.slice(1);
   const mods = only ? d.modules.filter(m => m.id === only) : d.modules;
   let html = "";
-  if (!only) html += '<section class="cover"><div class="kicker">Learn JC · DCI</div><h1>Fiches de révision DCI · Crédit immobilier</h1><p class="lead">Les 12 modules de la formation, en clair : l\'essentiel, une situation client, les chiffres à connaître, un exemple chiffré, les pièges, le vocabulaire et un mémo.</p><div class="toc">' +
+  if (!only) html += '<section class="cover"><div class="kicker">Learn JC · Crédit immobilier</div><h1>Le crédit immobilier · fiches de cours</h1><p class="lead">Les ' + d.modules.length + ' modules du cours, en clair : les règles nationales, une situation client, les chiffres à connaître, les tableaux, un exemple chiffré, les pièges, le vocabulaire et un mémo.</p><div class="toc">' +
     d.modules.map(m => '<span>' + String(m.n).padStart(2,"0") + '</span>' + e(m.titre)).join("<br>") + '</div><p style="margin-top:10mm;font-size:8.5pt;color:var(--muted)">' + e(d.meta.avertissement) + ' Mise à jour : ' + e(d.meta.maj) + '.</p></section>';
   mods.forEach(m => {
     const N = String(m.n).padStart(2,"0"), sch = m.schemas || [];
-    html += '<section class="fiche"><div class="kicker">DCI · Module ' + N + ' / 12</div><h1>' + e(m.titre) + '</h1>' +
+    html += '<section class="fiche"><div class="kicker">Crédit immobilier · Module ' + N + ' / ' + d.modules.length + '</div><h1>' + e(m.titre) + '</h1>' +
       '<div class="box intro"><small>En bref</small>' + e(m.intro) + '</div>' +
       (m.histoire ? '<div class="box story"><small>En situation</small>' + e(m.histoire) + '</div>' : '') +
       '<h2>Comment ça marche</h2><div class="points">' + m.points.map((p, k) => '<div class="pt"><span>' + (k+1) + '</span><div><b>' + e(p[0]) + '</b><p>' + e(p[1]) + '</p></div></div>').join("") + '</div>' +
@@ -98,8 +98,8 @@ fetch("dci.json").then(r => r.json()).then(d => {
       '<div class="cols"><div><h2>Les pièges</h2><div class="pg">' + m.pieges.map(p => '<div><b>' + e(p[0]) + '</b><p>' + e(p[1]) + '</p></div>').join("") + '</div></div>' +
       '<div><h2>Les mots à comprendre</h2><dl>' + m.mots.map(x => '<dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd>').join("") + '</dl></div></div>' +
       '<div class="box memo"><small>Le mémo</small>' + e(m.memo) + '</div>' +
-      ((m.maj || []).length ? '<div class="box maj"><small>À jour 2026 · différent du support</small><ul>' + m.maj.map(x => '<li>' + e(x) + '</li>').join("") + '</ul></div>' : '') +
-      '<div class="foot"><span>Learn JC · Fiche DCI ' + N + ' · ' + e(m.titre) + '</span><span>Mise à jour : ' + e(d.meta.maj) + '</span></div></section>';
+      ((m.maj || []).length ? '<div class="box maj"><small>À jour 2026</small><ul>' + m.maj.map(x => '<li>' + e(x) + '</li>').join("") + '</ul></div>' : '') +
+      '<div class="foot"><span>Learn JC · Crédit immobilier ' + N + ' · ' + e(m.titre) + '</span><span>Mise à jour : ' + e(d.meta.maj) + '</span></div></section>';
   });
   root.innerHTML = html;
   document.body.dataset.ready = "1";

@@ -2,7 +2,7 @@
 
 Le coach du conseiller.
 
-Appli de révision pour conseiller bancaire : 16 thèmes, 5 niveaux, révisions espacées, simulateurs et fiches mémo.
+Appli de révision pour conseiller bancaire : 16 thèmes, 5 niveaux, révisions espacées, simulateurs et fiches mémo, plus une partie complète sur le crédit immobilier (13 modules, quiz, examens et atelier de calculs).
 
 ## Contenu du dossier
 
@@ -14,6 +14,9 @@ Appli de révision pour conseiller bancaire : 16 thèmes, 5 niveaux, révisions 
 | `fiches.js` | Dessin des schémas des fiches |
 | `fiches.html` | Toutes les fiches, prêtes à imprimer |
 | `fiche-*.pdf` | Les fiches en PDF (une par thème + le recueil complet) |
+| `immo.json` | Le cours de crédit immobilier : 13 modules et leurs questions |
+| `immo-calc.js` | L'atelier calculs : exercices générés avec corrigé pas à pas |
+| `immo-fiches.html`, `immo-*.pdf` | Les fiches de crédit immobilier, à imprimer et en PDF |
 | `manifest.webmanifest`, `sw.js`, `icon-*.png` | Installation sur le téléphone et fonctionnement hors ligne |
 
 ## Mettre en ligne avec GitHub Pages
@@ -37,4 +40,4 @@ Remplacer le fichier modifié sur GitHub (**Add file → Upload files**), puis c
 
 La progression est enregistrée dans le navigateur de chaque appareil. Pour la transférer : **Profil → Générer et copier mon code**, puis **Restaurer depuis un code** sur l'autre appareil.
 
-Règles et taux vérifiés au 16 novembre 2026.
+Règles et taux vérifiés au 16 novembre 2026 (crédit immobilier : 13 décembre 2026).
