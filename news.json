@@ -1,77 +1,77 @@
 {
- "date": "2026-12-11",
- "titre": "Le point du matin · vendredi 11 décembre",
- "maj": "11/12/2026 à 9 h 09",
+ "date": "2026-12-12",
+ "titre": "Le point du matin · samedi 12 décembre",
+ "maj": "12/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 135,63 pts",
-   "variation": -1.52,
-   "note": "Ouverture du 11/12 · 9 h 00"
+   "valeur": "8 230,29 pts",
+   "variation": -0.37,
+   "note": "Clôture du 11/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,32 €",
-   "variation": -2.05,
-   "note": "Ouverture du 11/12 · 9 h 08"
+   "valeur": "15,49 €",
+   "variation": -0.96,
+   "note": "Clôture du 11/12"
   }
  ],
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 recule de 1,37 % après la hausse de la Fed",
-   "resume": "L'indice parisien a fini jeudi à 8 260,81 points, repassant sous les 8 300 points. Le relèvement des taux américains la veille et des doutes sur le financement de l'intelligence artificielle ont pesé sur les marchés.",
-   "impact": "Des clients en PEA ou en unités de compte peuvent voir leur valorisation baisser cette semaine : rappeler l'horizon de placement plutôt que réagir à une séance.",
-   "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html"
-  },
-  {
-   "tag": "Politique",
-   "titre": "Budget 2027 : retour à l'Assemblée et 49.3 attendu ce vendredi",
-   "resume": "Après l'échec de la commission mixte paritaire, le projet de loi de finances revient en nouvelle lecture à l'Assemblée ce vendredi, où le gouvernement devrait engager sa responsabilité sur la partie recettes. Des motions de censure sont prévues lundi 14 décembre, et l'exécutif vise une adoption définitive vers le 18 ou 19 décembre.",
-   "impact": "Aucune mesure fiscale 2027 n'est encore adoptée définitivement : ne rien présenter comme acquis à un client, notamment sur l'épargne et la transmission.",
-   "source": "LégiFiscal",
-   "url": "https://www.legifiscal.fr/actualites-fiscales/4775-plf-2027-echec-cmp-budget-repart-assemblee-probable-493.html"
-  },
-  {
-   "tag": "Paiements",
-   "titre": "Crédit Agricole : panne des virements instantanés et de Wero",
-   "resume": "Depuis lundi 7 décembre, un incident technique chez Crédit Agricole Payment Services a rendu indisponibles les virements instantanés et Wero ; certains virements sont partis en virement classique, crédité en 1 à 3 jours ouvrés. La banque a reconnu l'incident et présenté ses excuses, sans donner de date de rétablissement.",
-   "impact": "S'attendre à des appels de clients au débit déjà passé mais aux fonds non reçus : vérifier le statut de l'opération avant de conseiller de refaire un virement.",
-   "source": "Économie Matin",
-   "url": "https://www.economiematin.fr/panne-credit-agricole-virement-instantane-wero-decembre-2026"
-  },
-  {
-   "tag": "Taux",
-   "titre": "BCE : Philip Lane prépare le terrain pour une hausse le 17 décembre",
-   "resume": "Dans un entretien au Monde publié le 8 décembre, ce membre du directoire indique que la BCE prévoit de relever à nouveau ses taux, après les hausses de juin et septembre. L'énergie reste selon lui le principal moteur de l'inflation.",
-   "impact": "Une hausse renchérirait encore le crédit et pourrait soutenir la rémunération de l'épargne à court terme ; la décision ne sera connue que jeudi prochain.",
-   "source": "BCE",
-   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.fr.html"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : 3,80 % en moyenne sur 20 ans en décembre",
-   "resume": "Selon Meilleurtaux, les taux moyens négociés passent à 3,55 % sur 15 ans, 3,80 % sur 20 ans et 3,90 % sur 25 ans, en hausse sur un mois. Les offres bancaires ne restent valables que 5 à 7 jours et le taux d'usure est attendu vers 5,60 % au 1er janvier.",
-   "impact": "Pour un projet immobilier, chiffrer vite avec le barème en vigueur de la caisse régionale et prévenir le client que les conditions évoluent rapidement.",
-   "source": "Meilleurtaux",
-   "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Salaires 2027 : des augmentations très inégales selon les banques",
-   "resume": "Les caisses régionales du Crédit Agricole appliquent une hausse générale de 2,2 % depuis le 1er novembre, quand BPCE propose 1,6 % et BNP Paribas ou Société Générale des montants forfaitaires. À Crédit Agricole Assurances, les syndicats dénoncent un refus d'augmentation générale et une cinquantaine de salariés ont fait grève jeudi.",
-   "impact": "Information interne au secteur, utile pour comprendre le climat social du groupe, sans incidence directe pour les clients.",
-   "source": "MoneyVox (AFP)",
-   "url": "https://www.moneyvox.fr/banque/actualites/111666/negociations-salariales-a-deux-vitesses-dans-les-banques-francaises"
+   "titre": "Le CAC 40 termine la semaine en baisse d'environ 1,6 %",
+   "resume": "L'indice parisien a cédé 0,37 % vendredi, à 8 230,29 points, après un recul de 1,37 % la veille. La chute du pétrole a pénalisé les valeurs pétrolières, tandis que les doutes sur le financement de l'intelligence artificielle et la politique monétaire américaine pèsent toujours.",
+   "impact": "Les relevés de PEA, comptes-titres et unités de compte refléteront cette semaine agitée : rappeler l'horizon de placement et la diversification plutôt que commenter une séance.",
+   "source": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/newsContent/707529"
   },
   {
    "tag": "Bourse",
-   "titre": "TF1 et M6 signent leur projet de rapprochement",
-   "resume": "Le projet, signé le 9 décembre, valorise M6 à 1,9 milliard d'euros et ferait de Bouygues l'actionnaire de contrôle avec environ 45 % du nouvel ensemble, visé pour 2028. Jeudi, TF1 a progressé et M6 a reculé à la Bourse de Paris.",
-   "impact": "Des clients actionnaires de ces titres peuvent poser des questions sur l'opération : renvoyer vers les communications officielles des sociétés.",
+   "titre": "Les grandes banques reculent, l'IA inquiète sur le risque de crédit",
+   "resume": "Vendredi, Société Générale a perdu près de 2 % et BNP Paribas environ 1,6 %, Crédit Agricole S.A. finissant vers 15,49 €. Les investisseurs s'interrogent sur les crédits accordés pour financer les infrastructures d'IA, tandis que le rendement de l'OAT à 10 ans s'est légèrement détendu, autour de 4,4 %.",
+   "impact": "Des clients actionnaires du titre Crédit Agricole S.A. peuvent poser des questions : s'en tenir aux faits publiés et à la communication financière officielle du groupe.",
    "source": "Boursorama",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-flanche-apres-la-fed-1b48a715dd81711bafc80253c427675e"
+   "url": "https://boursorama.com/bourse/actualites/la-bourse-de-paris-limite-ses-pertes-grace-a-l-automobile-et-l-aerien-0c5b0fde1282d80ced6c318ab5e0420c"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget 2027 : nouvelle lecture et censure attendue lundi 14 décembre",
+   "resume": "Après l'échec de la commission mixte paritaire le 9 décembre, le projet de loi de finances est revenu vendredi à l'Assemblée, avec un recours au 49.3 sur la partie recettes ; des motions de censure doivent être examinées lundi. Le Sénat doit ensuite le relire, avant une lecture définitive envisagée vers les 18 ou 19 décembre.",
+   "impact": "Rien n'est définitivement voté : les mesures évoquées sur l'assurance-vie, les pensions ou la location meublée restent des projets à ne pas présenter comme acquis.",
+   "source": "NosParlementaires",
+   "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+  },
+  {
+   "tag": "Taux",
+   "titre": "BCE : une troisième hausse attendue jeudi, à 2,75 %",
+   "resume": "Les économistes s'attendent à ce que la BCE relève son taux de dépôt de 2,50 % à 2,75 % le 17 décembre, puis marque une pause. L'inflation de la zone euro a reculé à 3,7 % en novembre, contre 4 % en octobre.",
+   "impact": "Une hausse renchérirait encore le crédit et soutiendrait la rémunération de l'épargne à court terme ; attendre la décision officielle avant d'en parler comme d'un fait.",
+   "source": "La Banque Postale",
+   "url": "https://www.labanquepostale.com/newsroom-publications/etudes/etudes-economiques/actu-eco/2026/bce.html"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier autour de 4 %, les offres promotionnelles se multiplient",
+   "resume": "Les taux moyens tournent autour de 4 % et beaucoup de banques affichent désormais plus. Pour attirer les primo-accédants, plusieurs réseaux proposent des prêts bonifiés sur une partie du financement, dont Crédit Agricole à 2,49 % jusqu'au 31 décembre sur une fraction plafonnée du prêt.",
+   "impact": "Pour un primo-accédant, vérifier les conditions exactes de l'offre en vigueur dans la caisse régionale avant de chiffrer le projet, et préciser qu'elle ne couvre qu'une partie du prêt.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/credit/actualites/111638/credit-immobilier-de-0-a-2-49-les-derniers-taux-promo-des-banques-en-2026"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Livret A et LEP : forte hausse attendue au 1er février",
+   "resume": "Le Livret A et le LDDS rapportent 1,7 % et le LEP 2,5 % depuis août. Selon les projections, le Livret A pourrait dépasser 2,5 % et le LEP 3 % lors de la révision du 1er février 2027, qui n'est pas encore officielle.",
+   "impact": "Des clients peuvent demander s'il faut attendre pour placer : rappeler que les taux futurs ne sont que des prévisions et vérifier l'éligibilité au LEP des clients modestes.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027"
+  },
+  {
+   "tag": "Paiements",
+   "titre": "Panne Wero au Crédit Agricole : incident marqué résolu le 9 décembre",
+   "resume": "La page de statut de Wero a indiqué l'incident de Crédit Agricole Payment Services comme résolu mercredi midi, après deux jours de perturbation des virements instantanés. Pendant la panne, certains virements sont partis en virement classique, crédités sous 1 à 3 jours ouvrés.",
+   "impact": "En cas de réclamation, consulter le statut de l'opération avant tout nouvel envoi pour éviter un double paiement, et rappeler qu'aucun conseiller ne demande de codes pour « débloquer » Wero.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/panne-credit-agricole-wero-virement-debite-droits"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
