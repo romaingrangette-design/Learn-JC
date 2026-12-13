@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12",
- "titre": "Le point du matin · samedi 12 décembre",
- "maj": "12/12/2026 à 7 h 41",
+ "date": "2026-12-13",
+ "titre": "Le point du matin · dimanche 13 décembre",
+ "maj": "13/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
@@ -18,60 +18,60 @@
  ],
  "actus": [
   {
-   "tag": "Bourse",
-   "titre": "Le CAC 40 termine la semaine en baisse d'environ 1,6 %",
-   "resume": "L'indice parisien a cédé 0,37 % vendredi, à 8 230,29 points, après un recul de 1,37 % la veille. La chute du pétrole a pénalisé les valeurs pétrolières, tandis que les doutes sur le financement de l'intelligence artificielle et la politique monétaire américaine pèsent toujours.",
-   "impact": "Les relevés de PEA, comptes-titres et unités de compte refléteront cette semaine agitée : rappeler l'horizon de placement et la diversification plutôt que commenter une séance.",
-   "source": "ABC Bourse",
-   "url": "https://www.abcbourse.com/marches/newsContent/707529"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Les grandes banques reculent, l'IA inquiète sur le risque de crédit",
-   "resume": "Vendredi, Société Générale a perdu près de 2 % et BNP Paribas environ 1,6 %, Crédit Agricole S.A. finissant vers 15,49 €. Les investisseurs s'interrogent sur les crédits accordés pour financer les infrastructures d'IA, tandis que le rendement de l'OAT à 10 ans s'est légèrement détendu, autour de 4,4 %.",
-   "impact": "Des clients actionnaires du titre Crédit Agricole S.A. peuvent poser des questions : s'en tenir aux faits publiés et à la communication financière officielle du groupe.",
-   "source": "Boursorama",
-   "url": "https://boursorama.com/bourse/actualites/la-bourse-de-paris-limite-ses-pertes-grace-a-l-automobile-et-l-aerien-0c5b0fde1282d80ced6c318ab5e0420c"
-  },
-  {
    "tag": "Politique",
-   "titre": "Budget 2027 : nouvelle lecture et censure attendue lundi 14 décembre",
-   "resume": "Après l'échec de la commission mixte paritaire le 9 décembre, le projet de loi de finances est revenu vendredi à l'Assemblée, avec un recours au 49.3 sur la partie recettes ; des motions de censure doivent être examinées lundi. Le Sénat doit ensuite le relire, avant une lecture définitive envisagée vers les 18 ou 19 décembre.",
-   "impact": "Rien n'est définitivement voté : les mesures évoquées sur l'assurance-vie, les pensions ou la location meublée restent des projets à ne pas présenter comme acquis.",
-   "source": "NosParlementaires",
-   "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+   "titre": "Budget 2027 : quatre motions de censure examinées lundi 14 décembre",
+   "resume": "Après le 49.3 engagé vendredi sur la partie recettes du projet de loi de finances en nouvelle lecture, l'Assemblée examine lundi quatre motions de censure, deux sur le budget de l'État et deux sur celui de la Sécurité sociale. Vendredi, les deux premières motions sur la Sécurité sociale ont été rejetées.",
+   "impact": "Le budget n'est pas définitivement adopté : les mesures fiscales évoquées (retraites, épargne, immobilier) restent des projets à ne pas présenter comme acquis aux clients.",
+   "source": "Libnanews",
+   "url": "https://libnanews.com/budgets-2027-quatre-motions-de-censure-examinees-lundi/"
   },
   {
    "tag": "Taux",
-   "titre": "BCE : une troisième hausse attendue jeudi, à 2,75 %",
-   "resume": "Les économistes s'attendent à ce que la BCE relève son taux de dépôt de 2,50 % à 2,75 % le 17 décembre, puis marque une pause. L'inflation de la zone euro a reculé à 3,7 % en novembre, contre 4 % en octobre.",
-   "impact": "Une hausse renchérirait encore le crédit et soutiendrait la rémunération de l'épargne à court terme ; attendre la décision officielle avant d'en parler comme d'un fait.",
-   "source": "La Banque Postale",
-   "url": "https://www.labanquepostale.com/newsroom-publications/etudes/etudes-economiques/actu-eco/2026/bce.html"
+   "titre": "BCE : décision jeudi 17 décembre, une hausse jugée probable",
+   "resume": "Le gouverneur de la Banque de France, Emmanuel Moulin, estime qu'une nouvelle hausse des taux sera probablement nécessaire lors de la réunion de décembre, avec une inflation de la zone euro à 3,7 %. Le taux de dépôt est actuellement de 2,50 %.",
+   "impact": "Une hausse renchérirait le crédit et soutiendrait la rémunération de l'épargne à court terme ; attendre l'annonce officielle de jeudi avant d'en parler comme d'un fait.",
+   "source": "Club Patrimoine",
+   "url": "https://www.clubpatrimoine.com/contenus/taux-bce"
   },
   {
-   "tag": "Taux",
-   "titre": "Crédit immobilier autour de 4 %, les offres promotionnelles se multiplient",
-   "resume": "Les taux moyens tournent autour de 4 % et beaucoup de banques affichent désormais plus. Pour attirer les primo-accédants, plusieurs réseaux proposent des prêts bonifiés sur une partie du financement, dont Crédit Agricole à 2,49 % jusqu'au 31 décembre sur une fraction plafonnée du prêt.",
-   "impact": "Pour un primo-accédant, vérifier les conditions exactes de l'offre en vigueur dans la caisse régionale avant de chiffrer le projet, et préciser qu'elle ne couvre qu'une partie du prêt.",
+   "tag": "Bourse",
+   "titre": "Le CAC 40 finit la semaine en recul, pétrole et IA pèsent",
+   "resume": "Vendredi, l'indice parisien a perdu 0,37 % à 8 230,29 points, soit environ 1,4 % de baisse sur la semaine selon l'AFP. La chute du pétrole a fait plonger TotalEnergies mais aidé l'automobile et l'aérien ; Société Générale et BNP Paribas ont reculé, Crédit Agricole S.A. finissant à 15,49 €.",
+   "impact": "Les relevés de PEA, comptes-titres et unités de compte refléteront cette semaine agitée : rappeler l'horizon de placement et la diversification plutôt que commenter une séance.",
+   "source": "Boursorama (AFP)",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-limite-ses-pertes-grace-a-l-automobile-et-l-aerien-0c5b0fde1282d80ced6c318ab5e0420c"
+  },
+  {
+   "tag": "Banque",
+   "titre": "BNP Paribas prévoit 120 suppressions nettes de postes dans sa BFI",
+   "resume": "Le projet présenté aux représentants du personnel prévoit environ 520 fermetures et un peu plus de 400 créations de postes en France entre 2027 et 2030 dans la banque de financement et d'investissement. Le nouveau plan stratégique du groupe est attendu début février.",
+   "impact": "Pas d'effet direct pour la clientèle de particuliers, mais un signal des efforts de coûts dans le secteur, utile pour comprendre le contexte concurrentiel.",
    "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111638/credit-immobilier-de-0-a-2-49-les-derniers-taux-promo-des-banques-en-2026"
+   "url": "https://www.moneyvox.fr/banque/actualites/111692/bnp-paribas-prevoit-de-supprimer-120-postes-dans-sa-banque-investissement-en-france"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Assurance-vie : l'ACPR met en garde contre les bonus agressifs",
+   "resume": "Le superviseur critique les bonifications de rendement des fonds en euros accordées en échange d'investissements en unités de compte, souvent chez des filiales de groupes bancaires. Il demande de la vigilance sur l'usage des réserves et rappelle que la qualité du conseil doit primer.",
+   "impact": "Lors d'une offre bonifiée, vérifier que la part d'unités de compte correspond bien au profil de risque et aux objectifs du client, et le documenter.",
+   "source": "Boursorama (AFP)",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/assurance-vie-des-pratiques-commerciales-agressives-qui-incitent-les-epargnants-a-prendre-davantage-de-risques-denoncees-par-le-superviseur-2e23e432d9ca0e0aff7c491dedae6b01"
   },
   {
    "tag": "Taux",
-   "titre": "Livret A et LEP : forte hausse attendue au 1er février",
-   "resume": "Le Livret A et le LDDS rapportent 1,7 % et le LEP 2,5 % depuis août. Selon les projections, le Livret A pourrait dépasser 2,5 % et le LEP 3 % lors de la révision du 1er février 2027, qui n'est pas encore officielle.",
-   "impact": "Des clients peuvent demander s'il faut attendre pour placer : rappeler que les taux futurs ne sont que des prévisions et vérifier l'éligibilité au LEP des clients modestes.",
+   "titre": "Crédit immobilier : taux moyens proches de 4 % sur 25 ans",
+   "resume": "Selon le courtier Pretto, les taux moyens de décembre atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, hors assurance. Il faut désormais environ 3 590 € nets mensuels pour emprunter 240 000 € sur 25 ans, contre 3 400 € en janvier.",
+   "impact": "Pour un projet d'achat, refaire la simulation de capacité d'emprunt avec les barèmes à jour de la caisse régionale, qui varient d'une caisse à l'autre.",
    "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027"
+   "url": "https://moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
   },
   {
-   "tag": "Paiements",
-   "titre": "Panne Wero au Crédit Agricole : incident marqué résolu le 9 décembre",
-   "resume": "La page de statut de Wero a indiqué l'incident de Crédit Agricole Payment Services comme résolu mercredi midi, après deux jours de perturbation des virements instantanés. Pendant la panne, certains virements sont partis en virement classique, crédités sous 1 à 3 jours ouvrés.",
-   "impact": "En cas de réclamation, consulter le statut de l'opération avant tout nouvel envoi pour éviter un double paiement, et rappeler qu'aucun conseiller ne demande de codes pour « débloquer » Wero.",
-   "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/panne-credit-agricole-wero-virement-debite-droits"
+   "tag": "Banque",
+   "titre": "BNP Paribas et Hello bank! dévoilent leurs projets pour 2027",
+   "resume": "Le groupe prévoit d'ajouter des actifs non cotés à son assurance-vie et un mandat de gestion sur PEA début 2027, et propose depuis le 8 décembre une ouverture de compte en ligne plus rapide s'appuyant sur l'open banking.",
+   "impact": "Des clients peuvent comparer avec ces offres en ligne : connaître les atouts de son propre établissement (conseil en agence, gamme d'épargne) aide à répondre.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111578/credit-epargne-bourse-ce-que-bnp-paribas-et-hello-bank-preparent-pour-2027"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
