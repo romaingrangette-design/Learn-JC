@@ -1,69 +1,85 @@
 {
- "date": "2026-12-15",
- "titre": "Le point du matin · mardi 15 décembre",
- "maj": "15/12/2026 à 9 h 13",
+ "date": "2026-12-16",
+ "titre": "Le point du matin · mercredi 16 décembre",
+ "maj": "16/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 186,56 pts",
-   "variation": -0.36,
-   "note": "Ouverture du 15/12 · 9 h 09"
+   "valeur": "8 124,02 pts",
+   "variation": -1.12,
+   "note": "Clôture du 15/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,43 €",
-   "variation": -0.39,
-   "note": "Clôture du 14/12"
+   "valeur": "15,15 €",
+   "variation": -1.81,
+   "note": "Clôture du 15/12"
   }
  ],
  "actus": [
   {
+   "tag": "Groupe",
+   "titre": "Crédit Agricole S.A. déprécie 372 M€ de survaleur sur Leasys",
+   "resume": "Crédit Agricole S.A. a annoncé mardi passer en charge au quatrième trimestre la totalité de l'écart d'acquisition (372 millions d'euros) lié à sa participation de 50 % dans Leasys, la coentreprise de location automobile. Le groupe indique que l'opération n'a d'effet ni sur sa solvabilité ni sur son dividende ; les résultats annuels seront publiés le 4 février.",
+   "impact": "Si un client actionnaire s'en inquiète, rappeler qu'il s'agit d'une écriture comptable sans effet annoncé sur la solidité financière ni sur le dividende, sans commenter l'évolution future du titre.",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-deprecie-integralement-les-372-millions-da-euros-de-survaleur-lies-a-sa-participati-ce7850dfdb80f627"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "CAL&F signe le rachat de l'allemand Würth Leasing",
+   "resume": "Crédit Agricole Leasing & Factoring a signé un accord pour acquérir Würth Leasing, société basée près de Stuttgart qui compte plus de 11 500 clients et 230 salariés. La finalisation est attendue au premier semestre 2027, sous réserve des autorisations, avec un impact jugé non significatif sur le ratio CET1.",
+   "impact": "Illustre la stratégie du groupe de se développer en Europe dans le crédit-bail et l'affacturage, des métiers que l'on peut proposer aux clients professionnels via les filiales du groupe.",
+   "source": "Crédit Agricole S.A. (GlobeNewswire)",
+   "url": "https://globenewswire.com/news-release/2026/12/15/3422038/0/fr/credit-agricole-sa-cr%C3%A9dit-agricole-leasing-factoring-renforce-sa-pr%C3%A9sence-en-allemagne-avec-la-signature-d-un-accord-d-acquisition-de-w%C3%BCrth-leasing.html"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "Rapprochement Crédit Agricole et Banco BPM repoussé vers début 2027",
+   "resume": "Les discussions entre Crédit Agricole et la banque italienne Banco BPM prennent du retard et glissent vers le début de 2027, même si les deux parties restent constructives. Des actionnaires minoritaires italiens jugent l'offre initiale insuffisante.",
+   "impact": "Aucune décision n'est prise : rien ne change pour les clients, et il vaut mieux éviter tout pronostic sur l'issue du dossier.",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/actualite-bourse/le-rapprochement-credit-agricole-banco-bpm-prend-du-retard-ce7850dede8df024"
+  },
+  {
    "tag": "Politique",
-   "titre": "Budget 2027 : censures rejetées, volets recettes considérés adoptés",
-   "resume": "Les quatre motions de censure de gauche ont été repoussées lundi : les parties recettes du budget de l'État et de la Sécurité sociale sont considérées comme adoptées à ce stade de la navette. Le gouvernement a enclenché deux nouveaux 49.3 sur les volets dépenses, ouvrant la voie à de nouvelles motions cette semaine.",
-   "impact": "Le budget 2027 n'est toujours pas définitivement voté : les mesures fiscales touchant l'épargne, les retraites ou l'immobilier restent à présenter aux clients comme des projets.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
+   "titre": "Budget 2027 : nouvelles motions de censure votées ce mercredi",
+   "resume": "L'Assemblée examine ce mercredi matin quatre motions de censure visant les 49.3 sur le budget de l'État et celui de la Sécurité sociale ; le Sénat doit ensuite procéder à sa nouvelle lecture. L'adoption définitive est envisagée vers le 18 décembre, avant décision du Conseil constitutionnel et promulgation d'ici le 31 décembre.",
+   "impact": "Le budget n'est pas encore définitivement adopté : les mesures fiscales sur l'épargne et les placements restent à présenter aux clients comme des projets.",
+   "source": "NosParlementaires",
+   "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Comptes et assurances-vie oubliés : prélèvement exceptionnel prévu dans le budget",
+   "resume": "L'article 23 du projet de loi de finances prévoit un prélèvement exceptionnel sur les avoirs en déshérence détenus par la Caisse des dépôts, au taux de 17 % dans la version initiale, porté à 35 % par le Sénat. Le taux final dépendra du texte définitivement adopté.",
+   "impact": "Bonne occasion d'inciter les clients à vérifier leurs comptes inactifs et à tenir à jour les clauses bénéficiaires de leurs contrats, la mesure n'étant pas encore votée.",
+   "source": "12actu",
+   "url": "https://www.12actu.com/2026/12/10/budget-2027-letat-veut-prelever-une-part-de-largent-oublie-sur-les-comptes-et-assurances-vie"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Loi Eckert : 6,76 milliards d'assurance-vie non réclamés en 2025",
+   "resume": "Selon le bilan des dix ans de la loi Eckert publié par l'ACPR, 6,76 milliards d'euros de capitaux décès n'ont pas été réclamés en 2025, soit 55 % de plus qu'en 2016. Le superviseur relève aussi des contrôles sur 7 millions de comptes inactifs et 16 millions d'euros de sanctions.",
+   "impact": "Les banques et assureurs restent surveillés sur la recherche des bénéficiaires et des titulaires de comptes inactifs : un point de vigilance dans le suivi des contrats et des successions.",
+   "source": "JeChange",
+   "url": "https://www.jechange.fr/banques/news/assurance-vie-6-76-milliards-non-reclames-deces-2025-55-pourcent-acpr"
   },
   {
    "tag": "Taux",
-   "titre": "BCE, Banque d'Angleterre, Banque du Japon : hausses attendues cette semaine",
-   "resume": "Les économistes interrogés par Reuters attendent unanimement que la BCE relève jeudi 17 décembre son taux de dépôt de 2,50 % à 2,75 %, après la hausse de la Fed le 9 décembre. La Banque d'Angleterre (jeudi) et la Banque du Japon (vendredi) devraient aussi resserrer.",
-   "impact": "Il s'agit d'anticipations : attendre la décision officielle de jeudi avant d'évoquer ses effets sur les crédits ou la rémunération de l'épargne.",
+   "titre": "BCE : hausse de taux largement attendue jeudi 17 décembre",
+   "resume": "Les économistes anticipent que la BCE relève jeudi son taux de dépôt d'un quart de point, de 2,50 % à 2,75 %. La Banque d'Angleterre et la Banque du Japon doivent aussi se prononcer cette semaine.",
+   "impact": "Ce n'est qu'une anticipation : attendre l'annonce officielle avant d'en parler aux clients, les barèmes de crédit immobilier ayant déjà été relevés ces dernières semaines.",
    "source": "FranceTransactions",
    "url": "https://www.francetransactions.com/actus/news-taux/vague-hausses-taux-directeurs-decembre-2026.html"
   },
   {
    "tag": "Bourse",
-   "titre": "CAC 40 en léger repli, Stellantis chute de près de 6 %",
-   "resume": "La Bourse de Paris a reculé de 0,17 % lundi, à 8 216 points, freinée par le luxe (LVMH -1,9 %) et par Stellantis (-5,8 %) après l'annonce de baisses de production en Amérique du Nord. Le taux à 10 ans français est resté stable autour de 4,4 %.",
-   "impact": "Marché attentiste avant la BCE : utile pour contextualiser auprès des clients la volatilité de leurs unités de compte ou de leur PEA, sans en tirer de conclusion hâtive.",
-   "source": "AFP via Bourse Direct",
-   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-legere-baisse-dans-une-seance-sans-relief-afp-ac6562b16a0adfb41fee02207f33f4c29f3170d8"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : taux moyens proches de 4 % en décembre",
-   "resume": "Selon les courtiers, les taux moyens tournent autour de 3,6 % sur 15 ans, 3,8 % sur 20 ans et 3,9 % sur 25 ans, et certaines caisses régionales ont relevé leurs barèmes fin novembre. Pretto s'attend à un taux moyen sur 20 ans au-delà de 4 % au premier trimestre 2027.",
-   "impact": "Les capacités d'emprunt se réduisent : bien recalculer les mensualités et le taux d'endettement des projets en cours, et prévenir les clients que les conditions peuvent encore évoluer.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Assurance-vie, retraites, LMNP : les mesures fiscales encore en suspens",
-   "resume": "Le texte du Sénat prévoit notamment d'abaisser l'abattement successoral de l'assurance-vie (article 990 I) de 152 500 € à 100 000 € par bénéficiaire pour les versements à partir de 2027, et de plafonner l'abattement de 10 % des retraités. Aucune de ces mesures n'est définitivement adoptée.",
-   "impact": "Des clients peuvent s'inquiéter pour leur assurance-vie ou leur location meublée : rappeler que rien n'est acquis tant que la loi de finances n'est pas promulguée.",
-   "source": "Idéal Investisseur",
-   "url": "https://www.ideal-investisseur.fr/eco-politique/budget-2027-assurance-vie-retraites-immobilier-les-mesures-fiscales-encore-en-suspens-34218.html"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Livret A et LEP financeront six nouveaux réacteurs EPR2",
-   "resume": "Bruxelles a validé le schéma de financement des six premiers EPR2 : 60 % viendront d'un prêt de la Caisse des Dépôts adossé au fonds d'épargne (Livret A, LDDS, LEP), garanti par l'État. La mise en service est prévue entre 2038 et 2043.",
-   "impact": "Pour les épargnants, rien ne change : la rémunération du Livret A reste fixée par sa formule, indépendamment de ce placement, un point simple à donner aux clients qui s'interrogent.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/livret-a/actualites/111630/livret-a-et-lep-comment-votre-argent-va-financer-les-six-nouveaux-reacteurs-nucleaires-edf"
+   "titre": "Le CAC 40 recule de 1,1 %, quatrième baisse consécutive",
+   "resume": "La Bourse de Paris a cédé 1,12 % mardi, à 8 124 points, pénalisée par TotalEnergies, le luxe et Stellantis, tandis que Renault et Orange progressaient. L'indice a perdu environ 3 % en quatre séances avant la réunion de la BCE.",
+   "impact": "Utile pour expliquer aux clients les variations récentes de leurs unités de compte ou de leur PEA, sans en tirer de conclusion sur la suite.",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/actualite-bourse/paris-termine-dans-le-rouge-la-bce-dans-le-viseur-ce7850dfda88f422"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
