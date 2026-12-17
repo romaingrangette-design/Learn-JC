@@ -1,85 +1,85 @@
 {
- "date": "2026-12-16",
- "titre": "Le point du matin · mercredi 16 décembre",
- "maj": "16/12/2026 à 9 h 20",
+ "date": "2026-12-17",
+ "titre": "Le point du matin · jeudi 17 décembre",
+ "maj": "17/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 060,83 pts",
-   "variation": -0.78,
-   "note": "Ouverture du 16/12 · 9 h 00"
+   "valeur": "8 012,95 pts",
+   "variation": -1.37,
+   "note": "Clôture du 16/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,09 €",
-   "variation": -0.4,
-   "note": "Ouverture du 16/12 · 9 h 20"
+   "valeur": "14,85 €",
+   "variation": -2.01,
+   "note": "Clôture du 16/12"
   }
  ],
  "actus": [
   {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole S.A. déprécie 372 M€ de survaleur sur Leasys",
-   "resume": "Crédit Agricole S.A. a annoncé mardi passer en charge au quatrième trimestre la totalité de l'écart d'acquisition (372 millions d'euros) lié à sa participation de 50 % dans Leasys, la coentreprise de location automobile. Le groupe indique que l'opération n'a d'effet ni sur sa solvabilité ni sur son dividende ; les résultats annuels seront publiés le 4 février.",
-   "impact": "Si un client actionnaire s'en inquiète, rappeler qu'il s'agit d'une écriture comptable sans effet annoncé sur la solidité financière ni sur le dividende, sans commenter l'évolution future du titre.",
-   "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-deprecie-integralement-les-372-millions-da-euros-de-survaleur-lies-a-sa-participati-ce7850dfdb80f627"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "CAL&F signe le rachat de l'allemand Würth Leasing",
-   "resume": "Crédit Agricole Leasing & Factoring a signé un accord pour acquérir Würth Leasing, société basée près de Stuttgart qui compte plus de 11 500 clients et 230 salariés. La finalisation est attendue au premier semestre 2027, sous réserve des autorisations, avec un impact jugé non significatif sur le ratio CET1.",
-   "impact": "Illustre la stratégie du groupe de se développer en Europe dans le crédit-bail et l'affacturage, des métiers que l'on peut proposer aux clients professionnels via les filiales du groupe.",
-   "source": "Crédit Agricole S.A. (GlobeNewswire)",
-   "url": "https://globenewswire.com/news-release/2026/12/15/3422038/0/fr/credit-agricole-sa-cr%C3%A9dit-agricole-leasing-factoring-renforce-sa-pr%C3%A9sence-en-allemagne-avec-la-signature-d-un-accord-d-acquisition-de-w%C3%BCrth-leasing.html"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Rapprochement Crédit Agricole et Banco BPM repoussé vers début 2027",
-   "resume": "Les discussions entre Crédit Agricole et la banque italienne Banco BPM prennent du retard et glissent vers le début de 2027, même si les deux parties restent constructives. Des actionnaires minoritaires italiens jugent l'offre initiale insuffisante.",
-   "impact": "Aucune décision n'est prise : rien ne change pour les clients, et il vaut mieux éviter tout pronostic sur l'issue du dossier.",
-   "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/le-rapprochement-credit-agricole-banco-bpm-prend-du-retard-ce7850dede8df024"
-  },
-  {
-   "tag": "Politique",
-   "titre": "Budget 2027 : nouvelles motions de censure votées ce mercredi",
-   "resume": "L'Assemblée examine ce mercredi matin quatre motions de censure visant les 49.3 sur le budget de l'État et celui de la Sécurité sociale ; le Sénat doit ensuite procéder à sa nouvelle lecture. L'adoption définitive est envisagée vers le 18 décembre, avant décision du Conseil constitutionnel et promulgation d'ici le 31 décembre.",
-   "impact": "Le budget n'est pas encore définitivement adopté : les mesures fiscales sur l'épargne et les placements restent à présenter aux clients comme des projets.",
-   "source": "NosParlementaires",
-   "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Comptes et assurances-vie oubliés : prélèvement exceptionnel prévu dans le budget",
-   "resume": "L'article 23 du projet de loi de finances prévoit un prélèvement exceptionnel sur les avoirs en déshérence détenus par la Caisse des dépôts, au taux de 17 % dans la version initiale, porté à 35 % par le Sénat. Le taux final dépendra du texte définitivement adopté.",
-   "impact": "Bonne occasion d'inciter les clients à vérifier leurs comptes inactifs et à tenir à jour les clauses bénéficiaires de leurs contrats, la mesure n'étant pas encore votée.",
-   "source": "12actu",
-   "url": "https://www.12actu.com/2026/12/10/budget-2027-letat-veut-prelever-une-part-de-largent-oublie-sur-les-comptes-et-assurances-vie"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Loi Eckert : 6,76 milliards d'assurance-vie non réclamés en 2025",
-   "resume": "Selon le bilan des dix ans de la loi Eckert publié par l'ACPR, 6,76 milliards d'euros de capitaux décès n'ont pas été réclamés en 2025, soit 55 % de plus qu'en 2016. Le superviseur relève aussi des contrôles sur 7 millions de comptes inactifs et 16 millions d'euros de sanctions.",
-   "impact": "Les banques et assureurs restent surveillés sur la recherche des bénéficiaires et des titulaires de comptes inactifs : un point de vigilance dans le suivi des contrats et des successions.",
-   "source": "JeChange",
-   "url": "https://www.jechange.fr/banques/news/assurance-vie-6-76-milliards-non-reclames-deces-2025-55-pourcent-acpr"
+   "tag": "Taux",
+   "titre": "BCE : décision attendue cet après-midi, hausse d'un quart de point anticipée",
+   "resume": "La BCE annonce sa dernière décision de 2026 ce jeudi à 14 h 15, suivie de la conférence de presse de Christine Lagarde à 14 h 45. Les économistes interrogés par Reuters attendent unanimement un relèvement du taux de dépôt de 2,50 % à 2,75 %, ce qui serait la troisième hausse de l'année.",
+   "impact": "Attendre l'annonce officielle avant d'en parler aux clients : une hausse renchérirait encore le coût du crédit et soutiendrait la rémunération des comptes à terme nouvellement ouverts.",
+   "source": "FranceTransactions",
+   "url": "https://www.francetransactions.com/actus/news-taux/jeudi-17-decembre-2026-jour-de-bce.html"
   },
   {
    "tag": "Taux",
-   "titre": "BCE : hausse de taux largement attendue jeudi 17 décembre",
-   "resume": "Les économistes anticipent que la BCE relève jeudi son taux de dépôt d'un quart de point, de 2,50 % à 2,75 %. La Banque d'Angleterre et la Banque du Japon doivent aussi se prononcer cette semaine.",
-   "impact": "Ce n'est qu'une anticipation : attendre l'annonce officielle avant d'en parler aux clients, les barèmes de crédit immobilier ayant déjà été relevés ces dernières semaines.",
-   "source": "FranceTransactions",
-   "url": "https://www.francetransactions.com/actus/news-taux/vague-hausses-taux-directeurs-decembre-2026.html"
+   "titre": "Livret A, LEP, comptes à terme : quels effets d'une hausse BCE ?",
+   "resume": "Le Livret A et le LDDS rapportent aujourd'hui 1,70 % et le LEP 2,50 %. Moneyvox estime, selon la formule de calcul, une possible hausse au 1er février 2027, tout en rappelant que le gouvernement peut y déroger ; les comptes à terme à taux fixe déjà souscrits ne bougent pas.",
+   "impact": "Présenter toute évolution du Livret A en février comme une projection et non une certitude ; les contrats à taux fixe en cours restent inchangés.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111739/livret-a-compte-a-terme-ce-que-la-nouvelle-hausse-des-taux-de-la-bce-va-changer-pour-votre-epargne"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget 2027 : censures rejetées, lecture définitive attendue vendredi",
+   "resume": "Les quatre motions de censure examinées mercredi à l'Assemblée ont été rejetées et le Sénat a rejeté le budget de l'État par une question préalable. Les textes reviennent à l'Assemblée pour une lecture définitive, prévue vendredi 18 décembre, avant saisine du Conseil constitutionnel.",
+   "impact": "Le budget n'est toujours pas définitivement adopté : les mesures fiscales qu'il contient restent à présenter comme des projets.",
+   "source": "LégiFiscal",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4790-budget-2027-censures-rejetees-plf-plfss-adoptes-nouvelle-lecture.html"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Budget 2027 : ce que la version finale prévoit pour l'épargne",
+   "resume": "Dans le texte en voie d'adoption, l'abattement de 152 500 € par bénéficiaire d'assurance-vie n'est finalement pas réduit, et le prélèvement sur l'épargne en déshérence passerait à 40 %. Le texte prévoit aussi un plafond relevé pour certains dons familiaux en 2027 et un barème de l'impôt revalorisé de 2,2 %.",
+   "impact": "Sous réserve du vote définitif et du Conseil constitutionnel, la fiscalité de transmission de l'assurance-vie ne changerait pas ; bon moment pour revoir les comptes inactifs et les clauses bénéficiaires.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/impot/actualites/111729/impots-retraite-ptz-donations-tout-ce-que-change-finalement-le-budget-2027-suite-au-493"
   },
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 recule de 1,1 %, quatrième baisse consécutive",
-   "resume": "La Bourse de Paris a cédé 1,12 % mardi, à 8 124 points, pénalisée par TotalEnergies, le luxe et Stellantis, tandis que Renault et Orange progressaient. L'indice a perdu environ 3 % en quatre séances avant la réunion de la BCE.",
-   "impact": "Utile pour expliquer aux clients les variations récentes de leurs unités de compte ou de leur PEA, sans en tirer de conclusion sur la suite.",
-   "source": "Zonebourse",
-   "url": "https://www.zonebourse.com/actualite-bourse/paris-termine-dans-le-rouge-la-bce-dans-le-viseur-ce7850dfda88f422"
+   "titre": "Le CAC 40 aligne une cinquième baisse et frôle les 8 000 points",
+   "resume": "La Bourse de Paris a reculé de 1,37 % mercredi, à 8 012,95 points, pénalisée par le luxe et l'automobile (Stellantis, Forvia) après des indices PMI décevants. STMicroelectronics a fait exception grâce à un contrat avec Amazon Web Services.",
+   "impact": "Utile pour expliquer la baisse récente des unités de compte ou des PEA exposés aux actions françaises, sans en tirer de pronostic.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "L'action Crédit Agricole S.A. passe sous son plus bas de 30 séances",
+   "resume": "Le titre Crédit Agricole S.A. a reculé d'environ 2 % mercredi, sous 15 €, enfonçant son plancher des trente dernières séances. Les valeurs bancaires européennes et américaines sont sous pression depuis plusieurs semaines.",
+   "impact": "Si un client actionnaire interroge, s'en tenir aux faits publiés par le groupe (résultats annuels le 4 février) sans commenter l'évolution future du cours.",
+   "source": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/actions-b/laction-credit-agricole-enfonce-son-plancher-de-30-seances-cap-sur-1486/31843.html"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : les barèmes continuent de monter en décembre",
+   "resume": "Selon le baromètre Meilleurtaux de début décembre, un « bon taux » atteint 3,85 % sur 15 ans, 3,95 % sur 20 ans et 4,07 % sur 25 ans, hors assurance. Le taux d'usure s'établit à 5,40 % pour les prêts de 20 ans et plus.",
+   "impact": "Les simulations faites il y a quelques semaines peuvent être dépassées : refaire les calculs de capacité d'emprunt avec les barèmes à jour.",
+   "source": "Meilleurtaux",
+   "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-poursuivent-leur-hausse.html"
+  },
+  {
+   "tag": "Paiements",
+   "titre": "Fêtes : virements classiques suspendus pendant la fermeture de TARGET",
+   "resume": "Les virements SEPA classiques entre banques ne seront pas traités du 24 décembre au soir au 28 décembre au matin, puis du 31 décembre au soir au 4 janvier au matin, période de fermeture du système européen TARGET. Les virements instantanés restent possibles.",
+   "impact": "Prévenir les clients qui attendent un salaire, une pension ou doivent régler une échéance autour des fêtes, et leur rappeler l'option du virement instantané.",
+   "source": "Journal du Net",
+   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559643-hf1-fermeture-banque-decembre-2026/"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
