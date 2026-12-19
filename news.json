@@ -1,13 +1,13 @@
 {
- "date": "2026-12-18",
- "titre": "Le point du matin · vendredi 18 décembre",
- "maj": "18/12/2026 à 9 h 10",
+ "date": "2026-12-19",
+ "titre": "Le point du matin · samedi 19 décembre",
+ "maj": "19/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 069,58 pts",
-   "variation": -0.06,
-   "note": "Ouverture du 18/12 · 9 h 03"
+   "valeur": "8 154,31 pts",
+   "variation": 0.99,
+   "note": "Clôture du 18/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -18,58 +18,58 @@
  ],
  "actus": [
   {
-   "tag": "Taux",
-   "titre": "La BCE relève ses taux d'un quart de point, dépôt à 2,75 %",
-   "resume": "Jeudi, la BCE a augmenté ses trois taux directeurs de 0,25 point, troisième hausse de 2026, en invoquant un choc énergétique plus durable que prévu. Elle relève sa prévision d'inflation pour 2027 à 3,1 % et Christine Lagarde n'exclut pas d'autres hausses.",
-   "impact": "Le crédit va continuer de renchérir tandis que les nouveaux placements à taux (comptes à terme, livrets boostés) deviennent plus rémunérateurs ; les contrats à taux fixe déjà signés ne changent pas.",
-   "source": "Boursorama",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : nouvelles hausses de barèmes attendues début 2027",
-   "resume": "Selon le courtier Vousfinancer, les taux moyens tournent autour de 3,90 % sur 20 ans et 4,10 % sur 25 ans avant répercussion de la décision de la BCE. Les courtiers anticipent des hausses au premier trimestre 2027, l'OAT à 10 ans évoluant autour de 4,4 à 4,5 %.",
-   "impact": "Pour un projet en cours, prévenir le client que les conditions peuvent se durcir en janvier et refaire les simulations avec les barèmes à jour.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Linxo : fuite de données touchant jusqu'à 400 000 utilisateurs",
-   "resume": "Le Crédit Agricole, maison-mère de l'application de gestion budgétaire Linxo, a indiqué à l'AFP qu'environ 400 000 utilisateurs sont potentiellement concernés par un vol de données incluant IBAN et soldes de comptes.",
-   "impact": "S'attendre à des questions de clients : rappeler qu'on ne communique jamais ses codes ni ne valide d'opération à la demande d'un appelant, et surveiller les tentatives de fraude au faux conseiller.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111783/ce-que-change-la-hausse-des-taux-de-la-bce-budget-2027-cyberattaque-les-3-infos-du-jeudi-17-decembre-2026"
-  },
-  {
    "tag": "Politique",
-   "titre": "Budget 2027 : ultimes motions de censure avant l'adoption définitive",
-   "resume": "L'Assemblée examine ce vendredi les dernières motions de censure déposées après le recours au 49.3 sur le budget 2027. Si elles sont rejetées, le texte sera considéré comme définitivement adopté par le Parlement, avant un probable examen par le Conseil constitutionnel.",
-   "impact": "Tant que le vote n'est pas acquis et le Conseil constitutionnel passé, présenter les mesures fiscales sur l'épargne et l'assurance-vie comme non définitives.",
-   "source": "CNews",
-   "url": "https://www.cnews.fr/france/2026-12-18/budget-2027-les-dernieres-motions-de-censure-examinees-lassemblee-nationale-avant"
+   "titre": "Budgets 2027 de l'État et de la Sécu définitivement adoptés",
+   "resume": "Vendredi soir, les dernières motions de censure ont été rejetées et les deux textes sont considérés comme adoptés par le Parlement. Parmi les mesures : plafond de l'abattement fiscal des retraités abaissé à 1 000 €, fiscalité alourdie sur les indemnités de rupture au-delà d'environ 48 000 €, prolongation en 2027 d'exonérations sur les primes de partage de la valeur.",
+   "impact": "Le Conseil constitutionnel doit encore se prononcer avant promulgation : présenter ces mesures comme adoptées mais susceptibles d'ajustements, notamment pour les clients retraités ou en fin de contrat de travail.",
+   "source": "ICI",
+   "url": "https://www.ici.fr/infos/politique/les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Livret A : vers environ 2,5 % au 1er février selon la Banque de France",
+   "resume": "Le gouverneur de la Banque de France a indiqué que le taux du Livret A, aujourd'hui à 1,7 %, devrait remonter autour de 2,5 % en février, sous l'effet de l'inflation et de la hausse des taux courts. Il s'est aussi dit opposé à un relèvement du plafond du livret.",
+   "impact": "Ce n'est qu'une estimation, la décision officielle tombera mi-janvier : utile pour répondre aux clients qui hésitent entre livrets réglementés et autres placements à court terme.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027"
+  },
+  {
+   "tag": "Banque",
+   "titre": "La Banque de France abaisse encore ses prévisions de croissance",
+   "resume": "La Banque de France ne prévoit plus que 0,2 % de croissance en 2026 et 0,5 % en 2027, avec un chômage qui culminerait à 8,4 % en 2027. Elle cite la hausse des prix de l'énergie, le coût du crédit et l'incertitude politique.",
+   "impact": "Un contexte qui invite à vérifier la solidité des projets de financement et l'épargne de précaution des clients, sans dramatiser.",
+   "source": "Boursorama (Reuters)",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450"
   },
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 met fin à cinq séances de baisse",
-   "resume": "La Bourse de Paris a gagné 0,77 % jeudi, à 8 074,45 points, portée par le rebond des valeurs liées à l'intelligence artificielle comme STMicroelectronics, Soitec, Schneider Electric et Legrand. Les rendements obligataires ont monté après la décision de la BCE.",
-   "impact": "Utile pour commenter la volatilité récente des PEA et unités de compte, sans en tirer de prévision pour la suite.",
-   "source": "ABC Bourse",
-   "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-dans-le-vert-apres-le-grand-raout-de-la-bce_707834"
+   "titre": "Le CAC 40 gagne 0,99 % vendredi mais recule sur la semaine",
+   "resume": "La Bourse de Paris a terminé vendredi à 8 154,31 points, en hausse de 0,99 %, mais cède environ 0,9 % sur la semaine marquée par les banques centrales. Société Générale a pris 2,34 %, dans le sillage des banques européennes.",
+   "impact": "Utile pour commenter l'évolution des PEA et unités de compte en fin d'année, sans en tirer de prévision.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html"
   },
   {
-   "tag": "Groupe",
-   "titre": "BforBank élargit son offre d'épargne et rouvre la Bourse",
-   "resume": "BforBank, banque en ligne du groupe Crédit Agricole, lance une assurance-vie avec trois modes de gestion et rouvre les souscriptions de PEA, PEA-PME et compte-titres. Son livret à taux promotionnel de 3,50 % brut sur 12 mois est prolongé jusqu'au 3 février 2027.",
-   "impact": "Bon à connaître si un client compare avec les offres des banques en ligne, y compris celles du groupe.",
+   "tag": "Banque",
+   "titre": "Société Générale : environ 700 postes informatiques menacés",
+   "resume": "Selon les syndicats, Société Générale pourrait supprimer quelque 700 postes informatiques dans le monde, dont 229 en France d'ici fin 2028, via l'externalisation. La banque a par ailleurs dégagé 5,4 milliards d'euros de bénéfice net sur neuf mois.",
+   "impact": "Illustre la pression sur les coûts dans le secteur ; un sujet de conversation possible avec des clients salariés du secteur bancaire.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111766/bforbank-etoffe-son-offre-epargne-les-nouveautes-pour-les-clients-de-la-banque-en-ligne"
+   "url": "https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : taux proches de 4 % et apport plus exigé",
+   "resume": "En décembre, les taux moyens relevés par Pretto atteignent environ 3,80 % sur 20 ans et 3,91 % sur 25 ans, plusieurs banques dépassant déjà 4 %. Les établissements se montrent plus exigeants sur l'apport personnel.",
+   "impact": "Après la hausse de la BCE, refaire les simulations avec les barèmes à jour et préparer les clients à des conditions plus strictes début 2027.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre"
   },
   {
    "tag": "Paiements",
-   "titre": "Fêtes : virements classiques suspendus pendant la fermeture de TARGET",
-   "resume": "Les virements SEPA classiques entre banques ne seront pas traités du 24 décembre au soir au 28 décembre au matin, puis du 31 décembre au soir au 4 janvier au matin. Les virements instantanés restent possibles.",
-   "impact": "Prévenir les clients qui attendent un salaire, une pension ou doivent régler une échéance autour des fêtes, et rappeler l'option du virement instantané.",
+   "titre": "Fêtes : virements classiques interbancaires suspendus les jours fériés",
+   "resume": "Pendant la fermeture du système TARGET, les virements SEPA classiques entre banques ne sont pas traités du 24 décembre au soir au 28 décembre au matin, puis du 31 décembre au soir au 4 janvier au matin. Les virements instantanés continuent de fonctionner.",
+   "impact": "Prévenir dès maintenant les clients qui attendent un salaire ou une pension ou ont une échéance autour des fêtes, et rappeler l'option du virement instantané.",
    "source": "Journal du Net",
    "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559643-hf1-fermeture-banque-decembre-2026/"
   }
