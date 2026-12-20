@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
- "titre": "Le point du matin · samedi 19 décembre",
- "maj": "19/12/2026 à 7 h 41",
+ "date": "2026-12-20",
+ "titre": "Le point du matin · dimanche 20 décembre",
+ "maj": "20/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -11,67 +11,67 @@
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "14,985 €",
-   "variation": 0.5,
-   "note": "Ouverture du 18/12 · 9 h 10"
+   "valeur": "15,24 €",
+   "variation": 2.18,
+   "note": "Clôture du 18/12"
   }
  ],
  "actus": [
   {
+   "tag": "Groupe",
+   "titre": "Linxo, filiale du groupe, victime d'un vol de données",
+   "resume": "L'application d'agrégation de comptes Linxo, contrôlée par le Crédit Agricole, a signalé un vol de données pouvant concerner jusqu'à environ 400 000 personnes. Des informations bancaires comme des IBAN et des soldes seraient en cause, selon la presse.",
+   "impact": "Anticiper les questions des clients utilisateurs de Linxo et rappeler qu'aucune banque ne demande de codes ou de validation d'opération par téléphone : le risque principal est l'hameçonnage ciblé.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees"
+  },
+  {
    "tag": "Politique",
-   "titre": "Budgets 2027 de l'État et de la Sécu définitivement adoptés",
-   "resume": "Vendredi soir, les dernières motions de censure ont été rejetées et les deux textes sont considérés comme adoptés par le Parlement. Parmi les mesures : plafond de l'abattement fiscal des retraités abaissé à 1 000 €, fiscalité alourdie sur les indemnités de rupture au-delà d'environ 48 000 €, prolongation en 2027 d'exonérations sur les primes de partage de la valeur.",
-   "impact": "Le Conseil constitutionnel doit encore se prononcer avant promulgation : présenter ces mesures comme adoptées mais susceptibles d'ajustements, notamment pour les clients retraités ou en fin de contrat de travail.",
-   "source": "ICI",
-   "url": "https://www.ici.fr/infos/politique/les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460"
+   "titre": "Budget 2027 : des sénateurs préparent une saisine du Conseil constitutionnel",
+   "resume": "La majorité sénatoriale de droite et du centre entend contester plusieurs mesures, dont la taxation des indemnités de rupture au-delà d'environ 48 000 € et la réforme de la location meublée (LMNP). La gauche envisage aussi des recours, le délai de saisine courant jusqu'à lundi selon Public Sénat.",
+   "impact": "Tant que le Conseil constitutionnel ne s'est pas prononcé, présenter ces mesures fiscales comme adoptées mais encore susceptibles d'être censurées, notamment pour les clients investisseurs en meublé.",
+   "source": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
   },
   {
    "tag": "Taux",
-   "titre": "Livret A : vers environ 2,5 % au 1er février selon la Banque de France",
-   "resume": "Le gouverneur de la Banque de France a indiqué que le taux du Livret A, aujourd'hui à 1,7 %, devrait remonter autour de 2,5 % en février, sous l'effet de l'inflation et de la hausse des taux courts. Il s'est aussi dit opposé à un relèvement du plafond du livret.",
-   "impact": "Ce n'est qu'une estimation, la décision officielle tombera mi-janvier : utile pour répondre aux clients qui hésitent entre livrets réglementés et autres placements à court terme.",
+   "titre": "BCE : taux de dépôt relevé à 2,75 %, effets attendus sur l'épargne",
+   "resume": "La BCE a relevé jeudi son taux de dépôt de 2,50 % à 2,75 %, troisième hausse de 2026, face à une inflation de 3,7 % en novembre dans la zone euro. Les comptes à terme nouveaux rapportaient déjà en moyenne 2,76 % brut en octobre.",
+   "impact": "Les comptes à terme et livrets non réglementés devraient suivre la hausse ; les contrats à taux fixe déjà ouverts ne changent pas, à expliquer aux clients qui comparent.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027"
-  },
-  {
-   "tag": "Banque",
-   "titre": "La Banque de France abaisse encore ses prévisions de croissance",
-   "resume": "La Banque de France ne prévoit plus que 0,2 % de croissance en 2026 et 0,5 % en 2027, avec un chômage qui culminerait à 8,4 % en 2027. Elle cite la hausse des prix de l'énergie, le coût du crédit et l'incertitude politique.",
-   "impact": "Un contexte qui invite à vérifier la solidité des projets de financement et l'épargne de précaution des clients, sans dramatiser.",
-   "source": "Boursorama (Reuters)",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Le CAC 40 gagne 0,99 % vendredi mais recule sur la semaine",
-   "resume": "La Bourse de Paris a terminé vendredi à 8 154,31 points, en hausse de 0,99 %, mais cède environ 0,9 % sur la semaine marquée par les banques centrales. Société Générale a pris 2,34 %, dans le sillage des banques européennes.",
-   "impact": "Utile pour commenter l'évolution des PEA et unités de compte en fin d'année, sans en tirer de prévision.",
-   "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Société Générale : environ 700 postes informatiques menacés",
-   "resume": "Selon les syndicats, Société Générale pourrait supprimer quelque 700 postes informatiques dans le monde, dont 229 en France d'ici fin 2028, via l'externalisation. La banque a par ailleurs dégagé 5,4 milliards d'euros de bénéfice net sur neuf mois.",
-   "impact": "Illustre la pression sur les coûts dans le secteur ; un sujet de conversation possible avec des clients salariés du secteur bancaire.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre"
+   "url": "https://www.moneyvox.fr/placement/actualites/111739/livret-a-lep-compte-a-terme-ce-que-la-nouvelle-hausse-des-taux-de-la-bce-va-changer-pour-votre-epargne"
   },
   {
    "tag": "Taux",
-   "titre": "Crédit immobilier : taux proches de 4 % et apport plus exigé",
-   "resume": "En décembre, les taux moyens relevés par Pretto atteignent environ 3,80 % sur 20 ans et 3,91 % sur 25 ans, plusieurs banques dépassant déjà 4 %. Les établissements se montrent plus exigeants sur l'apport personnel.",
-   "impact": "Après la hausse de la BCE, refaire les simulations avec les barèmes à jour et préparer les clients à des conditions plus strictes début 2027.",
+   "titre": "Crédit immobilier : la hausse de la BCE devrait pousser les taux",
+   "resume": "Après ce troisième relèvement de l'année, les courtiers s'attendent à une nouvelle progression des taux de crédit immobilier début 2027, alors que plusieurs barèmes dépassent déjà 4 % sur longue durée.",
+   "impact": "Prévenir les clients en projet que les simulations récentes pourraient évoluer et vérifier la durée de validité des offres en cours.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111460/pret-immobilier-des-taux-a-plus-de-4-apport-personnel-les-banques-durcissent-les-conditions-en-decembre"
+   "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux"
   },
   {
-   "tag": "Paiements",
-   "titre": "Fêtes : virements classiques interbancaires suspendus les jours fériés",
-   "resume": "Pendant la fermeture du système TARGET, les virements SEPA classiques entre banques ne sont pas traités du 24 décembre au soir au 28 décembre au matin, puis du 31 décembre au soir au 4 janvier au matin. Les virements instantanés continuent de fonctionner.",
-   "impact": "Prévenir dès maintenant les clients qui attendent un salaire ou une pension ou ont une échéance autour des fêtes, et rappeler l'option du virement instantané.",
-   "source": "Journal du Net",
-   "url": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559643-hf1-fermeture-banque-decembre-2026/"
+   "tag": "Réglementation",
+   "titre": "Plan d'épargne retraite : trois règles nouvelles en 2026",
+   "resume": "Les plafonds de déduction non utilisés sont désormais reportables cinq ans au lieu de trois, les versements ne sont plus déductibles à partir de 70 ans, et un cas de déblocage anticipé existe depuis juin pour la maladie ou le handicap grave d'un enfant à charge.",
+   "impact": "Avant le 31 décembre, point utile pour les clients qui veulent verser sur leur PER : vérifier leur âge et leurs plafonds disponibles sur l'avis d'impôt.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111804/plan-epargne-retraite-les-trois-nouvelles-regles-en-2026"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Vente par téléphone : signature écrite obligatoire dès le 1er janvier",
+   "resume": "À partir du 1er janvier 2027, un contrat bancaire ou d'assurance proposé par téléphone ne sera conclu qu'après envoi de l'offre écrite et signature du client. Le délai de rétractation reste de 14 jours, 30 pour l'assurance vie.",
+   "impact": "Adapter les ventes à distance : un accord oral ne suffira plus, il faudra faire signer l'offre ; un rendez-vous signé en agence n'est pas concerné.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/souscription-telephone-2027-signature-banque"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "BforBank enrichit son offre d'épargne et de Bourse",
+   "resume": "La banque en ligne du Crédit Agricole lance une gamme d'assurance vie BforLife à partir de 500 € et rouvre les PEA, PEA-PME et comptes-titres. Son livret boosté à 3,50 % brut pendant 12 mois est prolongé jusqu'au 3 février 2027.",
+   "impact": "Utile pour situer l'offre en ligne du groupe face aux questions de clients qui comparent les taux promotionnels, sans perdre de vue le taux standard après l'offre.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111766/bforbank-etoffe-son-offre-epargne-les-nouveautes-pour-les-clients-de-la-banque-en-ligne"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
