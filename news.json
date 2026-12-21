@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
- "titre": "Le point du matin · dimanche 20 décembre",
- "maj": "20/12/2026 à 7 h 40",
+ "date": "2026-12-21",
+ "titre": "Le point du matin · lundi 21 décembre",
+ "maj": "21/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -18,60 +18,60 @@
  ],
  "actus": [
   {
-   "tag": "Groupe",
-   "titre": "Linxo, filiale du groupe, victime d'un vol de données",
-   "resume": "L'application d'agrégation de comptes Linxo, contrôlée par le Crédit Agricole, a signalé un vol de données pouvant concerner jusqu'à environ 400 000 personnes. Des informations bancaires comme des IBAN et des soldes seraient en cause, selon la presse.",
-   "impact": "Anticiper les questions des clients utilisateurs de Linxo et rappeler qu'aucune banque ne demande de codes ou de validation d'opération par téléphone : le risque principal est l'hameçonnage ciblé.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees"
-  },
-  {
    "tag": "Politique",
-   "titre": "Budget 2027 : des sénateurs préparent une saisine du Conseil constitutionnel",
-   "resume": "La majorité sénatoriale de droite et du centre entend contester plusieurs mesures, dont la taxation des indemnités de rupture au-delà d'environ 48 000 € et la réforme de la location meublée (LMNP). La gauche envisage aussi des recours, le délai de saisine courant jusqu'à lundi selon Public Sénat.",
-   "impact": "Tant que le Conseil constitutionnel ne s'est pas prononcé, présenter ces mesures fiscales comme adoptées mais encore susceptibles d'être censurées, notamment pour les clients investisseurs en meublé.",
-   "source": "Public Sénat",
-   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
-  },
-  {
-   "tag": "Taux",
-   "titre": "BCE : taux de dépôt relevé à 2,75 %, effets attendus sur l'épargne",
-   "resume": "La BCE a relevé jeudi son taux de dépôt de 2,50 % à 2,75 %, troisième hausse de 2026, face à une inflation de 3,7 % en novembre dans la zone euro. Les comptes à terme nouveaux rapportaient déjà en moyenne 2,76 % brut en octobre.",
-   "impact": "Les comptes à terme et livrets non réglementés devraient suivre la hausse ; les contrats à taux fixe déjà ouverts ne changent pas, à expliquer aux clients qui comparent.",
+   "titre": "Budget 2027 adopté définitivement, en attente du Conseil constitutionnel",
+   "resume": "Le Parlement a définitivement adopté le budget 2027 vendredi 18 décembre, après plusieurs recours au 49.3 et le rejet des motions de censure. Des parlementaires vont saisir le Conseil constitutionnel, qui peut encore censurer certaines mesures avant la promulgation attendue d'ici fin décembre.",
+   "impact": "Présenter les nouvelles règles fiscales comme votées mais pas encore promulguées : certaines, comme la taxation des indemnités de rupture, pourraient être censurées.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111739/livret-a-lep-compte-a-terme-ce-que-la-nouvelle-hausse-des-taux-de-la-bce-va-changer-pour-votre-epargne"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : la hausse de la BCE devrait pousser les taux",
-   "resume": "Après ce troisième relèvement de l'année, les courtiers s'attendent à une nouvelle progression des taux de crédit immobilier début 2027, alors que plusieurs barèmes dépassent déjà 4 % sur longue durée.",
-   "impact": "Prévenir les clients en projet que les simulations récentes pourraient évoluer et vérifier la durée de validité des offres en cours.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux"
+   "url": "https://www.moneyvox.fr/impot/actualites/111729/abattement-des-retraites-donations-impots-tout-ce-que-change-le-budget-2027-definitivement-adopte"
   },
   {
    "tag": "Réglementation",
-   "titre": "Plan d'épargne retraite : trois règles nouvelles en 2026",
-   "resume": "Les plafonds de déduction non utilisés sont désormais reportables cinq ans au lieu de trois, les versements ne sont plus déductibles à partir de 70 ans, et un cas de déblocage anticipé existe depuis juin pour la maladie ou le handicap grave d'un enfant à charge.",
-   "impact": "Avant le 31 décembre, point utile pour les clients qui veulent verser sur leur PER : vérifier leur âge et leurs plafonds disponibles sur l'avis d'impôt.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111804/plan-epargne-retraite-les-trois-nouvelles-regles-en-2026"
+   "titre": "Assurance vie, donations, déshérence : ce que le budget change pour l'épargne",
+   "resume": "L'abattement successoral de 152 500 € par bénéficiaire en assurance vie est maintenu et l'exonération de certains dons est portée à 70 000 € en 2027. Les avoirs en déshérence déjà transférés à la Caisse des dépôts subiront un prélèvement de 40 %.",
+   "impact": "Utile pour les rendez-vous de transmission, mais les modalités des dons restent à confirmer au Journal officiel avant tout chiffrage auprès d'un client.",
+   "source": "Meilleurtaux Placement",
+   "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/budget-2027-ou-en-est-on-et-quest-ce-qui-pourrait-changer-pour-votre-epargne.html"
   },
   {
-   "tag": "Réglementation",
-   "titre": "Vente par téléphone : signature écrite obligatoire dès le 1er janvier",
-   "resume": "À partir du 1er janvier 2027, un contrat bancaire ou d'assurance proposé par téléphone ne sera conclu qu'après envoi de l'offre écrite et signature du client. Le délai de rétractation reste de 14 jours, 30 pour l'assurance vie.",
-   "impact": "Adapter les ventes à distance : un accord oral ne suffira plus, il faudra faire signer l'offre ; un rendez-vous signé en agence n'est pas concerné.",
-   "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/souscription-telephone-2027-signature-banque"
+   "tag": "Taux",
+   "titre": "BCE : le taux de dépôt à 2,75 % s'applique dès le 23 décembre",
+   "resume": "La hausse de 0,25 point décidée jeudi entre en vigueur mercredi : dépôt à 2,75 %, refinancement à 2,90 %. Le Livret A reste à 1,7 % jusqu'au 31 janvier, et l'effet de cette hausse sur sa révision de février serait très limité.",
+   "impact": "Les prêts immobiliers à taux fixe déjà signés ne bougent pas ; pour l'épargne réglementée, éviter d'annoncer un taux de février avant la publication officielle.",
+   "source": "JeChange",
+   "url": "https://jechange.fr/credit/news/bce-taux-releves-0-25-point-17-decembre-credit-immobilier-livret-a"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : 3,91 % en moyenne sur 25 ans en décembre",
+   "resume": "Selon Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, en hausse de quelques centièmes sur un mois. Les ménages aux revenus les plus modestes dépassent 4 % sur 25 ans.",
+   "impact": "Aider les clients en projet à mesurer l'écart selon la durée et le profil, et rappeler qu'une offre émise reste valable au moins 30 jours.",
+   "source": "Pretto",
+   "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
   },
   {
    "tag": "Groupe",
-   "titre": "BforBank enrichit son offre d'épargne et de Bourse",
-   "resume": "La banque en ligne du Crédit Agricole lance une gamme d'assurance vie BforLife à partir de 500 € et rouvre les PEA, PEA-PME et comptes-titres. Son livret boosté à 3,50 % brut pendant 12 mois est prolongé jusqu'au 3 février 2027.",
-   "impact": "Utile pour situer l'offre en ligne du groupe face aux questions de clients qui comparent les taux promotionnels, sans perdre de vue le taux standard après l'offre.",
+   "titre": "LCL sanctionné de 7 millions d'euros par l'AMF",
+   "resume": "La commission des sanctions de l'AMF a infligé une amende et un blâme à LCL pour des manquements en gestion sous mandat entre 2021 et 2025, liés notamment à des conflits d'intérêts et à des rétrocessions non reversées. LCL indique avoir indemnisé les clients concernés et dispose de deux mois pour faire appel.",
+   "impact": "Rappel concret de l'importance de la transparence sur les frais et les conflits d'intérêts dans le conseil en placement, à anticiper si un client en parle.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111766/bforbank-etoffe-son-offre-epargne-les-nouveautes-pour-les-clients-de-la-banque-en-ligne"
+   "url": "https://www.moneyvox.fr/banque/actualites/111759/gestion-sous-mandat-7-millions-euros-amende-pour-lcl"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Banque de France : croissance de 0,5 % et inflation à 2,9 % en 2027",
+   "resume": "La Banque de France a abaissé sa prévision de croissance pour 2027 à 0,5 % et relevé celle d'inflation à 2,9 %. Elle anticipe un déficit public de 5,4 % du PIB et un chômage culminant à 8,4 %.",
+   "impact": "Contexte utile pour expliquer aux clients la hausse des taux et l'intérêt de préserver une épargne de précaution face à une conjoncture plus fragile.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Société Générale prévoit environ 700 suppressions de postes informatiques",
+   "resume": "Selon un document interne cité par l'AFP, la banque supprimerait environ 700 postes dans l'informatique dans le monde, dont 229 en France d'ici fin 2028. Les syndicats dénoncent une externalisation.",
+   "impact": "Illustre la pression sur les coûts dans le secteur bancaire français, sans effet direct pour les clients du groupe Crédit Agricole.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111781/societe-generale-la-banque-sg-prevoit-de-supprimer-700-postes-dans-informatique"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
