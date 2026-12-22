@@ -1,5 +1,5 @@
-/* Schémas des fiches mémo : chaque spec de questions.json (units[].fiche.schemas) devient un SVG.
-   Utilisé par l'appli (onglet Fiches) et par la page d'impression des PDF. */
+/* Schémas des fiches mémo : chaque spec de cours.json et dci.json (modules[].schemas) devient un SVG.
+   Utilisé par l'appli (Cours, DCI) et par les pages d'impression des PDF. */
 (function (root) {
   "use strict";
   const W = 640;

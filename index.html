@@ -96,7 +96,7 @@ details.drop[open]>summary::after{transform:rotate(-135deg);margin-top:8px}
 .lvl.locked b{opacity:.5}
 
 /* Navigation basse */
-.nav{position:sticky;bottom:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+.nav{position:sticky;bottom:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
 .nav button{background:none;border:0;padding:6px 0;font-weight:500;font-size:10.5px;min-width:0;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px}
 .nav button svg{width:22px;height:22px}
 .nav button[aria-current="page"]{color:var(--green);font-weight:600}
@@ -572,6 +572,22 @@ ul.plain.pieges li::marker{color:var(--bad)}
   .wrap.v-home,.wrap.v-profile,.wrap.v-fiches:not(.detail){column-count:3}
   .wrap.v-tools:not(.detail){column-count:auto;columns:auto;max-width:1000px}
 }
+/* v5 : cours, veille, outils avancés */
+button.pill{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:13px}
+button.pill svg{color:var(--green)!important}
+.toc-chips{display:flex;gap:6px;margin:0 0 14px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.toc-chips .chipb{font-size:12.5px;padding:6px 10px}
+.pn{display:flex;justify-content:space-between;gap:10px;margin:18px 0 6px}
+.srcs{display:flex;flex-direction:column;gap:6px;font-size:13.5px;margin-top:8px}
+.srcs a{color:var(--green);text-decoration:none;word-break:break-word}
+.journal{display:flex;flex-direction:column;gap:14px}
+.jhead{display:flex;align-items:baseline;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.jdate{font-size:12px;font-weight:700;color:var(--violet);background:var(--violet-soft,#F1EEFD);border-radius:999px;padding:2px 9px}
+.avenir>div{border-left-color:var(--gold)}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:640px){.cols2{grid-template-columns:1fr}}
+.dtab-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.htab tr.best td{background:var(--green-soft);font-weight:600}
+details.drop>ul.plain{margin-top:8px}
 </style>
 </head>
 <body>
@@ -582,12 +598,9 @@ ul.plain.pieges li::marker{color:var(--bad)}
 (function(){
 "use strict";
 const LS = "coachConseiller.v1";
-const INTERVALS = [0, 1, 3, 7, 16, 35];
-const LVL = ["Découverte","Bases","Pratique","Expert","Maître"];
-const TYPES = {qcm:"QCM", vf:"Vrai ou faux", calc:"Calcul", phrase:"Phrase client", cas:"Cas pratique", paires:"Associer", ordre:"Remettre dans l'ordre"};
 const app = document.getElementById("app");
 const C = window.Calc;
-let DATA = null, S = null, tab = "news", L = null, toolOpen = null; let dciOpen = null, dciPart = "cours";
+let DATA = null, S = null, tab = "news", toolOpen = null, dciOpen = null;
 
 /* ---------- utilitaires ---------- */
 function h(tag, attrs, ...kids){
@@ -641,58 +654,17 @@ function load(){
   try { S = JSON.parse(localStorage.getItem(LS)) || {}; } catch(e){ S = {}; }
   normalize();
 }
-function normalize(){
-  S.v = S.v || 1;
-  if (S.v < 2){ // passage à 5 niveaux : les anciens niveaux 1-3 deviennent 2-4, la Découverte est validée
-    const d = {}; for (const u in (S.done || {})){ d[u] = {1:100}; for (const l in S.done[u]) d[u][Number(l)+1] = S.done[u][l]; }
-    S.done = d; S.v = 2;
-  }
-  S.xp = S.xp || 0; S.streak = S.streak || 0; S.last = S.last || null; S.day = S.day || {};
-  S.cards = S.cards || {}; S.done = S.done || {}; S.cours = S.cours || {}; S.goal = S.goal || 150;
-  S.stats = S.stats || {answered:0, correct:0, lessons:0}; S.best = S.best || {chrono:0, exam:0}; S.badges = S.badges || {}; S.name = S.name || ""; S.dci = S.dci || {}; if (S.best.dciExam === undefined) S.best.dciExam = 0;
-  if (S.last && S.last !== today() && S.last !== addDays(today(), -1)) S.streak = 0;
-}
+function normalize(){ if (!S || typeof S !== "object") S = {}; S.toolsSeen = S.toolsSeen || {}; }
 function save(){ try { localStorage.setItem(LS, JSON.stringify(S)); } catch(e){} }
-const todayXp = () => S.day[today()] || 0;
-function gainXp(n){ S.xp += n; S.day[today()] = todayXp() + n; }
-const isDone = (u, l) => !!(S.done[u] && S.done[u][l] !== undefined);
-const isOpen = (u, l) => l === 1 || isDone(u, l-1);
-const qsFor = (u, l) => DATA.questions.filter(q => q.u === u && q.l === l);
-const isDci = q => String(q.u).startsWith("dci");
-function dueIds(filter){ const t = today(), f = filter || (q => !isDci(q)); return Object.keys(S.cards).filter(id => S.cards[id].due <= t && DATA.byId[id] && f(DATA.byId[id])); }
-function mastery(u){ const qs = DATA.questions.filter(q => !u || q.u === u); return Math.round(100 * qs.filter(q => S.cards[q.id] && S.cards[q.id].box >= 3).length / qs.length); }
-function updateCard(id, ok){ const c = S.cards[id] || {box:0, due:today()}; if (ok){ c.box = Math.min(5, c.box+1); c.due = addDays(today(), INTERVALS[c.box]); } else { c.box = 0; c.due = today(); } S.cards[id] = c; }
-function markActive(){ const t = today(); if (S.last !== t){ S.streak = (S.last === addDays(t, -1)) ? S.streak + 1 : 1; S.last = t; } }
-
-/* ---------- badges ---------- */
-const BADGES = [
-  {id:"first", t:"Premier pas", d:"Finir une leçon", ok:() => S.stats.lessons >= 1},
-  {id:"s3", t:"3 jours", d:"Série de 3 jours", ok:() => S.streak >= 3},
-  {id:"s7", t:"Une semaine", d:"Série de 7 jours", ok:() => S.streak >= 7},
-  {id:"s30", t:"Un mois", d:"Série de 30 jours", ok:() => S.streak >= 30},
-  {id:"perfect", t:"Sans faute", d:"Une leçon à 100 %", ok:() => !!S.badges.perfect},
-  {id:"xp500", t:"500 XP", d:"Cumuler 500 XP", ok:() => S.xp >= 500},
-  {id:"xp3000", t:"3 000 XP", d:"Cumuler 3 000 XP", ok:() => S.xp >= 3000},
-  {id:"master", t:"Maître", d:"Valider un niveau Maître", ok:() => DATA.units.some(u => isDone(u.id, 5))},
-  {id:"allbases", t:"Tous les thèmes", d:"Les Bases de chaque thème", ok:() => DATA.units.every(u => isDone(u.id, 2))},
-  {id:"chrono", t:"Rapide", d:"15 au défi chrono", ok:() => S.best.chrono >= 15},
-  {id:"exam", t:"Examen réussi", d:"90 % à l'examen blanc", ok:() => S.best.exam >= 90},
-  {id:"cards100", t:"100 maîtrisées", d:"100 questions solides", ok:() => Object.values(S.cards).filter(c => c.box >= 3).length >= 100}
-];
-function checkBadges(){ const won = []; BADGES.forEach(b => { if (!S.badges[b.id + "_got"] && b.ok()){ S.badges[b.id + "_got"] = today(); won.push(b.t); } }); return won; }
-
-/* ---------- rendu général ---------- */
-let ficheOpen = null;
+/* ---------- affichage ---------- */
 function render(){
-  if (L) return renderLesson();
   app.innerHTML = "";
-  const body = h("main", {class:"wrap v-" + tab + ((tab === "tools" && toolOpen) || (tab === "fiches" && ficheOpen) || (tab === "dci" && dciOpen) ? " detail" : "")});
+  const body = h("main", {class:"wrap v-" + tab + ((tab === "tools" && toolOpen) || (tab === "cours" && coursOpen) || (tab === "dci" && dciOpen) ? " detail" : "")});
   if (tab === "news") newsView(body);
-  if (tab === "home") homeView(body);
+  if (tab === "cours") coursView(body);
   if (tab === "tools") toolsView(body);
-  if (tab === "fiches") fichesView(body);
   if (tab === "dci") dciView(body);
-  if (tab === "profile") profileView(body);
+  if (tab === "veille") veilleView(body);
   app.append(band(), body, nav());
   window.scrollTo(0,0);
 }
@@ -701,8 +673,7 @@ function band(){
     h("div", {class:"band-top"},
       h("div", {class:"brand"}, h("span", {class:"logo", "aria-hidden":"true"}, "JC"), h("span", null, "Learn JC", h("small", null, "Le coach du conseiller"))),
       h("div", {class:"pills"},
-        h("span", {class:"pill", title:"Série de jours"}, svg(ICON.fire), h("span", {class:"num"}, S.streak + " j")),
-        h("span", {class:"pill", title:"XP total"}, svg(ICON.bolt), h("span", {class:"num"}, nf0.format(S.xp))))));
+        h("button", {class:"pill", title:"Règles vérifiées", onclick:() => { tab = "veille"; toolOpen = null; coursOpen = null; dciOpen = null; render(); }}, svg(ICON.target), h("span", {class:"num"}, "À jour au " + (DATA.cours ? DATA.cours.meta.verifie.slice(0, 5) : "…"))))));
 }
 function pageTitle(t, sub){ return h("div", {class:"ptitle"}, h("h1", null, t), sub ? h("p", null, sub) : null); }
 /* Un bloc = une section bien séparée : pastille d'icône, titre, contenu */
@@ -715,8 +686,8 @@ function row(icon, color, title, sub, onclick, extra){
   return h("button", {class:"row", onclick}, h("span", {class:"ic " + color}, svg(icon)), h("span", {class:"tx"}, h("b", null, title), sub ? h("small", null, sub) : null), extra || null, svg(ICON.chev));
 }
 function nav(){
-  const item = (id, label, icon) => h("button", {"aria-current": tab === id ? "page" : null, onclick:() => { tab = id; toolOpen = null; ficheOpen = null; dciOpen = null; render(); }}, svg(icon), label);
-  return h("nav", {class:"nav"}, h("div", {class:"nav-brand"}, h("span", {class:"logo", "aria-hidden":"true"}, "JC"), h("span", null, "Learn JC", h("small", null, "Le coach du conseiller"))), item("news","Accueil",ICON.news), item("home","Apprendre",ICON.path), item("dci","DCI",ICON.house), item("tools","Outils",ICON.calc), item("fiches","Fiches",ICON.book), item("profile","Profil",ICON.user));
+  const item = (id, label, icon) => h("button", {"aria-current": tab === id ? "page" : null, onclick:() => { tab = id; toolOpen = null; coursOpen = null; dciOpen = null; render(); }}, svg(icon), label);
+  return h("nav", {class:"nav"}, h("div", {class:"nav-brand"}, h("span", {class:"logo", "aria-hidden":"true"}, "JC"), h("span", null, "Learn JC", h("small", null, "Le coach du conseiller"))), item("news","Accueil",ICON.news), item("cours","Cours",ICON.book), item("dci","DCI",ICON.house), item("tools","Outils",ICON.calc), item("veille","Veille",ICON.target));
 }
 
 /* ---------- Accueil : marchés et actualités ---------- */
@@ -736,45 +707,7 @@ function newsView(body){
   body.append(h("p", {class:"foot-note"}, "Mis à jour le " + N.maj + ". " + N.avertissement));
 }
 
-/* ---------- Apprendre ---------- */
-const UCOL = [["#007A55","#EEF6F2"],["#2F6FEB","#EBF2FE"],["#7357E8","#F1EEFD"],["#B7791F","#FBF4E6"],["#0E8FA3","#E6F6F8"]];
-function homeView(body){
-  body.append(pageTitle("Apprendre", "16 thèmes · 5 niveaux chacun"));
-  const x = todayXp(), pct = Math.min(100, Math.round(100 * x / S.goal)), r = 26, c = 2 * Math.PI * r;
-  const ring = svg('<circle cx="32" cy="32" r="26" fill="none" stroke="#E3EFE9" stroke-width="7"/><circle cx="32" cy="32" r="26" fill="none" stroke="#007A55" stroke-width="7" stroke-linecap="round" stroke-dasharray="' + (c * pct / 100) + ' ' + c + '" transform="rotate(-90 32 32)"/>', "0 0 64 64");
-  ring.setAttribute("width", "64"); ring.setAttribute("height", "64");
-  body.append(block(ICON.target, "g", "Ta journée", x + " / " + S.goal + " XP",
-    h("div", {class:"day"}, h("div", {class:"ringwrap"}, ring, h("b", null, pct + "%")),
-      h("div", null, h("b", null, pct >= 100 ? "Objectif atteint 🎉" : x ? "Encore " + (S.goal - x) + " XP" : "Prêt à commencer ?"), h("p", {class:"muted"}, "Série : " + S.streak + " jour" + (S.streak > 1 ? "s" : "") + " · environ 20 min par jour")))));
-  body.append(block(ICON.house, "v", "Préparer la DCI", "crédit immobilier", row(ICON.house, "v", "Cours et fiches DCI", "Les 12 modules de la formation", () => { tab = "dci"; dciPart = "cours"; dciOpen = null; render(); }), row(ICON.target, "o", "Quiz et examens DCI", "Une partie à part, avec examen en conditions réelles", () => { tab = "dci"; dciPart = "quiz"; dciOpen = null; render(); })));
-  const due = dueIds().length;
-  body.append(block(ICON.bolt, "o", "S'entraîner", null,
-    row(ICON.loop, "g", "Révisions", due ? due + " question" + (due > 1 ? "s" : "") + " à revoir" : "Rien d'urgent, tes points faibles", startReview, due ? h("span", {class:"badge-n"}, due) : null),
-    row(ICON.book, "b", "Examen blanc", "20 questions de tes niveaux", startExam),
-    row(ICON.bolt, "o", "Défi chrono", "90 secondes · record " + S.best.chrono, startChrono),
-    row(ICON.calc, "v", "Calculs", "Uniquement des exercices chiffrés", startCalcs)));
-  const CL = DATA.meta.changelog;
-  if (CL && CL.items && CL.items.length) body.append(block(ICON.spark, "v", "Nouveautés", CL.date, h("ul", {class:"plain"}, CL.items.map(i => h("li", null, i)))));
-  const m = DATA.meta;
-  body.append(block(ICON.percent, "b", "Taux et seuils", m.maj,
-    h("table", {class:"rates"}, h("tbody", null, m.taux.map(rw => h("tr", null, h("td", null, rw[0], h("small", null, rw[2])), h("td", null, rw[1])))))));
-  const units = h("div", {class:"ulist"});
-  DATA.units.forEach((u, i) => {
-    const ms = mastery(u.id), col = UCOL[i % UCOL.length];
-    units.append(h("div", {class:"urow"},
-      h("div", {class:"uhead"}, h("span", {class:"unit-badge", style:"background:" + col[1] + ";color:" + col[0]}, String(i+1).padStart(2,"0")),
-        h("div", {class:"utx"}, h("b", null, u.titre), h("div", {class:"bar thin"}, h("span", {style:"width:" + ms + "%"}))), h("span", {class:"mastery num"}, ms + " %")),
-      h("div", {class:"levels"}, [1,2,3,4,5].map(l => {
-        const open = isOpen(u.id, l), done = isDone(u.id, l);
-        return h("button", {class:"lvl " + (done ? "done" : open ? "open" : "locked"), "aria-label": u.titre + ", niveau " + l + " " + LVL[l-1] + (done ? ", validé" : open ? "" : ", verrouillé"),
-          onclick:() => { if (open) openLevel(u.id, l); else toast("Valide d'abord le niveau " + (l-1)); }}, h("b", null, done ? "✓" : l), h("small", null, LVL[l-1]));
-      }))));
-  });
-  body.append(block(ICON.path, "g", "Mon parcours", "16 thèmes", units));
-}
-
-/* ---------- Fiches ---------- */
-const pdfPath = u => "fiche-" + String(DATA.units.indexOf(u) + 1).padStart(2,"0") + "-" + u.id + ".pdf";
+/* ---------- Téléchargements ---------- */
 let DL;
 async function getDL(){
   if (DL !== undefined) return DL;
@@ -785,78 +718,110 @@ async function downloadFile(path, filename){
   let blob;
   try { const r = await fetch(path); if (!r.ok) throw new Error(r.status); blob = await r.blob(); } catch(e){ toast("Fichier introuvable, réessaie plus tard"); return; }
   const dl = await getDL();
-  if (dl){ try { await dl.save({filename, data: blob}); toast("Fiche enregistrée"); } catch(e){ if (e && e.code !== "declined") toast("Téléchargement indisponible ici"); } return; }
+  if (dl){ try { await dl.save({filename, data: blob}); toast("PDF enregistré"); } catch(e){ if (e && e.code !== "declined") toast("Téléchargement indisponible ici"); } return; }
   const url = URL.createObjectURL(blob), a = h("a", {href:url, download:filename});
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
-function firstOpenLevel(u){ for (let l = 1; l <= 5; l++) if (!isDone(u, l)) return l; return 5; }
-function fichesView(body){
-  if (ficheOpen) return ficheDetail(body, DATA.unitById[ficheOpen]);
-  body.append(pageTitle("Fiches mémo", "Une page par thème, avec schémas"));
-  body.append(block(ICON.dl, "g", "Tout télécharger", null, h("button", {class:"dl", onclick:() => downloadFile("fiches-memo-conseiller.pdf", "Fiches memo Learn JC.pdf")}, svg(ICON.dl), "Les 16 fiches en PDF")));
-  const groups = [["Épargne", ["liv","pel","fis","quo"]], ["Placements et transmission", ["av","avs","pea","suc","per"]], ["Crédit", ["cim","cco"]], ["Assurances", ["adi","pre","iar"]], ["Métier", ["con","cas"]]];
-  groups.forEach(([g, ids], gi) => body.append(block(ICON.book, ["g","b","v","o","g"][gi], g, ids.length + " fiches",
-    ...ids.map(id => { const u = DATA.unitById[id], i = DATA.units.indexOf(u), col = UCOL[i % UCOL.length];
-      return h("button", {class:"row", onclick:() => { ficheOpen = id; render(); }}, h("span", {class:"unit-badge sm", style:"background:" + col[1] + ";color:" + col[0]}, String(i+1).padStart(2,"0")), h("span", {class:"tx"}, h("b", null, u.titre), h("small", null, u.fiche.intro.split(". ")[0] + ".")), svg(ICON.chev)); }))));
-  if (DATA.dci) body.append(block(ICON.house, "v", "Fiches DCI · crédit immobilier", "12 fiches",
-    h("button", {class:"dl", onclick:() => downloadFile("dci-recueil.pdf", "Fiches DCI - recueil.pdf")}, svg(ICON.dl), "Les 12 fiches DCI en PDF"),
-    ...DATA.dci.modules.map(m => h("button", {class:"row", onclick:() => { tab = "dci"; dciOpen = m.id; render(); }}, h("span", {class:"unit-badge sm dci-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, m.intro.split(". ")[0] + ".")), svg(ICON.chev)))));
+/* ---------- Cours : les 16 thèmes au format complet ---------- */
+const UCOL = [["#007A55","#EEF6F2"],["#2F6FEB","#EBF2FE"],["#7357E8","#F1EEFD"],["#B7791F","#FBF4E6"],["#0E8FA3","#E6F6F8"]];
+const COURS_GROUPS = [["Épargne et banque au quotidien", ["liv","pel","fis","quo"]], ["Placements et transmission", ["av","avs","pea","suc","per"]], ["Crédit", ["cim","cco","adi"]], ["Assurances", ["pre","iar"]], ["Le métier", ["con","cas"]]];
+const coursPdf = m => "cours-" + String(m.n).padStart(2,"0") + "-" + m.id + ".pdf";
+const dciPdf = m => "dci-" + String(m.n).padStart(2,"0") + "-" + m.id + ".pdf";
+const fold = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+let coursOpen = null, coursQuery = "";
+function moduleMatches(m, Q){ return fold(JSON.stringify([m.titre, m.intro, m.points, m.chiffres, m.tableaux, m.pieges, m.mots, m.memo])).includes(Q); }
+function coursView(body){
+  if (!DATA.cours){ body.append(pageTitle("Cours", "Chargement…")); return; }
+  if (coursOpen) return moduleDetail(body, DATA.unitById[coursOpen], "cours");
+  const M = DATA.cours.modules;
+  body.append(pageTitle("Cours", M.length + " thèmes complets · vérifiés au " + DATA.cours.meta.verifie));
+  const q = h("input", {type:"search", class:"tsearch", placeholder:"Chercher dans les cours : LEP, 990 I, Lemoine, quinzaine…", value:coursQuery, "aria-label":"Chercher dans les cours"});
+  const list = h("div");
+  const open = id => { coursOpen = id; render(); window.scrollTo(0, 0); };
+  const item = (m, sub) => { const i = M.indexOf(m), col = UCOL[i % UCOL.length];
+    return h("button", {class:"row", onclick:() => open(m.id)}, h("span", {class:"unit-badge sm", style:"background:" + col[1] + ";color:" + col[0]}, String(m.n).padStart(2,"0")), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, sub || m.intro.split(". ")[0] + ".")), svg(ICON.chev)); };
+  const draw = () => { list.replaceChildren(); const Q = fold(coursQuery.trim());
+    if (Q.length >= 2){
+      const hits = M.filter(m => moduleMatches(m, Q)), dh = DATA.dci ? DATA.dci.modules.filter(m => moduleMatches(m, Q)) : [];
+      list.append(block(ICON.book, "g", hits.length + dh.length + " résultat" + (hits.length + dh.length > 1 ? "s" : ""), null,
+        ...hits.map(m => item(m, (m.points.find(p => fold(p.join(" ")).includes(Q)) || m.chiffres.find(c => fold(c.join(" ")).includes(Q)) || [m.intro])[0])),
+        ...dh.map(m => h("button", {class:"row", onclick:() => { tab = "dci"; dciOpen = m.id; render(); window.scrollTo(0, 0); }}, h("span", {class:"unit-badge sm dci-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, "DCI · " + m.titre), h("small", null, "Crédit immobilier")), svg(ICON.chev))),
+        hits.length + dh.length ? null : h("p", {class:"muted"}, "Rien trouvé. Essaie un autre mot.")));
+      return; }
+    COURS_GROUPS.forEach(([g, ids], gi) => list.append(block(ICON.book, ["g","b","v","o","g"][gi], g, ids.length + " cours", ...ids.map(id => DATA.unitById[id]).filter(Boolean).map(m => item(m)))));
+    list.append(block(ICON.dl, "b", "Tout télécharger", null, h("button", {class:"dl", onclick:() => downloadFile("cours-recueil.pdf", "Cours Learn JC - recueil.pdf")}, svg(ICON.dl), "Les " + M.length + " cours en PDF")));
+  };
+  q.addEventListener("input", () => { coursQuery = q.value; draw(); });
+  body.append(q, list); draw();
+  body.append(h("p", {class:"foot-note"}, DATA.cours.meta.avertissement));
 }
-function ficheDetail(body, u){
-  const f = u.fiche, idx = DATA.units.indexOf(u) + 1;
-  body.append(h("div", {class:"backbar"}, h("button", {class:"iconbtn", "aria-label":"Retour aux fiches", onclick:() => { ficheOpen = null; render(); }}, svg(ICON.back)), h("span", null, "Fiches")));
-  body.append(pageTitle(u.titre, "Fiche " + String(idx).padStart(2,"0") + " · à jour au " + DATA.meta.maj));
-  body.append(h("div", {class:"actions-row"},
-    h("button", {class:"dl", onclick:() => downloadFile(pdfPath(u), "Fiche " + String(idx).padStart(2,"0") + " - " + u.titre.replace(/[:\/]/g, "") + ".pdf")}, svg(ICON.dl), "PDF"),
-    h("button", {class:"dl alt", onclick:() => openLevel(u.id, firstOpenLevel(u.id))}, svg(ICON.bolt), "M'entraîner")));
-  body.append(h("div", {class:"f-intro"}, h("small", null, "En bref"), h("p", null, f.intro)));
-  body.append(block(ICON.spark, "g", "Comment ça marche", null, h("div", {class:"f-points"}, f.points.map((p, i) => h("div", {class:"f-point"}, h("span", null, i + 1), h("div", null, h("b", null, p[0]), h("p", null, p[1])))))));
-  body.append(block(ICON.percent, "b", "Les chiffres à connaître", null, h("div", {class:"f-chif"}, f.chiffres.map(c => h("div", {class:"f-c"}, h("small", null, c[0]), h("b", null, c[1]), c[2] ? h("p", null, c[2]) : null)))));
-  (f.schemas || []).forEach(sc => { const box = h("div", {class:"schema-app"}); box.innerHTML = window.Fiches ? window.Fiches.render(sc) : ""; body.append(block(ICON.chart, "v", sc.title, "schéma", box)); });
-  if (f.exemple) body.append(block(ICON.calc, "o", "Exemple", null, h("p", {class:"f-ex-t"}, f.exemple.titre), h("ol", {class:"f-ex"}, f.exemple.etapes.map(x => h("li", null, x))), h("p", {class:"f-ex-c"}, f.exemple.conclusion)));
-  body.append(block(ICON.alert, "r", "Les pièges", null, h("div", {class:"f-pieges"}, f.pieges.map(p => h("div", null, h("b", null, p[0]), h("p", null, p[1]))))));
-  if (f.mots && f.mots.length) body.append(block(ICON.book, "v", "Les mots à comprendre", null, h("dl", {class:"f-mots"}, ...f.mots.flatMap(m => [h("dt", null, m[0]), h("dd", null, m[1])]))));
-  body.append(block(ICON.chat, "g", "À dire au client", null, h("p", {class:"quote"}, f.phrase)));
+function dtable(t){
+  const num = t.lignes.every(r => r.slice(1).every(c => /^[\d≤ \u202f\u00a0,.%€+—-]+$/.test(c) || c.length < 12));
+  return h("div", null, h("div", {class:"dtab-wrap"}, h("table", {class:"dtab" + (num ? " num" : "")},
+    h("thead", null, h("tr", null, t.entetes.map(e => h("th", null, e)))),
+    h("tbody", null, t.lignes.map(r => h("tr", null, r.map(c => h("td", null, c))))))),
+    t.entetes.length > 4 ? h("p", {class:"dtab-hint"}, "Fais glisser le tableau sur le côté pour tout voir.") : null);
+}
+/* Affichage complet d'un module (cours ou DCI) */
+function moduleDetail(body, m, kind){
+  const isDci = kind === "dci", total = isDci ? DATA.dci.modules.length : DATA.cours.modules.length;
+  const back = () => { if (isDci) dciOpen = null; else coursOpen = null; render(); };
+  body.append(h("div", {class:"backbar"}, h("button", {class:"iconbtn", "aria-label":"Retour", onclick:back}, svg(ICON.back)), h("span", null, isDci ? "DCI" : "Cours")));
+  body.append(pageTitle(m.titre, (isDci ? "Module " : "Cours ") + m.n + " sur " + total + (m.verifie ? " · vérifié au " + m.verifie : "")));
+  const pdf = isDci ? dciPdf(m) : coursPdf(m), nom = (isDci ? "DCI " : "Cours ") + String(m.n).padStart(2,"0") + " - " + m.titre.replace(/[:\/«»'’?]/g, "") + ".pdf";
+  // Sommaire
+  const secs = [["ptsec", "Comment ça marche"], ["chsec", "Les chiffres"], (m.tableaux || []).length ? ["tbsec", "Les tableaux"] : null, ["exsec", "Exemple"], ["pgsec", "Les pièges"], (m.maj || []).length ? ["mjsec", "Changements récents"] : null].filter(Boolean);
+  body.append(h("div", {class:"actions-row"}, h("button", {class:"dl", onclick:() => downloadFile(pdf, nom)}, svg(ICON.dl), "PDF")),
+    h("nav", {class:"toc-chips", "aria-label":"Sommaire"}, ...secs.map(([id, l]) => h("button", {class:"chipb", onclick:() => { const el = document.getElementById(id); if (el) el.scrollIntoView({behavior:"smooth", block:"start"}); }}, l))));
+  const anchor = (id, el) => { el.id = id; return el; };
+  body.append(h("div", {class:"f-intro"}, h("small", null, "En bref"), h("p", null, m.intro)));
+  if (m.histoire) body.append(h("div", {class:"story"}, h("small", null, "En situation"), h("p", null, m.histoire)));
+  body.append(anchor("ptsec", block(ICON.spark, "g", "Comment ça marche", m.points.length + " points", h("div", {class:"f-points"}, m.points.map((p, i) => h("div", {class:"f-point"}, h("span", null, i + 1), h("div", null, h("b", null, p[0]), h("p", null, p[1]))))))));
+  body.append(anchor("chsec", block(ICON.percent, "b", "Les chiffres à connaître", null, h("div", {class:"f-chif"}, m.chiffres.map(c => h("div", {class:"f-c"}, h("small", null, c[0]), h("b", null, c[1]), c[2] ? h("p", null, c[2]) : null))))));
+  const tb = h("div", {id:"tbsec"}); (m.tableaux || []).forEach(t => tb.append(block(ICON.chart, "b", t.titre, "tableau", dtable(t)))); body.append(tb);
+  (m.schemas || []).forEach(sc => { const box = h("div", {class:"schema-app"}); box.innerHTML = window.Fiches ? window.Fiches.render(sc) : ""; body.append(block(ICON.chart, "v", sc.title, "schéma", box)); });
+  body.append(anchor("exsec", block(ICON.calc, "o", "Exemple", null, h("p", {class:"f-ex-t"}, m.exemple.titre), h("ol", {class:"f-ex"}, m.exemple.etapes.map(x => h("li", null, x))), h("p", {class:"f-ex-c"}, m.exemple.conclusion))));
+  body.append(anchor("pgsec", block(ICON.alert, "r", "Les pièges", null, h("div", {class:"f-pieges"}, m.pieges.map(p => h("div", null, h("b", null, p[0]), h("p", null, p[1])))))));
+  body.append(block(ICON.book, "v", "Les mots à comprendre", null, h("dl", {class:"f-mots"}, ...m.mots.flatMap(x => [h("dt", null, x[0]), h("dd", null, x[1])]))));
+  body.append(h("div", {class:"memo"}, h("small", null, "Le mémo"), h("p", null, m.memo)));
+  if (m.maj && m.maj.length) body.append(h("div", {class:"maj", id:"mjsec"}, h("small", null, isDci ? "À jour 2026 · différent du support" : "Changements récents · à surveiller"), h("ul", null, m.maj.map(x => h("li", null, x)))));
+  if (m.sources && m.sources.length) body.append(h("details", {class:"drop"}, h("summary", null, "Sources officielles (" + m.sources.length + ")"), h("ul", {class:"plain srcs"}, m.sources.map(s => h("li", null, h("a", {href:s[1], target:"_blank", rel:"noopener noreferrer"}, s[0] + " ↗"))))));
+  // Navigation entre modules
+  const L = isDci ? DATA.dci.modules : DATA.cours.modules, k = L.indexOf(m), prev = L[k - 1], next = L[k + 1];
+  const go = x => { if (isDci) dciOpen = x.id; else coursOpen = x.id; render(); window.scrollTo(0, 0); };
+  body.append(h("div", {class:"pn"}, prev ? h("button", {class:"ghost", onclick:() => go(prev)}, "← " + prev.court) : h("span"), next ? h("button", {class:"ghost", onclick:() => go(next)}, next.court + " →") : h("span")));
 }
 
-/* ---------- Profil ---------- */
-function profileView(body){
-  body.append(pageTitle("Profil", S.name ? S.name : "Ta progression"));
-  const acc = S.stats.answered ? Math.round(100 * S.stats.correct / S.stats.answered) : 0;
-  body.append(block(ICON.target, "g", "Statistiques", null, h("div", {class:"tiles"},
-    h("div", {class:"tile"}, h("b", null, nf0.format(S.xp)), h("small", null, "XP total")),
-    h("div", {class:"tile"}, h("b", null, S.streak + " j"), h("small", null, "Série")),
-    h("div", {class:"tile"}, h("b", null, acc + " %"), h("small", null, "Réussite")),
-    h("div", {class:"tile"}, h("b", null, mastery() + " %"), h("small", null, "Maîtrise")))));
-  const days = []; for (let i = 6; i >= 0; i--) days.push(addDays(today(), -i));
-  const max = Math.max(S.goal, ...days.map(d => S.day[d] || 0)), jours = ["di","lu","ma","me","je","ve","sa"];
-  body.append(block(ICON.chart, "b", "7 derniers jours", null, h("div", {class:"chart", role:"img", "aria-label":"XP par jour : " + days.map(d => S.day[d] || 0).join(", ")}, days.map(d => {
-    const v = S.day[d] || 0, [y,m,dd] = d.split("-").map(Number);
-    return h("div", {class:"col"}, h("em", null, v), h("div", {class:"bar-v" + (d === today() ? " today" : ""), style:"height:" + Math.round(80 * v / max) + "px"}), h("small", null, jours[new Date(y,m-1,dd).getDay()]));
-  }))));
-  const weak = Object.keys(S.cards).filter(id => DATA.byId[id] && S.cards[id].box === 0);
-  body.append(block(ICON.loop, "o", "À retravailler", weak.length + "",
-    weak.length ? h("ul", {class:"plain"}, weak.slice(0, 6).map(id => h("li", null, DATA.byId[id].q))) : h("p", {class:"muted"}, "Aucune question en difficulté pour l'instant."),
-    h("button", {class:"ghost", style:"margin-top:10px", onclick:startReview}, "Lancer une révision")));
-  body.append(block(ICON.path, "g", "Maîtrise par thème", null, h("div", {class:"mlist"}, DATA.units.map(u => { const ms = mastery(u.id); return h("div", {class:"mrow"}, h("span", null, u.court), h("div", {class:"bar thin"}, h("span", {style:"width:" + ms + "%"})), h("b", {class:"num"}, ms + " %")); }))));
-  body.append(block(ICON.medal, "o", "Badges", Object.keys(S.badges).filter(k => k.endsWith("_got")).length + " / " + BADGES.length, h("div", {class:"badges"}, BADGES.map(b => h("div", {class:"badge" + (S.badges[b.id + "_got"] ? " on" : "")}, svg(ICON.medal), h("b", null, b.t), h("small", null, b.d))))));
-  const nameIn = h("input", {id:"name", type:"text", value:S.name, placeholder:"Ton prénom", autocomplete:"given-name"});
-  nameIn.addEventListener("change", () => { S.name = nameIn.value.trim().slice(0, 30); save(); render(); });
-  body.append(block(ICON.user, "v", "Réglages", null, h("div", {class:"form"},
-    h("div", {class:"field"}, h("label", {for:"name"}, "Prénom"), nameIn),
-    h("div", {class:"field"}, h("label", null, "Objectif quotidien"), h("div", {class:"seg", role:"group", "aria-label":"Objectif quotidien"}, [50, 100, 150, 250].map(g => h("button", {"aria-pressed": S.goal === g ? "true" : "false", onclick:() => { S.goal = g; save(); render(); }}, g + " XP")))))));
-  const out = h("textarea", {readonly:true, "aria-label":"Code de sauvegarde"}), inp = h("textarea", {placeholder:"Colle ici un code de sauvegarde", "aria-label":"Code à restaurer"});
-  body.append(block(ICON.dl, "b", "Changer d'appareil", null, h("div", {class:"form"},
-    h("p", {class:"hint"}, "Ta progression reste sur cet appareil. Copie ce code et colle-le sur l'autre."),
-    h("button", {class:"ghost", onclick:async () => { out.value = btoa(unescape(encodeURIComponent(JSON.stringify(S)))); try { await navigator.clipboard.writeText(out.value); toast("Code copié"); } catch(e){ out.select(); toast("Sélectionne et copie le code"); } }}, "Copier mon code"), out, inp,
-    h("button", {class:"ghost", onclick:() => { try { const o = JSON.parse(decodeURIComponent(escape(atob(inp.value.trim())))); if (!o || typeof o !== "object") throw 0; S = o; normalize(); save(); toast("Progression restaurée"); render(); } catch(e){ toast("Code invalide"); } }}, "Restaurer"))));
-  const zone = h("div");
-  const resetBtn = h("button", {class:"ghost danger", onclick:() => { zone.innerHTML = ""; zone.append(h("p", {style:"margin-bottom:10px"}, "Effacer toute la progression sur cet appareil ?"), h("div", {class:"row2"},
-    h("button", {class:"ghost danger", onclick:() => { try{ localStorage.removeItem(LS); }catch(e){} S = {}; normalize(); S.v = 2; save(); render(); }}, "Tout effacer"),
-    h("button", {class:"ghost", onclick:() => { zone.innerHTML = ""; zone.append(resetBtn); }}, "Annuler"))); }}, "Remettre à zéro");
-  zone.append(resetBtn);
-  body.append(block(ICON.alert, "r", "Zone sensible", null, zone));
-  body.append(h("p", {class:"foot-note"}, DATA.questions.length + " questions · contenu vérifié au " + DATA.meta.maj));
+/* ---------- DCI : cours seulement ---------- */
+function dciView(body){
+  if (!DATA.dci){ body.append(pageTitle("DCI", "Chargement…")); return; }
+  if (dciOpen) return moduleDetail(body, DATA.unitById[dciOpen], "dci");
+  const M = DATA.dci.modules;
+  body.append(pageTitle("DCI · Crédit immobilier", "Les 12 modules de la formation, avec les règles à jour"));
+  body.append(block(ICON.dl, "g", "Les fiches DCI", null, h("button", {class:"dl", onclick:() => downloadFile("dci-recueil.pdf", "Fiches DCI - recueil.pdf")}, svg(ICON.dl), "Les 12 fiches en PDF"),
+    h("button", {class:"ghost", style:"margin-top:8px", onclick:() => { tab = "tools"; toolOpen = "plan"; render(); window.scrollTo(0, 0); }}, svg(ICON.calc), "Simuler un plan de financement complet")));
+  const groups = [["Le cadre", [1,2]], ["Le projet et les prêts réglementés", [3,4,5,6]], ["Les autres prêts et les techniques", [7,8]], ["Assurance et garanties", [9,10]], ["Le dossier, de l'étude au suivi", [11,12]]];
+  groups.forEach(([g, ns], gi) => body.append(block(ICON.house, ["g","b","v","o","g"][gi], g, null, ...ns.map(n => {
+    const m = M.find(x => x.n === n);
+    return h("button", {class:"row", onclick:() => { dciOpen = m.id; render(); window.scrollTo(0,0); }},
+      h("span", {class:"unit-badge sm dci-n"}, String(n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, m.intro.split(". ")[0] + ".")), svg(ICON.chev)); }))));
+  body.append(h("p", {class:"foot-note"}, DATA.dci.meta.avertissement));
+}
+
+/* ---------- Veille : règles à jour et journal ---------- */
+function veilleView(body){
+  const m = DATA.cours.meta;
+  body.append(pageTitle("Veille", "Les taux, les seuils et ce qui change"));
+  body.append(block(ICON.percent, "b", "Taux et seuils", "au " + m.verifie,
+    h("table", {class:"rates"}, h("tbody", null, m.taux.map(rw => h("tr", null, h("td", null, rw[0], h("small", null, rw[2])), h("td", null, rw[1])))))));
+  if (m.aVenir && m.aVenir.length) body.append(block(ICON.target, "o", "À surveiller", m.aVenir.length + "",
+    h("div", {class:"f-pieges avenir"}, m.aVenir.map(a => h("div", null, h("b", null, a[0]), h("p", null, a[1]))))));
+  body.append(block(ICON.spark, "v", "Journal des mises à jour", null, h("div", {class:"journal"}, (m.veille || []).map(v => h("div", {class:"jitem"},
+    h("div", {class:"jhead"}, h("span", {class:"jdate"}, v.date), h("b", null, v.titre)), h("ul", {class:"plain"}, v.items.map(i => h("li", null, i))))))));
+  const recents = DATA.cours.modules.filter(x => x.maj && x.maj.length);
+  body.append(block(ICON.book, "g", "Changements récents par thème", recents.length + " thèmes", ...recents.map(x => h("details", {class:"drop"}, h("summary", null, x.titre),
+    h("ul", {class:"plain"}, x.maj.map(i => h("li", null, i))), h("button", {class:"ghost", onclick:() => { tab = "cours"; coursOpen = x.id; render(); window.scrollTo(0, 0); }}, "Ouvrir le cours")))));
+  body.append(h("p", {class:"foot-note"}, "Les règles sont vérifiées chaque semaine sur les sources officielles. Dernière vérification : " + m.maj + "."));
 }
 
 /* ---------- Outils (simulateurs) ---------- */
@@ -865,24 +830,37 @@ const TOOL_GROUPS = [
     ["livret","Où placer son épargne disponible ?","LEP, Livret A, LDDS : la meilleure répartition et le gain","livret a ldds lep cel pel intérêts taux épargne"],
     ["epargne","Épargner chaque mois : combien à la fin ?","Versements réguliers et intérêts composés","épargne mensuelle versement programmé intérêts composés capital"],
     ["objectif","Combien mettre de côté par mois ?","Pour atteindre une somme à une date","objectif projet épargne mois atteindre"],
+    ["compar","Quel placement rapporte le plus après impôts ?","Livret, assurance vie, PEA, compte-titres, PER sur plusieurs années","comparatif placement rendement net impôt durée assurance vie pea per cto livret"],
     ["envel","Quel placement taxe le moins ?","Livret, PEA, assurance vie, compte-titres, PEL","fiscalité flat tax pfu pea assurance vie compte titres impôt gain comparer"],
     ["quinz","Intérêts entre deux dates","La règle des quinzaines du Livret A","quinzaine livret a dates intérêts"],
     ["inflation","Que vaudra son argent plus tard ?","L'effet de l'inflation sur le pouvoir d'achat","inflation pouvoir achat valeur"]]],
   ["Impôts et retraite", "b", ICON.target, [
     ["ir","Calcul complet de l'impôt sur le revenu","Salaires, famille, dons, emploi à domicile, PER : tout le calcul","impôt revenu ir tmi tranche parts quotient familial décote"],
-    ["per","PER : impôt économisé et capital retraite","Économie, projection jusqu'à la retraite, impôt à la sortie","per retraite déduction impôt"]]],
+    ["per","PER : impôt économisé et capital retraite","Économie, projection jusqu'à la retraite, impôt à la sortie","per retraite déduction impôt"],
+    ["persortie","PER : sortir en capital ou en rente ?","Impôt réel selon le foyer, capital fractionné, âge où la rente devient gagnante","per sortie capital rente retraite fractionner"],
+    ["ifi","IFI : est-il concerné, combien ?","Barème, décote, dons, plafonnement","ifi fortune immobilière patrimoine impôt"]]],
+  ["Crédit immobilier", "o", ICON.house, [
+    ["plan","Plan de financement complet","PTZ, PEL, lissage, endettement, TAEG et usure, tableau d'amortissement","plan financement ptz pel lissage taeg usure hcsf endettement crédit immobilier prêt"],
+    ["budget","Budget d'achat","Le prix maximum du logement selon revenus et apport","budget achat prix logement capacité"],
+    ["credit","Capacité d'emprunt","Combien il peut emprunter avec 35 % d'endettement","capacité emprunt hcsf 35 endettement"],
+    ["mensu","Mensualité et coût du crédit","Tableau d'amortissement","mensualité coût crédit amortissement"],
+    ["notaire","Frais de notaire","Ancien ou neuf, primo-accédant","notaire frais droits mutation"],
+    ["assur","Changer d'assurance de prêt","Banque ou délégation : l'économie","assurance emprunteur délégation lemoine"],
+    ["remb","Remboursement anticipé partiel","Réduire la durée ou la mensualité","remboursement anticipé partiel durée mensualité"],
+    ["ira","Indemnités de remboursement anticipé","6 mois d'intérêts, 3 % maximum","ira indemnité remboursement anticipé"]]],
   ["Assurance vie", "b", ICON.spark, [
     ["rachat","Retrait d'assurance vie","Ce que le client touche vraiment","rachat retrait assurance vie fiscalité"],
     ["avdeces","Assurance vie au décès","Ce que paie chaque bénéficiaire","décès bénéficiaire assurance vie 990 757"]]],
   ["Transmission", "v", ICON.user, [
+    ["strat","Donner maintenant ou attendre ?","Donation, nue-propriété, don familial, assurance vie : les droits économisés","stratégie transmission donation nue propriété démembrement don familial assurance vie 15 ans"],
     ["patri","Simulation de succession complète","Famille, biens, dettes, assurance vie : qui reçoit quoi","succession héritage décès enfants conjoint patrimoine notaire"],
     ["succ","Droits sur une somme","Donation ou succession, pour un seul héritier","donation droits abattement succession"]]],
   ["Assurances", "g", ICON.medal, [
     ["bonus","Bonus-malus auto","Le nouveau coefficient","bonus malus auto voiture coefficient"]]]
 ];
 const TOOLS = TOOL_GROUPS.flatMap(g => g[3].map(t => ({id:t[0], t:t[1], d:t[2], k:t[3] || "", g:g[0], col:g[1]})));
-const NEW_TOOLS = ["epargne","objectif","envel","inflation","ir"];
-const INTENTS = [["Il veut épargner","Épargner et placer"],["Il paie trop d'impôts","Impôts et retraite"],["Il prépare sa transmission","Transmission"]];
+const NEW_TOOLS = ["plan","compar","persortie","ifi","strat"];
+const INTENTS = [["Il achète un logement","Crédit immobilier"],["Il veut épargner","Épargner et placer"],["Il paie trop d'impôts","Impôts et retraite"],["Il prépare sa transmission","Transmission"]];
 let toolQuery = "", toolIntent = null;
 const nf2 = new Intl.NumberFormat("fr-FR", {minimumFractionDigits:2, maximumFractionDigits:2}), nf3 = new Intl.NumberFormat("fr-FR", {minimumFractionDigits:3, maximumFractionDigits:3});
 const E = x => { const v = Math.round(x * 100) / 100; return (Number.isInteger(v) ? nf0 : nf2).format(v) + " €"; };
@@ -930,7 +908,7 @@ function toolsView(body){
       TOOL_GROUPS.filter(g => !toolIntent || g[0] === toolIntent).forEach(([g, col, icon, items]) => list.append(block(icon, col, g, items.length + " outil" + (items.length > 1 ? "s" : ""), ...items.map(t => row(ICON.calc, col, t[1], t[2], () => open(t[0]), NEW_TOOLS.includes(t[0]) ? h("span", {class:"newb"}, "Nouveau") : null))))); };
     q.addEventListener("input", () => { toolQuery = q.value; draw(); });
     body.append(q, chips, list); draw();
-    body.append(h("p", {class:"foot-note"}, TOOLS.length + " outils · règles au " + DATA.meta.maj + ". Ordres de grandeur, pas un document contractuel."));
+    body.append(h("p", {class:"foot-note"}, TOOLS.length + " outils · règles au " + DATA.cours.meta.maj + ". Ordres de grandeur, pas un document contractuel."));
     return;
   }
   const T = TOOLS.find(t => t.id === toolOpen), SP = TOOL_SPECS[toolOpen], X = TOOL_EXTRA[toolOpen] || {};
@@ -1755,395 +1733,194 @@ const TOOL_SPECS_V4 = {
     }}
 };
 Object.assign(TOOL_SPECS, TOOL_SPECS_V4);
-
-
-/* ---------- DCI : partie dédiée au crédit immobilier ---------- */
-const dciPdf = m => "dci-" + String(m.n).padStart(2,"0") + "-" + m.id + ".pdf";
-function startDci(id){
-  const pool = DATA.dci.questions.filter(q => q.u === id);
-  const due = new Set(dueIds(q => q.u === id));
-  const pick = shuffle(pool.filter(q => due.has(q.id))).concat(shuffle(pool.filter(q => !due.has(q.id)))).slice(0, 12);
-  newLesson("dci", shuffle(pick), {du:id});
+/* ---------- Outils avancés (v5, règles au 22/12/2026) ---------- */
+function tbl(head, rows, o){ o = o || {};
+  return h("div", {class:"dtab-wrap"}, h("table", {class:"htab" + (o.cls ? " " + o.cls : "")}, h("thead", null, h("tr", null, ...head.map((x, i) => h("th", {style: i ? null : "text-align:left"}, x)))),
+    h("tbody", null, ...rows.map(r => h("tr", {class: r._cls || null}, ...r.map((c, i) => h("td", {style: i ? null : "text-align:left;white-space:normal"}, c)))))));
 }
-function startDciQuick(){ newLesson("dciquick", shuffle(DATA.dci.questions).slice(0, 10)); }
-function startDciRev(){
-  let ids = dueIds(isDci);
-  if (!ids.length) ids = Object.keys(S.cards).filter(id => DATA.byId[id] && isDci(DATA.byId[id]) && S.cards[id].box <= 2);
-  if (!ids.length){ toast("Rien à revoir pour l'instant : fais d'abord un quiz"); return; }
-  newLesson("dcirev", shuffle(ids).slice(0, 15).map(id => DATA.byId[id]));
-}
-function weakMods(){ return DATA.dci.modules.slice().sort((a, b) => (S.dci[a.id] ?? -1) - (S.dci[b.id] ?? -1) || a.n - b.n).slice(0, 3); }
-function startDciWeak(){ const w = new Set(weakMods().map(m => m.id)); newLesson("dciweak", shuffle(DATA.dci.questions.filter(q => w.has(q.u))).slice(0, 12)); }
-function startDciChrono(){
-  newLesson("dcichrono", shuffle(DATA.dci.questions.filter(q => q.t === "qcm" || q.t === "vf")), {end: Date.now() + 90000, chrono:true});
-  L.timer = setInterval(() => { if (!L || !L.chrono) return; const left = Math.max(0, Math.ceil((L.end - Date.now())/1000)); const el = document.getElementById("timer"); if (el) el.textContent = left + " s"; if (left <= 0) finish(); }, 250);
-}
-function startDciReal(){
-  const Q = DATA.dci.questions.filter(q => q.t !== "paires"), out = [];
-  DATA.dci.modules.forEach(m => out.push(...shuffle(Q.filter(q => q.u === m.id)).slice(0, 4)));
-  const used = new Set(out.map(q => q.id)); out.push(...shuffle(Q.filter(q => !used.has(q.id))).slice(0, 2));
-  newLesson("dcireal", shuffle(out));
-  L.timer = setInterval(() => { if (!L || L.mode !== "dcireal" || L.state === "end") return; const el = document.getElementById("timer"); if (el) el.textContent = (L.i + 1) + " / " + L.total + " · " + mmss((Date.now() - L.t0) / 1000); }, 1000);
-}
-const DCI_START = {dciquick:startDciQuick, dcirev:startDciRev, dciweak:startDciWeak};
-function startDciExam(){
-  // 30 questions réparties sur les 12 modules (2 ou 3 par module)
-  const Q = DATA.dci.questions, out = [];
-  DATA.dci.modules.forEach((m, i) => out.push(...shuffle(Q.filter(q => q.u === m.id)).slice(0, i < 6 ? 3 : 2)));
-  newLesson("dciexam", shuffle(out));
-}
-function dciView(body){
-  if (!DATA.dci){ body.append(pageTitle("DCI", "Chargement…")); return; }
-  if (dciOpen) return dciDetail(body, DATA.unitById[dciOpen]);
-  const M = DATA.dci.modules, done = M.filter(m => (S.dci[m.id] || 0) >= 80).length;
-  body.append(pageTitle("DCI · Crédit immobilier", "Une partie à part : ta progression ici ne se mélange pas avec le reste de l'appli."));
-  body.append(h("div", {class:"seg dci-switch", role:"group", "aria-label":"Partie DCI"}, [["cours", "Cours et fiches"], ["quiz", "Quiz et examens"]].map(([k, lab]) => h("button", {"aria-pressed": dciPart === k ? "true" : "false", onclick:() => { dciPart = k; render(); }}, lab))));
-  if (dciPart === "quiz") return dciQuiz(body);
-  const pct = Math.round(100 * done / M.length);
-  body.append(block(ICON.target, "g", "Ta préparation", done + " / " + M.length + " modules",
-    h("div", {class:"dci-prog"}, h("div", {class:"bar"}, h("i", {style:"width:" + pct + "%"})),
-      h("p", {class:"muted"}, "Un module est maîtrisé à 80 % de bonnes réponses du premier coup. Meilleur examen blanc : " + (S.best.dciExam || 0) + " %.")),
-    h("div", {class:"dci-actions"},
-      h("button", {class:"big", onclick:() => { dciPart = "quiz"; render(); window.scrollTo(0,0); }}, "Aller aux quiz et examens"),
-      h("button", {class:"ghost", onclick:() => downloadFile("dci-recueil.pdf", "Fiches DCI - recueil.pdf")}, svg(ICON.dl), "Toutes les fiches en PDF"))));
-  const groups = [["Le cadre", [1,2]], ["Le projet et les prêts réglementés", [3,4,5,6]], ["Les autres prêts et les techniques", [7,8]], ["Assurance et garanties", [9,10]], ["Le dossier, de l'étude au suivi", [11,12]]];
-  groups.forEach(([g, ns], gi) => body.append(block(ICON.house, ["g","b","v","o","g"][gi], g, null, ...ns.map(n => {
-    const m = M.find(x => x.n === n), sc = S.dci[m.id], col = sc === undefined ? "" : sc >= 80 ? "ok" : "mid";
-    return h("button", {class:"row", onclick:() => { dciOpen = m.id; render(); window.scrollTo(0,0); }},
-      h("span", {class:"unit-badge sm dci-n"}, String(n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, DATA.dci.questions.filter(q => q.u === m.id).length + " questions")),
-      sc === undefined ? null : h("span", {class:"score " + col}, sc + " %"), svg(ICON.chev)); }))));
-  body.append(h("p", {class:"foot-note"}, DATA.dci.meta.avertissement));
-}
-function dciQuiz(body){
-  const Q = DATA.dci.questions, st = S.dciStats || {answered:0, correct:0}, due = dueIds(isDci).length;
-  const seen = Object.keys(S.cards).filter(id => DATA.byId[id] && isDci(DATA.byId[id])).length;
-  body.append(block(ICON.target, "g", "Tes chiffres DCI", null, h("div", {class:"tiles"},
-    h("div", {class:"tile"}, h("b", null, seen + " / " + Q.length), h("small", null, "questions déjà vues")),
-    h("div", {class:"tile"}, h("b", null, st.answered ? Math.round(100 * st.correct / st.answered) + " %" : "—"), h("small", null, "de bonnes réponses")),
-    h("div", {class:"tile"}, h("b", null, (S.best.dciReal || 0) + " %"), h("small", null, "meilleur examen")),
-    h("div", {class:"tile"}, h("b", null, String(due)), h("small", null, "à revoir aujourd'hui")))));
-  const wk = weakMods();
-  body.append(block(ICON.bolt, "b", "Quiz", "s'entraîner",
-    row(ICON.bolt, "b", "Quiz rapide", "10 questions au hasard sur les 12 modules", startDciQuick),
-    row(ICON.refresh || ICON.bolt, "o", "Mes erreurs", due ? due + " question" + (due > 1 ? "s" : "") + " à revoir aujourd'hui" : "Les questions ratées reviennent ici", startDciRev),
-    row(ICON.target, "v", "Mes points faibles", "12 questions sur " + wk.map(m => "DCI " + m.n).join(", "), startDciWeak),
-    row(ICON.clock || ICON.bolt, "g", "Sprint 90 secondes", "Un maximum de bonnes réponses · record " + (S.best.dciChrono || 0), startDciChrono)));
-  body.append(block(ICON.house, "v", "Quiz par module", "12 modules", ...DATA.dci.modules.map(m => { const sc = S.dci[m.id];
-    return h("button", {class:"row", onclick:() => startDci(m.id)}, h("span", {class:"unit-badge sm dci-n"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, "12 questions")),
-      sc === undefined ? null : h("span", {class:"score " + (sc >= 80 ? "ok" : "mid")}, sc + " %"), svg(ICON.chev)); })));
-  body.append(block(ICON.target, "o", "Examens", "se tester",
-    row(ICON.target, "o", "Examen en conditions réelles", "50 questions sur tous les modules · chrono · correction seulement à la fin", startDciReal),
-    row(ICON.target, "b", "Examen blanc guidé", "30 questions · correction après chaque question", startDciExam),
-    h("p", {class:"muted", style:"font-size:13px;margin-top:6px"}, "Pas de note officielle ici : vise 80 % ou plus avant l'examen.")));
-  const H = (S.dciHist || []).slice(0, 10), NAMES = {dcireal:"Examen réel", dciexam:"Examen guidé", dciquick:"Quiz rapide", dcirev:"Mes erreurs", dciweak:"Points faibles", dcichrono:"Sprint 90 s", dci:"Module"};
-  body.append(block(ICON.book, "g", "Historique", H.length ? H.length + " dernières séries" : null,
-    H.length ? h("div", {class:"hist"}, ...H.map(x => h("div", {class:"hist-row"}, h("span", null, x.d.split("-").reverse().slice(0, 2).join("/")), h("b", null, NAMES[x.m] + (x.du ? " " + DATA.unitById[x.du].n : "")), h("span", {class:"muted"}, x.s ? mmss(x.s) : ""), h("span", {class:"score " + (x.pct >= 80 ? "ok" : "mid")}, x.m === "dcichrono" ? x.n + " rép." : x.pct + " %"))))
-      : h("p", {class:"muted"}, "Tes quiz et examens DCI s'afficheront ici.")));
-}
-function dtable(t){
-  const num = t.lignes.every(r => r.slice(1).every(c => /^[\d≤ \u202f\u00a0,.%€+—-]+$/.test(c) || c.length < 12));
-  return h("div", null, h("div", {class:"dtab-wrap"}, h("table", {class:"dtab" + (num ? " num" : "")},
-    h("thead", null, h("tr", null, t.entetes.map(e => h("th", null, e)))),
-    h("tbody", null, t.lignes.map(r => h("tr", null, r.map(c => h("td", null, c))))))),
-    t.entetes.length > 4 ? h("p", {class:"dtab-hint"}, "Fais glisser le tableau sur le côté pour tout voir.") : null);
-}
-function dciDetail(body, m){
-  body.append(h("div", {class:"backbar"}, h("button", {class:"iconbtn", "aria-label":"Retour aux modules", onclick:() => { dciOpen = null; render(); }}, svg(ICON.back)), h("span", null, "DCI")));
-  body.append(pageTitle(m.titre, "Module " + m.n + " sur 12" + (S.dci[m.id] !== undefined ? " · ton meilleur score : " + S.dci[m.id] + " %" : "")));
-  body.append(h("div", {class:"actions-row"},
-    h("button", {class:"dl alt", onclick:() => startDci(m.id)}, svg(ICON.bolt), "M'entraîner"),
-    h("button", {class:"dl", onclick:() => downloadFile(dciPdf(m), "DCI " + String(m.n).padStart(2,"0") + " - " + m.titre.replace(/[:\/]/g, "") + ".pdf")}, svg(ICON.dl), "PDF")));
-  body.append(h("div", {class:"f-intro"}, h("small", null, "En bref"), h("p", null, m.intro)));
-  if (m.histoire) body.append(h("div", {class:"story"}, h("small", null, "En situation"), h("p", null, m.histoire)));
-  body.append(block(ICON.spark, "g", "Comment ça marche", null, h("div", {class:"f-points"}, m.points.map((p, i) => h("div", {class:"f-point"}, h("span", null, i + 1), h("div", null, h("b", null, p[0]), h("p", null, p[1])))))));
-  body.append(block(ICON.percent, "b", "Les chiffres à connaître", null, h("div", {class:"f-chif"}, m.chiffres.map(c => h("div", {class:"f-c"}, h("small", null, c[0]), h("b", null, c[1]), c[2] ? h("p", null, c[2]) : null)))));
-  (m.tableaux || []).forEach(t => body.append(block(ICON.chart, "b", t.titre, "tableau", dtable(t))));
-  (m.schemas || []).forEach(sc => { const box = h("div", {class:"schema-app"}); box.innerHTML = window.Fiches ? window.Fiches.render(sc) : ""; body.append(block(ICON.chart, "v", sc.title, "schéma", box)); });
-  body.append(block(ICON.calc, "o", "Exemple", null, h("p", {class:"f-ex-t"}, m.exemple.titre), h("ol", {class:"f-ex"}, m.exemple.etapes.map(x => h("li", null, x))), h("p", {class:"f-ex-c"}, m.exemple.conclusion)));
-  body.append(block(ICON.alert, "r", "Les pièges", null, h("div", {class:"f-pieges"}, m.pieges.map(p => h("div", null, h("b", null, p[0]), h("p", null, p[1]))))));
-  body.append(block(ICON.book, "v", "Les mots à comprendre", null, h("dl", {class:"f-mots"}, ...m.mots.flatMap(x => [h("dt", null, x[0]), h("dd", null, x[1])]))));
-  body.append(h("div", {class:"memo"}, h("small", null, "Le mémo"), h("p", null, m.memo)));
-  if (m.maj && m.maj.length) body.append(h("div", {class:"maj"}, h("small", null, "À jour 2026 · différent du support"), h("ul", null, m.maj.map(x => h("li", null, x)))));
-  body.append(h("div", {class:"actions-row end"}, h("button", {class:"dl alt", onclick:() => startDci(m.id)}, svg(ICON.bolt), "M'entraîner sur ce module")));
-}
-
-/* ---------- Leçons ---------- */
-function openLevel(u, l){
-  const key = u + "-" + l;
-  if (!S.cours[key]) return showCourse(u, l, true);
-  startLesson(u, l);
-}
-function showCourse(u, l, thenStart){
-  L = {mode:"course", u, l, thenStart}; render();
-}
-function newLesson(mode, items, meta){
-  L = Object.assign({mode, queue:items.map(q => ({q, retry:false, review:!!q._review})), i:0, firstOk:0, total:items.length, xp:0, requeued:{}, state:"ask", t0:Date.now(), answers:[]}, meta || {});
-  prep(); render();
-}
-function startLesson(u, l){
-  const main = shuffle(qsFor(u, l)).slice(0, 8), ids = new Set(main.map(q => q.id));
-  const rev = shuffle(dueIds(q => q.u === u && q.l <= l && !ids.has(q.id))).slice(0, 2).map(id => Object.assign({}, DATA.byId[id], {_review:true}));
-  newLesson("lesson", shuffle(main.concat(rev)), {u, l});
-}
-function startReview(){
-  let ids = dueIds();
-  if (!ids.length) ids = Object.keys(S.cards).filter(id => DATA.byId[id] && !isDci(DATA.byId[id])).sort((a,b) => S.cards[a].box - S.cards[b].box).slice(0, 30);
-  if (!ids.length){ toast("Fais d'abord une leçon"); tab = "home"; return render(); }
-  newLesson("review", shuffle(ids).slice(0, 15).map(id => DATA.byId[id]));
-}
-function unlockedPool(){ return DATA.questions.filter(q => isOpen(q.u, q.l)); }
-function startExam(){ newLesson("exam", shuffle(unlockedPool()).slice(0, 20)); }
-function startCalcs(){ const p = unlockedPool().filter(q => q.t === "calc"); if (!p.length){ toast("Débloque d'abord des niveaux Bases ou Pratique"); return; } newLesson("calcs", shuffle(p).slice(0, 10)); }
-function startChrono(){
-  const p = shuffle(unlockedPool().filter(q => q.t === "qcm" || q.t === "vf"));
-  newLesson("chrono", p, {end: Date.now() + 90000, chrono:true});
-  L.timer = setInterval(() => { if (!L || !L.chrono) return; const left = Math.max(0, Math.ceil((L.end - Date.now())/1000)); const el = document.getElementById("timer"); if (el) el.textContent = left + " s"; if (left <= 0) finish(); }, 250);
-}
-const cur = () => L.queue[L.i];
-function prep(){
-  const it = cur(); if (!it) return;
-  const q = it.q;
-  L.state = "ask"; L.pick = null; L.ok = null;
-  L.order = q.c ? shuffle(q.c.map((_, k) => k)) : null;
-  if (q.t === "paires"){ L.pm = {left:shuffle(q.p.map((_, k) => k)), right:shuffle(q.p.map((_, k) => k)), sel:null, matched:new Set(), errors:0, flash:null}; }
-  if (q.t === "ordre"){ L.om = {bank:shuffle(q.o.map((_, k) => k)), seq:[]}; if (L.om.bank.every((v, k) => v === k)) L.om.bank.reverse(); }
-}
-function canCheck(){
-  const q = cur().q;
-  if (q.t === "calc") return !isNaN(parseNum(L.pick === null ? "" : L.pick));
-  if (q.t === "paires") return L.pm.matched.size === q.p.length;
-  if (q.t === "ordre") return L.om.seq.length === q.o.length;
-  return L.pick !== null;
-}
-function check(){
-  if (L.state !== "ask" || !canCheck()) return;
-  const it = cur(), q = it.q;
-  let ok;
-  if (q.t === "calc") ok = Math.abs(parseNum(L.pick) - q.a) <= (q.tol === undefined ? 0.5 : q.tol);
-  else if (q.t === "paires") ok = L.pm.errors === 0;
-  else if (q.t === "ordre") ok = L.om.seq.every((v, k) => v === k);
-  else ok = L.pick === q.a;
-  const st = L.mode.startsWith("dci") ? (S.dciStats = S.dciStats || {answered:0, correct:0}) : S.stats;
-  st.answered++; if (ok) st.correct++;
-  if (L.mode === "dcireal"){
-    L.answers.push({q, ok, pick: q.t === "ordre" ? L.om.seq.slice() : L.pick});
-    if (!ok){ L.missed = L.missed || {}; L.missed[q.u] = (L.missed[q.u] || 0) + 1; }
-    updateCard(q.id, ok); if (ok){ L.firstOk++; L.xp += 10; gainXp(10); }
-    save(); return next();
-  }
-  L.ok = ok; L.state = "shown";
-  if (!it.retry && !ok){ L.missed = L.missed || {}; L.missed[q.u] = (L.missed[q.u] || 0) + 1; }
-  if (!it.retry){ updateCard(q.id, ok); if (ok){ L.firstOk++; const g = L.chrono ? 5 : 10; L.xp += g; gainXp(g); } }
-  else if (ok){ L.xp += 5; gainXp(5); }
-  if (!ok && ["lesson","review","calcs","dci","dciquick","dcirev","dciweak"].includes(L.mode) && (L.requeued[q.id] || 0) < 2){ L.requeued[q.id] = (L.requeued[q.id] || 0) + 1; L.queue.push({q, retry:true, review:it.review}); }
-  save();
-  if (L.chrono){ L.answeredChrono = (L.answeredChrono || 0) + 1; if (Date.now() >= L.end) return finish(); return next(); }
-  renderLesson();
-}
-function next(){ L.i++; if (L.i >= L.queue.length) return finish(); prep(); renderLesson(); }
-function finish(){
-  if (L.timer) clearInterval(L.timer);
-  if (L.state === "end") return;
-  const total = L.chrono ? (L.answeredChrono || 0) : L.total;
-  const pct = total ? Math.round(100 * L.firstOk / total) : 0;
-  const bonus = L.chrono ? 0 : 15 + (pct === 100 ? 10 : 0);
-  gainXp(bonus); L.xp += bonus;
-  markActive(); S.stats.lessons++;
-  if (pct === 100 && L.mode !== "chrono" && total >= 4) S.badges.perfect = true;
-  let unlocked = null;
-  if (L.mode === "lesson" && pct >= 70){
-    S.done[L.u] = S.done[L.u] || {}; const was = isDone(L.u, L.l);
-    S.done[L.u][L.l] = Math.max(S.done[L.u][L.l] || 0, pct);
-    if (!was && L.l < 5) unlocked = LVL[L.l];
-  }
-  if (L.mode === "chrono") S.best.chrono = Math.max(S.best.chrono, L.firstOk);
-  if (L.mode === "dcichrono") S.best.dciChrono = Math.max(S.best.dciChrono || 0, L.firstOk);
-  if (L.mode === "exam") S.best.exam = Math.max(S.best.exam, pct);
-  if (L.mode === "dci"){ S.dci[L.du] = Math.max(S.dci[L.du] || 0, pct); }
-  if (L.mode === "dciexam") S.best.dciExam = Math.max(S.best.dciExam || 0, pct);
-  if (L.mode === "dcireal") S.best.dciReal = Math.max(S.best.dciReal || 0, pct);
-  if (L.mode.startsWith("dci")){ L.dur = Math.round((Date.now() - L.t0) / 1000); S.dciHist = S.dciHist || []; S.dciHist.unshift({d:today(), m:L.mode, du:L.du || null, pct, n:total, s:L.dur}); S.dciHist = S.dciHist.slice(0, 30); }
-  L.won = checkBadges();
-  save();
-  L.state = "end"; L.pct = pct; L.unlocked = unlocked; L.totalShown = total;
-  renderLesson();
-}
-function quit(){ if (L && L.timer) clearInterval(L.timer); L = null; render(); }
-
-function renderCourse(){
-  const u = DATA.unitById[L.u], c = (u.cours && u.cours[L.l]) || [];
-  app.innerHTML = "";
-  app.append(h("div", {class:"lesson"},
-    h("div", {class:"lesson-top"}, h("button", {class:"iconbtn", "aria-label":"Fermer", onclick:quit}, svg(ICON.x)), h("span", {class:"chip"}, "Mini-cours")),
-    h("div", {class:"course pop"},
-      h("div", {class:"unit-num"}, u.titre.toUpperCase() + " · NIVEAU " + L.l),
-      h("h2", {style:"font-size:28px"}, LVL[L.l-1]),
-      h("p", {class:"muted"}, "À retenir avant de commencer :"),
-      h("ol", null, c.map(x => h("li", null, x)))),
-    h("div", {class:"footer"}, h("button", {class:"big", onclick:() => { S.cours[L.u + "-" + L.l] = 1; save(); const {u:uu, l} = L; if (L.thenStart) startLesson(uu, l); else quit(); }}, L.thenStart ? "C'est parti" : "Fermer"))));
-}
-function renderLesson(){
-  if (L.mode === "course") return renderCourse();
-  app.innerHTML = "";
-  if (L.state === "end") return renderEnd();
-  const it = cur(), q = it.q, shown = L.state === "shown";
-  const progress = L.chrono ? 0 : Math.round(100 * L.i / L.queue.length);
-  const top = h("div", {class:"lesson-top"}, h("button", {class:"iconbtn", "aria-label":"Quitter", onclick:quit}, svg(ICON.x)));
-  if (L.chrono) top.append(h("div", {style:"flex:1;font-weight:700"}, "Bonnes réponses : " + L.firstOk), h("span", {class:"timer", id:"timer"}, Math.max(0, Math.ceil((L.end - Date.now())/1000)) + " s"));
-  else if (L.mode === "dcireal") top.append(h("div", {class:"bar", role:"progressbar", "aria-label":"Progression", "aria-valuenow":progress, "aria-valuemin":0, "aria-valuemax":100}, h("span", {style:"width:" + progress + "%"})), h("span", {class:"timer", id:"timer"}, (L.i + 1) + " / " + L.total + " · " + mmss((Date.now() - L.t0) / 1000)));
-  else top.append(h("div", {class:"bar", role:"progressbar", "aria-label":"Progression", "aria-valuenow":progress, "aria-valuemin":0, "aria-valuemax":100}, h("span", {style:"width:" + progress + "%"})));
-  const body = h("div", {class:"lesson-body pop"});
-  const chips = h("div", {class:"chips"}, h("span", {class:"chip"}, TYPES[q.t]));
-  if (it.retry) chips.append(h("span", {class:"chip gold"}, "Deuxième chance"));
-  else if (it.review || L.mode === "review" || L.mode === "dcirev") chips.append(h("span", {class:"chip gold"}, "Révision"));
-  if (L.mode === "dcireal") chips.append(h("span", {class:"chip gold"}, "Examen · correction à la fin"));
-  chips.append(h("span", {class:"chip plain"}, String(q.u).startsWith("dci") ? "DCI " + DATA.unitById[q.u].n + " · " + DATA.unitById[q.u].court : DATA.unitById[q.u].court + " · " + LVL[q.l-1]));
-  body.append(chips, h("div", {class:"qtext"}, q.q));
-
-  if (q.t === "vf"){
-    const g = h("div", {class:"vf"});
-    [[true,"Vrai"],[false,"Faux"]].forEach(([v, lab]) => { let cls = "choice"; if (shown){ if (v === q.a) cls += " right"; else if (v === L.pick) cls += " wrong"; }
-      g.append(h("button", {class:cls, "aria-pressed": L.pick === v ? "true" : "false", disabled: shown || null, onclick:() => { L.pick = v; if (L.chrono) return check(); renderLesson(); }}, lab)); });
-    body.append(g);
-  } else if (q.t === "calc"){
-    const inp = h("input", {id:"calc-input", type:"text", inputmode:"decimal", autocomplete:"off", placeholder:"Ta réponse", "aria-label":"Ta réponse", disabled: shown || null});
-    inp.value = L.pick === null ? "" : L.pick;
-    inp.addEventListener("input", () => { L.pick = inp.value; footBtn.disabled = !canCheck(); });
-    inp.addEventListener("keydown", e => { if (e.key === "Enter") check(); });
-    body.append(h("label", {class:"calc", for:"calc-input"}, inp, q.suf ? h("span", null, q.suf) : null), h("p", {class:"hint"}, "Chiffres seulement, virgule acceptée."));
-    if (!shown) setTimeout(() => { try{ inp.focus({preventScroll:true}); }catch(e){} }, 50);
-  } else if (q.t === "paires"){
-    const P = L.pm, wrap = h("div", {class:"pairs"}), lc = h("div", {class:"col"}), rc = h("div", {class:"col"});
-    P.left.forEach(k => lc.append(h("button", {class:"tile-btn" + (P.matched.has(k) ? " matched" : "") + (P.flash && P.flash[0] === k ? " flash" : ""), disabled: (P.matched.has(k) || shown) ? true : null, "aria-pressed": P.sel === k ? "true" : "false",
-      onclick:() => { P.sel = k; P.flash = null; renderLesson(); }}, q.p[k][0])));
-    P.right.forEach(k => rc.append(h("button", {class:"tile-btn" + (P.matched.has(k) ? " matched" : "") + (P.flash && P.flash[1] === k ? " flash" : ""), disabled: (P.matched.has(k) || shown) ? true : null,
-      onclick:() => { if (P.sel === null){ toast("Choisis d'abord à gauche"); return; } if (P.sel === k){ P.matched.add(k); P.flash = null; } else { P.errors++; P.flash = [P.sel, k]; } P.sel = null; renderLesson(); }}, q.p[k][1])));
-    wrap.append(lc, rc); body.append(wrap, h("p", {class:"hint"}, "Touche un élément à gauche, puis sa réponse à droite." + (P.errors ? " Erreurs : " + P.errors : "")));
-  } else if (q.t === "ordre"){
-    const O = L.om, zone = h("div", {class:"order-zone" + (shown ? (L.ok ? " right" : " wrong") : ""), "aria-label":"Ton ordre"});
-    if (!O.seq.length) zone.append(h("p", {class:"hint", style:"padding:10px"}, "Touche les éléments dans le bon ordre."));
-    O.seq.forEach((k, i) => zone.append(h("button", {class:"tile-btn", disabled: shown || null, onclick:() => { O.seq.splice(i, 1); O.bank.push(k); renderLesson(); }}, h("i", null, i+1), q.o[k])));
-    const bank = h("div", {class:"bank"});
-    O.bank.forEach((k, i) => bank.append(h("button", {class:"tile-btn", disabled: shown || null, onclick:() => { O.bank.splice(i, 1); O.seq.push(k); renderLesson(); }}, q.o[k])));
-    body.append(zone, bank);
-  } else {
-    const g = h("div", {class:"choices"});
-    L.order.forEach(k => { let cls = "choice" + (q.c[k].length > 90 ? " long" : ""); if (shown){ if (k === q.a) cls += " right"; else if (k === L.pick) cls += " wrong"; }
-      g.append(h("button", {class:cls, "aria-pressed": L.pick === k ? "true" : "false", disabled: shown || null, onclick:() => { L.pick = k; if (L.chrono) return check(); renderLesson(); }}, q.c[k])); });
-    body.append(g);
-  }
-  const wrap = h("div", {class:"lesson"}, top, body);
-  let footBtn;
-  if (L.mode !== "chrono" || shown){
-    const foot = h("div", {class:"footer" + (shown ? (L.ok ? " ok" : " ko") : "")});
-    if (shown){
-      foot.append(h("div", {class:"verdict"}, L.ok ? "Bonne réponse" : "Pas tout à fait"));
-      if (!L.ok){
-        let good = q.t === "calc" ? nf.format(q.a) + (q.suf ? " " + q.suf : "") : q.t === "vf" ? (q.a ? "Vrai" : "Faux") : q.t === "ordre" ? q.o.map((x, i) => (i+1) + ". " + x).join("  ") : q.t === "paires" ? q.p.map(p => p[0] + " → " + p[1]).join(" · ") : q.c[q.a];
-        foot.append(h("div", {class:"answer"}, (q.t === "paires" ? "" : "Bonne réponse : ") + good));
-      }
-      if (q.t === "calc"){ const parts = q.x.split(/(?<=[.;])\s+(?=[A-ZÀ-ÖØ-Þ0-9(])/).map(t => t.replace(/[;.]$/, "")).filter(Boolean); foot.append(parts.length > 1 ? h("ol", {class:"xsteps"}, ...parts.map(t => h("li", null, t))) : h("p", {class:"explain"}, q.x)); } else foot.append(h("p", {class:"explain"}, q.x));
-      if (!L.ok && !it.retry && ["lesson","review","calcs","dci","dciquick","dcirev","dciweak"].includes(L.mode)) foot.append(h("small", {class:"muted"}, "Elle reviendra en fin de série."));
-      footBtn = h("button", {class:"big", onclick:next}, "Continuer");
-    } else footBtn = h("button", {class:"big", onclick:check, disabled: canCheck() ? null : true}, L.mode === "dcireal" ? (L.i + 1 === L.total ? "Terminer l'examen" : "Valider et passer à la suivante") : "Vérifier");
-    foot.append(footBtn); wrap.append(foot);
-  }
-  app.append(wrap);
-  if (shown) setTimeout(() => { try{ footBtn.focus({preventScroll:true}); }catch(e){} }, 30);
-}
-function ring(pct){
-  const r = 62, c = 2 * Math.PI * r, col = pct >= 70 ? "var(--green)" : "var(--gold)";
-  const s = svg('<circle cx="75" cy="75" r="62" fill="none" stroke="var(--line)" stroke-width="8"/><circle cx="75" cy="75" r="62" fill="none" stroke="' + col + '" stroke-width="8" stroke-linecap="round" stroke-dasharray="' + (c * pct / 100) + ' ' + c + '" transform="rotate(-90 75 75)"/><text x="75" y="84" text-anchor="middle" font-family="Inter, system-ui" font-weight="600" font-size="28" fill="var(--ink)">' + pct + ' %</text>', "0 0 150 150");
-  s.setAttribute("width", "150"); s.setAttribute("height", "150"); s.setAttribute("role", "img"); s.setAttribute("aria-label", pct + " % de bonnes réponses du premier coup"); return s;
-}
-function renderEnd(){
-  const pct = L.pct, M = L.mode;
-  let title = "Leçon validée", msg = "Tes erreurs reviendront dans les révisions.";
-  if (M === "lesson"){ if (pct === 100){ title = "Sans faute"; msg = "Ces questions reviendront plus tard pour ancrer la mémoire."; } else if (pct < 70){ title = "Encore un tour"; msg = "Il faut 70 % du premier coup pour valider. Relis le mini-cours et la fiche, puis retente."; } }
-  if (M === "exam"){ title = "Examen terminé"; msg = pct >= 90 ? "Excellent niveau." : pct >= 70 ? "Bon niveau, revois les points ratés." : "Revois les fiches des thèmes ratés."; }
-  if (M === "review"){ title = "Révision terminée"; msg = "Chaque bonne réponse repousse la prochaine révision."; }
-  if (M === "calcs"){ title = "Série de calculs terminée"; msg = "Les outils peuvent t'aider à vérifier tes calculs en rendez-vous."; }
-  if (M === "chrono"){ title = L.firstOk + " bonnes réponses"; msg = "En 90 secondes. Record : " + S.best.chrono + "."; }
-  const actions = h("div", {class:"actions"}, h("button", {class:"big", onclick:quit}, "Continuer"));
-  if (M === "lesson"){
-    actions.append(h("button", {class:"ghost", onclick:() => startLesson(L.u, L.l)}, "Refaire cette leçon"));
-    actions.append(h("button", {class:"ghost", onclick:() => showCourse(L.u, L.l, false)}, "Revoir le mini-cours"));
-    if (pct < 70) actions.append(h("button", {class:"ghost", onclick:() => { const u = L.u; L = null; tab = "fiches"; ficheOpen = u; render(); }}, "Voir la fiche du thème"));
-    if (L.unlocked) actions.prepend(h("button", {class:"big", onclick:() => openLevel(L.u, L.l + 1)}, "Niveau suivant : " + L.unlocked));
-  }
-  if (M === "chrono") actions.append(h("button", {class:"ghost", onclick:startChrono}, "Rejouer"));
-  if (M === "dci"){
-    title = pct >= 80 ? "Module maîtrisé" : pct >= 60 ? "Presque" : "À retravailler"; msg = pct >= 80 ? "Tes erreurs reviendront dans les révisions." : "Relis la fiche du module, puis relance une série.";
-    actions.append(h("button", {class:"ghost", onclick:() => startDci(L.du)}, "Nouvelle série"));
-    actions.append(h("button", {class:"ghost", onclick:() => { const u = L.du; L = null; tab = "dci"; dciOpen = u; render(); }}, "Voir la fiche du module"));
-  }
-  if (["dciquick","dcirev","dciweak"].includes(M)){
-    title = M === "dcirev" ? "Révision DCI terminée" : M === "dciweak" ? "Points faibles travaillés" : "Quiz DCI terminé"; msg = pct >= 80 ? "Très bien. Tes erreurs reviendront dans « Mes erreurs »." : "Tes erreurs reviendront dans « Mes erreurs ». Relis les fiches des modules concernés.";
-    actions.append(h("button", {class:"ghost", onclick:() => DCI_START[M]()}, "Relancer"));
-    actions.append(h("button", {class:"ghost", onclick:() => { L = null; tab = "dci"; dciPart = "quiz"; dciOpen = null; render(); }}, "Retour aux quiz DCI"));
-  }
-  if (M === "dcichrono"){ title = L.firstOk + " bonnes réponses"; msg = "En 90 secondes, sur la DCI. Record : " + (S.best.dciChrono || 0) + "."; actions.append(h("button", {class:"ghost", onclick:startDciChrono}, "Rejouer")); }
-  if (M === "dcireal"){
-    title = "Examen DCI terminé"; msg = (pct >= 80 ? "Très bon niveau. " : pct >= 60 ? "Correct, mais revois les modules ci-dessous. " : "Il faut retravailler les modules ci-dessous. ") + "Durée : " + mmss(L.dur) + ".";
-    actions.append(h("button", {class:"ghost", onclick:startDciReal}, "Repasser un examen"));
-  }
-  if (M === "dciexam"){
-    title = "Examen blanc DCI"; msg = pct >= 80 ? "Très bon niveau." : pct >= 60 ? "Correct : revois les modules ci-dessous." : "Reprends les fiches des modules ci-dessous.";
-    actions.append(h("button", {class:"ghost", onclick:startDciExam}, "Nouvel examen blanc"));
-  }
-  app.append(h("div", {class:"lesson"}, h("div", {class:"result pop"},
-    M === "chrono" ? null : ring(pct), h("h2", null, title), h("p", {class:"muted", style:"max-width:40ch"}, msg),
-    L.won && L.won.length ? h("div", {class:"chips", style:"justify-content:center"}, L.won.map(w => h("span", {class:"chip gold"}, "Badge : " + w))) : null,
-    (M === "dciexam" || M === "dcireal") && L.missed ? h("div", {class:"missed"}, h("b", null, "À revoir en priorité"), ...Object.entries(L.missed).sort((a,b) => b[1] - a[1]).map(([id, n]) => { const m = DATA.unitById[id]; return h("button", {class:"row", onclick:() => { L = null; tab = "dci"; dciOpen = id; render(); }}, h("span", {class:"ic r"}, String(m.n)), h("span", {class:"tx"}, h("b", null, m.titre), h("small", null, n + " erreur" + (n > 1 ? "s" : ""))), svg(ICON.chev)); })) : null,
-    h("div", {class:"tiles"}, h("div", {class:"tile"}, h("b", null, "+" + L.xp), h("small", null, "XP gagnés")), h("div", {class:"tile"}, h("b", null, L.firstOk + " / " + L.totalShown), h("small", null, "du premier coup"))),
-    actions, M === "dcireal" ? correction() : null)));
-  window.scrollTo(0,0);
-}
-function mmss(sec){ sec = Math.max(0, Math.round(sec)); return Math.floor(sec / 60) + " min " + String(sec % 60).padStart(2, "0"); }
-function fmtAns(q, v){
-  if (v === null || v === undefined || v === "") return "—";
-  if (q.t === "calc") return nf.format(typeof v === "number" ? v : parseNum(v)) + (q.suf ? " " + q.suf : "");
-  if (q.t === "vf") return v ? "Vrai" : "Faux";
-  if (q.t === "ordre") return v.map((k, i) => (i+1) + ". " + q.o[k]).join("  ");
-  return q.c[v];
-}
-function goodAns(q){ return q.t === "ordre" ? fmtAns(q, q.o.map((_, k) => k)) : fmtAns(q, q.a); }
-function correction(){
-  let onlyKo = true; const box = h("div", {class:"corr"});
-  const draw = () => {
-    box.innerHTML = "";
-    const ko = L.answers.filter(a => !a.ok).length;
-    box.append(h("div", {class:"corr-head"}, h("b", null, "Correction détaillée"),
-      h("div", {class:"seg", role:"group", "aria-label":"Filtre"}, [[true, "Mes erreurs (" + ko + ")"], [false, "Toutes (" + L.answers.length + ")"]].map(([v, lab]) => h("button", {"aria-pressed": onlyKo === v ? "true" : "false", onclick:() => { onlyKo = v; draw(); }}, lab)))));
-    L.answers.forEach((a, i) => { if (onlyKo && a.ok) return; const q = a.q, m = DATA.unitById[q.u];
-      box.append(h("div", {class:"corr-item " + (a.ok ? "ok" : "ko")},
-        h("small", {class:"muted"}, "Question " + (i+1) + " · DCI " + m.n + " · " + m.court),
-        h("p", {class:"corr-q"}, q.q),
-        h("p", null, h("b", null, a.ok ? "✓ Ta réponse : " : "✗ Ta réponse : "), fmtAns(q, a.pick)),
-        a.ok ? null : h("p", null, h("b", null, "Bonne réponse : "), goodAns(q)),
-        h("p", {class:"muted"}, q.x))); });
-    if (onlyKo && !ko) box.append(h("p", {class:"muted"}, "Aucune erreur, bravo."));
-  };
-  draw(); return box;
-}
-document.addEventListener("keydown", e => {
-  if (!L || L.state === "end" || L.mode === "course" || e.target.tagName === "INPUT") return;
-  if (e.key === "Enter"){ e.preventDefault(); if (L.state === "ask") check(); else next(); }
+const fsec = t => h("div", {class:"fsec"}, t);
+const moisTxt = (a, b) => "mois " + a + " à " + b + " (" + dur(b - a + 1) + ")";
+const TOOL_SPECS_V5 = {
+  plan:{ q:"Pour ce projet, comment on monte le financement, combien je paierai par mois, et est-ce que ça passe ?",
+    note:"Règles au 22/12/2026 : norme HCSF (35 % assurance comprise, 25 ans, 27 ans avec différé pour le neuf ou des travaux), PTZ depuis le 1er avril 2025 (neuf partout, ancien avec 25 % de travaux en B2 et C, prolongé jusqu'au 31/12/2027), taux d'usure du 4e trimestre 2026. Le PTZ est plafonné ici à 100 % des autres prêts. TAEG calculé sur le plan complet (intérêts, assurance sur le capital initial, garantie, frais de dossier), sans restitution partielle de la caution. Simulation indicative, pas une offre de prêt.",
+    build(form){
+      const ty = seg("pl-ty", "Type de logement", [["collectif","Appartement neuf"],["maison","Maison neuve"],["ancien","Ancien"]], "collectif");
+      const px = field("pl-px", "Prix du logement (ou terrain + construction)", 250000, {suf:"€"}), tr = field("pl-tr", "Travaux", 0, {suf:"€", hint:"Dans l'ancien, le PTZ exige au moins 25 % du coût total en travaux."});
+      const zo = select("pl-zo", "Zone du logement", [["Abis","A bis"],["A","A"],["B1","B1"],["B2","B2"],["C","C"]], "B1", {hint:"Selon la commune (simulateur de zonage sur service-public.fr)."});
+      const pr = checkbox("pl-pr", "Primo-accédant (pas propriétaire de sa résidence principale depuis 2 ans)", true);
+      const pe = field("pl-pe", "Personnes qui vont habiter le logement", 2), rf = field("pl-rf", "Revenu fiscal de référence N-2 (tous les occupants)", 40000, {suf:"€", hint:"Avis d'impôt 2025 sur les revenus 2024 pour une offre en 2026."});
+      const re = field("pl-re", "Revenus nets mensuels du foyer", 4500, {suf:"€", hint:"Avant impôt, primes régulières comprises."}), ch = field("pl-ch", "Autres crédits en cours (par mois)", 0, {suf:"€"});
+      const ap = field("pl-ap", "Apport personnel", 20000, {suf:"€"}), ta = field("pl-ta", "Taux du prêt principal", 3.3, {suf:"%"}), du = field("pl-du", "Durée du prêt principal", 25, {suf:"ans"});
+      const as = field("pl-as", "Taux d'assurance emprunteur", 0.3, {suf:"%", hint:"Par an, sur le capital emprunté, pour tous les emprunteurs."}), ga = field("pl-ga", "Garantie (caution)", 1.2, {suf:"%", hint:"Environ 1 à 1,5 % du prêt pour une caution."}), fd = field("pl-fd", "Frais de dossier", 1000, {suf:"€"});
+      const pz = checkbox("pl-pz", "Ajouter un PTZ s'il y a droit", true), li = checkbox("pl-li", "Lisser les prêts (mensualité constante)", true);
+      const pm = field("pl-pm", "Prêt épargne logement (PEL)", 0, {suf:"€", hint:"Montant des droits à prêt du client, 0 si aucun."}), pt = field("pl-pt", "Taux du prêt PEL", 3.2, {suf:"%"}), pd = field("pl-pd", "Durée du prêt PEL", 10, {suf:"ans"});
+      const pelBox = h("div", null, pt.el, pd.el);
+      form.append(fsec("Le projet"), ty.el, px.el, tr.el, zo.el, pr.el, fsec("Le foyer"), pe.el, rf.el, re.el, ch.el, fsec("Le financement"), ap.el, ta.el, du.el, as.el, ga.el, fd.el, pz.el, li.el, pm.el, pelBox);
+      return () => { pelBox.hidden = !(pm.get() > 0);
+        if (!(px.get() > 0)) return {err:"Indique le prix du logement."};
+        const D = Math.min(30, Math.max(5, Math.round(du.get())));
+        const x = C.planFinancement({prix:px.get(), travaux:tr.get(), type:ty.get(), zone:zo.get(), personnes:Math.max(1, Math.round(pe.get())), rfr:rf.get(), primo:pr.get(), apport:ap.get(), revenus:re.get(), charges:ch.get(),
+          taux:ta.get(), duree:D, tauxAss:as.get(), garantiePct:ga.get(), fraisDossier:fd.get(), pel:{montant:pm.get(), taux:pt.get(), duree:pd.get()}, ptzOn:pz.get(), lissage:li.get()});
+        if (x.L <= 0) return {label:"Besoin de financement", value:"0 €", sub:"L'apport couvre tout le projet : pas besoin de prêt.", steps:[["Coût total", E0(x.besoin)]], say:"Votre apport suffit à financer tout le projet, frais compris."};
+        const P = x.ptz, st = [];
+        st.push(["Le coût total du projet", E0(x.prix) + (x.travaux ? " + " + E0(x.travaux) + " de travaux" : "") + " + " + E0(x.notaire.total) + " de frais de notaire (" + nf.format(x.notaire.pct) + " %) + " + E0(x.frais) + " de frais de dossier = " + E0(x.besoin), x.neuf ? "Dans le neuf, les frais de notaire sont réduits (droits de 0,715 %)." : "Dans l'ancien, environ 7 à 8 % de frais de notaire, surtout des taxes."]);
+        st.push(["Ce qu'il faut emprunter", "(" + E0(x.besoin) + " − " + E0(x.apport) + " d'apport) ÷ (1 − " + P_(ga.get()) + " de garantie) = " + E0(x.L), "La garantie se calcule sur le prêt, et elle est elle-même financée : d'où la division."]);
+        if (P){ if (P.eligible){ st.push(["Le PTZ : revenu retenu", "Le plus élevé de " + E0(rf.get()) + " (RFR) et " + E0(x.cout) + " ÷ 9 = " + E0(P.plancher) + " → " + E0(P.revenu) + " (plafond " + E0(P.plafond) + ")"]);
+            st.push(["Le PTZ : tranche", E0(P.revenu) + " ÷ " + nf.format(P.coef) + " (coefficient familial) = " + E0(P.quotient) + " → tranche " + P.tranche, "La tranche fixe la quotité, la durée et le différé."]);
+            st.push(["Le PTZ : montant", nf0.format(P.quotite * 100) + " % × " + E0(P.coutRetenu) + (P.coutRetenu < x.cout ? " (coût plafonné)" : "") + " = " + E0(P.montant) + (x.ptzAmt < P.montant ? " → ramené à " + E0(x.ptzAmt) + " (pas plus que les autres prêts)" : ""), "Sur " + P.duree + " ans dont " + P.differe + " ans de différé, sans intérêts ni frais de dossier."]); }
+          else st.push(["Le PTZ", P.raison]); }
+        if (x.pelAmt) st.push(["Le prêt épargne logement", E0(x.pelAmt) + " à " + P_(pt.get()) + " sur " + pd.get() + " ans = " + E(x.pelM) + " par mois"]);
+        st.push(["Le prêt principal", E0(x.L) + " − " + E0(x.ptzAmt) + " (PTZ) − " + E0(x.pelAmt) + " (PEL) = " + E0(x.princ) + " à " + P_(ta.get()) + " sur " + D + " ans", x.lisse ? "Lissé : sa mensualité s'adapte pour que le total reste constant pendant que le PTZ ou le PEL se rembourse." : "Mensualité constante de " + E(x.annuite) + " hors assurance."]);
+        st.push(["L'assurance", P_(as.get()) + " × " + E0(x.princ + x.ptzAmt + x.pelAmt) + " ÷ 12 = " + E(x.assM) + " par mois", "Calculée sur le capital de départ : elle ne baisse pas au fil du prêt."]);
+        st.push(["Le taux d'endettement", "(" + E0(x.maxM) + " au plus haut + " + E0(ch.get()) + " d'autres crédits) ÷ " + E0(re.get()) + " = " + nf.format(x.endettement) + " %", x.endettement <= 35 ? "Sous les 35 % de la norme HCSF." : "Au-dessus de 35 % : hors norme, seule la marge de flexibilité des banques (20 % de leur production) permet de l'accepter."]);
+        st.push(["Le TAEG", "Taux qui égalise l'argent reçu (" + E0(x.L - x.frais - x.garantie) + ") et toutes les mensualités, assurance comprise = " + nf.format(x.taeg) + " %", "Il doit rester sous le taux d'usure (" + nf.format(x.usure) + " % au " + x.usureTrim + " pour cette durée)."]);
+        const emplois = [["Prix du logement", E0(x.prix)], x.travaux ? ["Travaux", E0(x.travaux)] : null, ["Frais de notaire", E0(x.notaire.total)], ["Garantie", E0(x.garantie)], ["Frais de dossier", E0(x.frais)], {_cls:"best", 0:"Total", 1:E0(x.besoin + x.garantie)}].filter(Boolean).map(r => Array.isArray(r) ? r : Object.assign([r[0], r[1]], {_cls:r._cls}));
+        const ress = [["Apport", E0(x.apport)], x.ptzAmt ? ["PTZ (0 %, " + P.duree + " ans dont " + P.differe + " de différé)", E0(x.ptzAmt)] : null, x.pelAmt ? ["Prêt PEL (" + P_(pt.get()) + ", " + pd.get() + " ans)", E0(x.pelAmt)] : null, ["Prêt principal (" + P_(ta.get()) + ", " + D + " ans)", E0(x.princ)], Object.assign(["Total", E0(x.apport + x.L)], {_cls:"best"})].filter(Boolean);
+        const pal = x.paliers.map(p => [moisTxt(p.debut, p.fin), E0(p.montant)]);
+        const ans = x.annees.map(a => [String(a.annee), E0(a.mensualite), E0(a.interets), E0(a.assurance), E0(a.capital), E0(a.crd)]);
+        const ok = (b, t) => h("li", null, h("b", {style:"color:" + (b ? "var(--green)" : "var(--bad)")}, b ? "✓ " : "✗ "), t);
+        const checks = block(ICON.target, x.hcsfOk && !x.depasseUsure ? "g" : "r", "Est-ce que ça passe ?", null, h("ul", {class:"tl"},
+          ok(x.endettement <= 35, "Taux d'endettement : " + nf.format(x.endettement) + " % (35 % maximum)"),
+          ok(x.dureeMax <= x.dureeMaxHCSF, "Durée la plus longue : " + nf.format(x.dureeMax) + " ans (" + x.dureeMaxHCSF + " ans maximum" + (x.dureeMaxHCSF === 27 ? ", avec un différé de 2 ans au plus" : "") + ")"),
+          ok(!x.depasseUsure, "TAEG : " + nf.format(x.taeg) + " % pour un taux d'usure de " + nf.format(x.usure) + " %"),
+          ok(x.resteAVivre >= 800 * Math.max(1, Math.round(pe.get())) * 0.75, "Reste à vivre : " + E0(x.resteAVivre) + " par mois (" + E0(x.resteAVivre / Math.max(1, Math.round(pe.get()))) + " par personne ; repère de place, pas une règle)"),
+          ok(x.apport >= x.notaire.total + x.frais, "Apport " + (x.apport >= x.notaire.total + x.frais ? "qui couvre" : "qui ne couvre pas") + " les frais (" + E0(x.notaire.total + x.frais) + ") : les banques l'attendent souvent")));
+        return {label: x.lisse ? "Mensualité lissée, assurance comprise" : "Mensualité la plus haute, assurance comprise", value:E0(x.maxM),
+          sub: x.lisse ? "Constante pendant " + dur(x.n) + ", pour " + E0(x.L) + " empruntés au total." : x.paliers.length > 1 ? "Elle change " + (x.paliers.length - 1) + " fois : voir les paliers." : "Pendant " + dur(x.n) + ".",
+          chart: stack([{l:"Apport", v:x.apport, c:COL.l}, {l:"Prêt principal", v:x.princ, c:COL.b}, {l:"PTZ", v:x.ptzAmt, c:COL.g}, {l:"PEL", v:x.pelAmt, c:COL.v}].filter(p => p.v > 0)),
+          lines:[["Coût total du projet", E0(x.besoin + x.garantie)], ["Taux d'endettement", nf.format(x.endettement) + " %"], ["TAEG", nf.format(x.taeg) + " %"], ["Coût total du crédit", E0(x.coutCredit)], ["Reste à vivre", E0(x.resteAVivre) + " / mois"]],
+          blocks:[checks,
+            block(ICON.house, "b", "Le plan de financement", null, h("div", {class:"cols2"}, h("div", null, h("small", {class:"muted"}, "Ce qu'il faut payer"), tbl(["Emplois", "Montant"], emplois)), h("div", null, h("small", {class:"muted"}, "Comment on le paie"), tbl(["Ressources", "Montant"], ress)))),
+            block(ICON.chart, "v", "Les paliers de mensualité", x.paliers.length + "", tbl(["Période", "Par mois"], pal), x.lissageImpossible ? h("p", {class:"warn"}, "Lissage impossible : un prêt annexe dure plus longtemps que le prêt principal ou le principal ne suffit pas à absorber les écarts. Allonge le prêt principal.") : null),
+            h("details", {class:"drop"}, h("summary", null, "Le tableau d'amortissement année par année"), tbl(["Année", "Par mois", "Intérêts", "Assurance", "Capital remb.", "Reste dû"], ans))],
+          steps:st,
+          say:"Pour votre projet de " + E0(x.cout) + ", nous empruntons " + E0(x.L) + (x.ptzAmt ? ", dont " + E0(x.ptzAmt) + " de prêt à taux zéro" : "") + ". Votre mensualité serait de " + E0(x.maxM) + " assurance comprise" + (x.lisse ? ", constante sur toute la durée" : "") + ", soit " + nf.format(x.endettement) + " % de vos revenus. Le coût total du crédit est de " + E0(x.coutCredit) + ".",
+          warn: !x.hcsfOk ? "Hors norme HCSF : le dossier ne peut passer que dans la marge de flexibilité de la banque." : x.depasseUsure ? "TAEG au-dessus du taux d'usure : il faut baisser l'assurance (délégation), les frais ou le taux." : (P && P.eligible && !pz.get()) ? null : null}; };
+    }},
+  ifi:{ q:"Est-ce que je suis concerné par l'IFI, et combien je vais payer ?",
+    note:"Barème 2026 (patrimoine immobilier net au 1er janvier). Sont compris : résidence principale (abattement de 30 %), résidence secondaire, immobilier locatif, terrains, parts de SCPI et SCI pour leur part immobilière, unités de compte immobilières d'assurance vie. Ne sont pas compris : biens professionnels, liquidités, actions de sociétés opérationnelles. Les dettes déductibles doivent concerner les biens taxables ; règles particulières non gérées ici : prêts in fine, plafonnement des dettes au-delà de 5 M€. Plafonnement : IFI + impôts sur les revenus ≤ 75 % des revenus de l'année précédente.",
+    build(form){
+      const rp = field("if-rp", "Résidence principale (valeur)", 900000, {suf:"€"}), au = field("if-au", "Autre immobilier (secondaire, locatif, SCPI, terrains…)", 700000, {suf:"€"});
+      const de = field("if-de", "Dettes sur ces biens (capital restant dû, taxe foncière…)", 150000, {suf:"€"}), dn = field("if-dn", "Dons à des organismes d'intérêt général", 0, {suf:"€", hint:"75 % du don retiré de l'IFI, jusqu'à 50 000 €."});
+      const rv = field("if-rv", "Revenus de l'année précédente (pour le plafonnement)", 0, {suf:"€", hint:"Laisser 0 si le client n'est pas concerné."}), ir = field("if-ir", "Impôts sur ces revenus (IR + prélèvements sociaux)", 0, {suf:"€"});
+      form.append(fsec("Le patrimoine immobilier au 1er janvier"), rp.el, au.el, de.el, fsec("Pour réduire"), dn.el, rv.el, ir.el);
+      return () => { const x = C.ifi({rp:rp.get(), autres:au.get(), dettes:de.get(), dons:dn.get(), revenus:rv.get(), impotsRevenus:ir.get()});
+        const st = [["La résidence principale", E0(x.rp) + " − 30 % = " + E0(x.rp - x.abatRP), "Abattement de 30 % sur la résidence principale, si elle est occupée par le client."],
+          ["Le patrimoine brut taxable", E0(x.rp - x.abatRP) + " + " + E0(x.autres) + " = " + E0(x.brut)],
+          ["Le patrimoine net", E0(x.brut) + " − " + E0(x.dettes) + " de dettes = " + E0(x.net), x.net < 1300000 ? "Sous 1 300 000 € : pas d'IFI." : "Au-dessus de 1 300 000 € : le client est redevable."]];
+        if (!x.assujetti) return {label:"IFI", value:"0 €", sub:"Patrimoine net de " + E0(x.net) + " : sous le seuil de 1 300 000 €.", lines:[["Marge avant le seuil", E0(1300000 - x.net)]], steps:st,
+          say:"Votre patrimoine immobilier net est de " + E0(x.net) + " : vous n'êtes pas concerné par l'IFI, le seuil est à 1,3 million d'euros."};
+        st.push(["Le barème", x.detail.filter(d => d[2] > 0).map(d => E0(d[3]) + " à " + nf.format(d[2] * 100) + " % = " + E0(d[4])).join("\n") + "\n= " + E0(x.brutIfi), "Le barème commence à 800 000 €, même si le seuil d'entrée est 1 300 000 €."]);
+        if (x.decote) st.push(["La décote", "17 500 € − 1,25 % × " + E0(x.net) + " = − " + E0(x.decote), "Elle adoucit l'entrée entre 1,3 et 1,4 million."]);
+        if (x.dons) st.push(["Les dons", "75 % × " + E0(dn.get()) + " = − " + E0(x.dons)]);
+        if (x.plafonnement) st.push(["Le plafonnement", "IFI + impôts sur les revenus ne peuvent dépasser 75 % de " + E0(rv.get()) + " → − " + E0(x.plafonnement)]);
+        return {label:"IFI à payer", value:E0(x.du), sub:"Sur un patrimoine immobilier net de " + E0(x.net) + ".",
+          lines:[["Patrimoine net taxable", E0(x.net)], ["IFI avant réductions", E0(x.apresDecote)], ["Taux moyen", nf.format(Math.round(x.du / x.net * 10000) / 100) + " %"]],
+          blocks:[block(ICON.spark, "v", "Les pistes à étudier", "pour conseiller", h("ul", {class:"tl"},
+            h("li", null, h("b", null, "Dons : "), "chaque 1 000 € donné à une fondation reconnue d'utilité publique enlève 750 € d'IFI."),
+            h("li", null, h("b", null, "Dettes : "), "un crédit sur un bien taxable se déduit ; vérifier qu'aucune dette n'est oubliée."),
+            h("li", null, h("b", null, "Démembrement : "), "le nu-propriétaire ne déclare rien, l'usufruitier déclare la pleine propriété (sauf exceptions)."),
+            h("li", null, h("b", null, "Placements non immobiliers : "), "fonds euros, actions, obligations ne sont pas dans l'IFI.")))],
+          steps:st,
+          say:"Avec un patrimoine immobilier net de " + E0(x.net) + ", votre IFI serait d'environ " + E0(x.du) + " cette année." + (x.dons ? "" : " Un don à une fondation peut le réduire de 75 % du montant donné.")}; };
+    }},
+  compar:{ q:"Je veux placer de l'argent sur plusieurs années : quel placement me rapportera le plus, une fois les impôts payés ?",
+    note:"Rendements supposés constants et nets de frais de gestion, à adapter. Les actions et les unités de compte ne garantissent pas le capital. Assurance vie : versements jusqu'à 150 000 € (taux de 7,5 % après 8 ans). PEA : 150 000 € de versements maximum. PER : versements supposés dans le plafond de déduction ; sortie en capital, versements imposés au taux de la tranche à la retraite. Prélèvements sociaux : 17,2 % (assurance vie), 18,6 % (PEA, compte-titres, gains du PER) en 2026.",
+    build(form){
+      const i = field("cp-i", "Somme de départ", 10000, {suf:"€"}), m = field("cp-m", "Versement chaque mois", 200, {suf:"€"}), a = field("cp-a", "Pendant", 15, {suf:"ans"});
+      const tm = select("cp-tm", "Tranche marginale aujourd'hui (TMI)", [["0","0 %"],["11","11 %"],["30","30 %"],["41","41 %"],["45","45 %"]], "30"), tr = select("cp-tr", "TMI prévue à la sortie (pour le PER)", [["0","0 %"],["11","11 %"],["30","30 %"],["41","41 %"]], "11");
+      const cu = seg("cp-cu", "Pour l'assurance vie", [["seul","Personne seule"],["couple","Couple"]], "seul");
+      const tl = field("cp-tl", "Livret A", 1.7, {suf:"%"}), tf = field("cp-tf", "Fonds euros (net de frais)", 2.5, {suf:"%"}), tu = field("cp-tu", "Unités de compte (net de frais)", 4.5, {suf:"%"}), tac = field("cp-ta", "Actions (PEA, compte-titres)", 6, {suf:"%"}), tp = field("cp-tp", "PER (gestion pilotée)", 4.5, {suf:"%"});
+      form.append(i.el, m.el, a.el, tm.el, tr.el, cu.el, fsec("Rendements par an supposés"), tl.el, tf.el, tu.el, tac.el, tp.el);
+      return () => { if (!(i.get() > 0 || m.get() > 0)) return {err:"Indique une somme de départ ou un versement mensuel."};
+        const x = C.comparPlacements({initial:i.get(), mensuel:m.get(), annees:a.get(), tmi:Number(tm.get()), tmiRetraite:Number(tr.get()), couple:cu.get() === "couple", tLivret:tl.get(), tFE:tf.get(), tUC:tu.get(), tActions:tac.get(), tPER:tp.get()});
+        const L = x.liste.slice().sort((p, q) => q.net - p.net), best = L[0], per = x.liste.find(z => z.id === "per");
+        const rows = L.map(z => Object.assign([z.nom + (z.plafond ? " *" : ""), E0(z.capital), E0(z.impot), E0(z.net)], {_cls: z === best ? "best" : null}));
+        return {label:"Le plus rentable après impôts", value:best.nom, sub:E0(best.net) + " nets au bout de " + x.annees + " ans, pour " + E0(x.verse) + " versés.",
+          chart:hbars(L.map(z => ({l:z.nom, v:z.net, c: z === best ? COL.g : z.id === "livret" ? COL.l : COL.b})), E0),
+          table:tbl(["Placement", "Capital", "Impôts", "Net"], rows, {cls:"cmp"}),
+          blocks:[block(ICON.alert, "o", "À dire aussi", null, h("ul", {class:"tl"},
+            h("li", null, h("b", null, "Le risque : "), "le Livret A et le fonds euros sont garantis ; les unités de compte, le PEA et le compte-titres peuvent baisser."),
+            h("li", null, h("b", null, "La disponibilité : "), "le PER est bloqué jusqu'à la retraite (sauf achat de la résidence principale et accidents de la vie)."),
+            h("li", null, h("b", null, "Le PER : "), "effort réel de " + E0(per.effort) + " grâce à " + E0(per.economie) + " d'impôt économisé en route : " + E0(per.net) + " nets pour " + E0(per.effort) + " d'effort."),
+            L.some(z => z.plafond) ? h("li", null, h("b", null, "* Plafond dépassé : "), "Livret A + LDDS limités à 34 950 €, PEA à 150 000 € de versements.") : null))],
+          steps:x.liste.map(z => [z.nom, E0(z.capital) + " − " + E0(z.impot) + " d'impôts = " + E0(z.net) + " (gain net : " + E0(z.gainNet) + ")", z.detail]),
+          say:"Sur " + x.annees + " ans, avec " + E0(x.verse) + " versés, c'est " + best.nom.toLowerCase() + " qui vous laisserait le plus : environ " + E0(best.net) + " après impôts. Mais il faut aussi regarder le risque et la disponibilité de l'argent."}; };
+    }},
+  persortie:{ q:"À la retraite, je sors mon PER en capital ou en rente ?",
+    note:"Impôt calculé avec le barème 2026 sur le revenu imposable du foyer (pensions déjà abattues). Capital : versements déduits imposés au barème sans abattement ni prélèvements sociaux, gains à 31,4 %. Rente issue de versements déduits : imposée comme une pension (abattement de 10 %), prélèvements sociaux de 18,6 % sur une fraction (40 % entre 60 et 69 ans). Le taux de conversion en rente dépend de l'assureur et de l'âge : demande-le sur le contrat.",
+    build(form){
+      const k = field("ps-k", "Capital du PER au départ en retraite", 200000, {suf:"€"}), v = field("ps-v", "Dont versements", 150000, {suf:"€", hint:"Le reste, ce sont les gains."});
+      const d = seg("ps-d", "Les versements ont été", [["oui","Déduits du revenu"],["non","Non déduits"]], "oui");
+      const r = field("ps-r", "Revenu imposable du foyer à la retraite", 28000, {suf:"€", hint:"Pensions après abattement de 10 %, hors PER."}), c = seg("ps-c", "Situation", [["seul","Seul"],["couple","Marié ou pacsé"]], "seul");
+      const ag = field("ps-a", "Âge à la sortie", 64, {suf:"ans"}), cv = field("ps-cv", "Taux de conversion en rente", 4.2, {suf:"%", hint:"Rente annuelle ÷ capital ; vers 4 à 4,5 % à 64 ans."}), fr = field("ps-f", "Capital fractionné sur", 5, {suf:"ans"}), es = field("ps-e", "Espérance de vie retenue", 88, {suf:"ans"});
+      form.append(k.el, v.el, d.el, fsec("Le foyer à la retraite"), r.el, c.el, ag.el, fsec("Les options"), cv.el, fr.el, es.el);
+      return () => { if (!(k.get() > 0)) return {err:"Indique le capital du PER."};
+        const x = C.perSortie({capital:k.get(), versements:v.get(), deduits:d.get() === "oui", revenu:r.get(), couple:c.get() === "couple", age:Math.round(ag.get()), conversion:cv.get(), fraction:fr.get(), esperance:es.get()});
+        const opts = [["Capital en une fois", x.netCap], ["Capital en " + x.N + " fois", x.netFrac], ["Rente jusqu'à " + x.esperance + " ans", x.totalRente]];
+        const best = opts.slice().sort((a, b) => b[1] - a[1])[0];
+        return {label:"Le plus avantageux (jusqu'à " + x.esperance + " ans)", value:best[0], sub:"Capital net : " + E0(x.netCap) + " en une fois, " + E0(x.netFrac) + " fractionné. Rente : " + E0(x.netRM) + " nets par mois, à vie.",
+          chart:hbars(opts.map(([l, v2]) => ({l, v:v2, c: l === best[0] ? COL.g : COL.b})), E0),
+          lines:[["Rente brute", E0(x.renteBM) + " / mois"], ["Rente nette", E0(x.netRM) + " / mois"], ["La rente rattrape le capital fractionné", "vers " + nf0.format(x.ageEquilibre) + " ans"], ["TMI du foyer", x.tmi + " %"]],
+          steps:[["Capital en une fois", (x.irV ? E0(x.versements) + " de versements au barème → + " + E0(x.irV) + " d'impôt" : "Versements non déduits : pas d'impôt dessus") + "\n" + E0(x.gains) + " de gains × 31,4 % = " + E0(x.taxeG) + "\nNet : " + E0(x.netCap), "Ajouter d'un coup une grosse somme au revenu fait monter dans les tranches."],
+            ["Capital fractionné sur " + x.N + " ans", (x.irVfrac ? E0(x.versements / x.N) + " par an au barème → " + E0(x.irVfrac / x.N) + " × " + x.N + " = " + E0(x.irVfrac) : "Pas d'impôt sur les versements") + "\nNet : " + E0(x.netFrac), "Étaler les retraits limite la hausse de tranche."],
+            ["La rente", E0(x.K) + " × " + P_(cv.get()) + " = " + E0(x.renteB) + " par an\n− " + E0(x.irR) + " d'impôt − " + E0(x.psR) + " de prélèvements sociaux = " + E0(x.netR) + " par an", "Les prélèvements sociaux ne portent que sur " + nf0.format(x.frac * 100) + " % de la rente à cet âge."],
+            ["Quand la rente devient gagnante", E0(x.netFrac) + " ÷ " + E0(x.netR) + " = " + nf.format(x.equilibre) + " ans → vers " + nf0.format(x.ageEquilibre) + " ans", "Au-delà, la rente rapporte plus que le capital. Mais au décès, le capital restant n'est pas transmis (sauf option de réversion ou annuités garanties)."]],
+          say:"Si vous sortez votre PER en capital en " + x.N + " fois, vous toucherez environ " + E0(x.netFrac) + " nets. En rente, ce serait " + E0(x.netRM) + " nets par mois à vie : elle devient plus intéressante si vous vivez au-delà de " + nf0.format(x.ageEquilibre) + " ans. On peut aussi mélanger les deux."}; };
+    }},
+  strat:{ q:"Est-ce que ça vaut le coup de donner maintenant à mes enfants plutôt que tout laisser en succession ?",
+    note:"Un seul parent transmet (pour un couple, refaire le calcul pour chacun). Enfants à parts égales, droits en ligne directe 2026 (abattement de 100 000 € par parent et par enfant, rechargé tous les 15 ans). Démembrement : nue-propriété évaluée selon l'article 669 du CGI ; au décès, l'enfant récupère la pleine propriété sans droits. Don familial de sommes d'argent : 31 865 €, donateur de moins de 80 ans et enfant majeur. Assurance vie : primes versées avant 70 ans, 152 500 € par bénéficiaire. Le rappel fiscal est simplifié (seul l'abattement est consommé). Frais de notaire de la donation non comptés. Loi de finances 2027 (don familial porté à 70 000 €) pas encore promulguée au 22/12/2026 : non intégrée.",
+    build(form){
+      const p = field("st-p", "Patrimoine du parent (hors assurance vie déjà en place)", 800000, {suf:"€"}), e = field("st-e", "Nombre d'enfants", 2), ag = field("st-a", "Âge du parent", 65, {suf:"ans"});
+      const ad = field("st-ad", "Âge de décès supposé", 85, {suf:"ans"}), cr = field("st-c", "Valorisation du patrimoine par an", 2, {suf:"%", hint:"Les biens donnés ne prennent plus de valeur taxable."});
+      const dn = field("st-d", "Donation à chaque enfant (valeur du bien)", 100000, {suf:"€"}), mo = seg("st-m", "Ce qu'il donne", [["pp","Pleine propriété"],["np","Nue-propriété (il garde l'usufruit)"]], "np");
+      const df = checkbox("st-df", "En plus, un don familial de 31 865 € en argent à chaque enfant", true), av = field("st-av", "Placé en assurance vie avant 70 ans (total, pour les enfants)", 100000, {suf:"€"});
+      form.append(fsec("La situation"), p.el, e.el, ag.el, ad.el, cr.el, fsec("La stratégie"), dn.el, mo.el, df.el, av.el);
+      return () => { if (!(p.get() > 0)) return {err:"Indique le patrimoine."};
+        const x = C.strategieTransmission({patrimoine:p.get(), enfants:e.get(), age:Math.round(ag.get()), ageDeces:Math.round(ad.get()), croissance:cr.get(), donation:dn.get(), mode:mo.get(), donFamilial:df.get(), av:av.get()});
+        const st = [["Sans rien faire", "Patrimoine au décès : " + E0(p.get()) + " × " + nf.format(x.gr) + " (" + x.ans + " ans de valorisation) ÷ " + x.n + " = " + E0(x.partA) + " par enfant\nDroits : " + E0(x.droitsA) + " × " + x.n + " = " + E0(x.totalA)]];
+        st.push(["La donation aujourd'hui", (x.np ? E0(x.D) + " × " + nf0.format((1 - x.u) * 100) + " % (nue-propriété à " + x.age + " ans) = " + E0(x.valTax) : E0(x.valTax)) + " taxables par enfant → " + E0(x.droitsDon) + " de droits chacun", x.np ? "Au décès, l'enfant récupère la pleine propriété sans payer de droits, plus-value comprise." : null]);
+        if (x.fam) st.push(["Le don familial", E0(x.fam) + " par enfant, sans droits", "En plus de l'abattement de 100 000 €."]);
+        if (x.avTot) st.push(["L'assurance vie", E0(x.avParEnf) + " par enfant → " + E0(x.avCap) + " au décès, taxe : " + E0(x.taxeAV), "152 500 € exonérés par bénéficiaire, hors succession."]);
+        st.push(["La succession ensuite", E0(x.resteNow) + " restants → " + E0(x.resteDec) + " au décès ÷ " + x.n + " = " + E0(x.resteDec / x.n) + " par enfant\nAbattement disponible : " + E0(x.abattSuccB) + (x.rappel ? " (donation de moins de 15 ans : rappel fiscal)" : " (donation de plus de 15 ans : abattement rechargé)") + "\nDroits : " + E0(x.droitsSuccB) + " par enfant"]);
+        st.push(["Le bilan", E0(x.totalA) + " − " + E0(x.totalB) + " = " + E0(x.economie) + " de droits en moins"]);
+        return {label:"Droits économisés pour la famille", value:E0(Math.max(0, x.economie)), sub:"De " + E0(x.totalA) + " sans rien faire à " + E0(x.totalB) + " avec la stratégie.",
+          chart:hbars([{l:"Sans rien faire", v:x.totalA, c:COL.r}, {l:"Avec la stratégie", v:x.totalB, c:COL.g}], E0),
+          lines:[["Reçu net par enfant, sans rien faire", E0(x.recuA)], ["Reçu net par enfant, avec la stratégie", E0(x.recuB)], ["Rappel fiscal", x.rappel ? "oui (décès moins de 15 ans après)" : "non"]],
+          blocks:[block(ICON.alert, "o", "Avant de proposer", null, h("ul", {class:"tl"},
+            h("li", null, h("b", null, "Garder de quoi vivre : "), "une donation est irrévocable. Le parent garde l'usufruit en nue-propriété, mais pas en pleine propriété."),
+            h("li", null, h("b", null, "Le notaire : "), "obligatoire pour donner un bien immobilier ; la donation-partage évite les conflits entre enfants."),
+            h("li", null, h("b", null, "15 ans : "), "donner tôt permet de recharger les abattements avant le décès."),
+            h("li", null, h("b", null, "Le conjoint : "), "s'il y en a un, il a aussi ses propres abattements : la stratégie se double.")))],
+          steps:st,
+          say:"En donnant dès maintenant " + (x.np ? "la nue-propriété de " : "") + E0(x.D) + " à chacun de vos enfants" + (x.fam ? ", avec un don familial de " + E0(x.fam) : "") + (x.avTot ? " et en plaçant " + E0(x.avTot) + " en assurance vie" : "") + ", vos enfants paieraient " + E0(x.totalB) + " de droits au lieu de " + E0(x.totalA) + ". Je vous propose d'en parler avec votre notaire."}; };
+    }}
+};
+const P_ = x => nf.format(x) + " %";
+Object.assign(TOOL_SPECS, TOOL_SPECS_V5);
+Object.assign(TOOL_EXTRA, {
+  plan:{ex:["Un financement immobilier, c'est souvent plusieurs prêts empilés : le prêt principal de la banque, un PTZ (sans intérêts, pour les primo-accédants), parfois un prêt d'épargne logement.","Le lissage règle la mensualité du prêt principal pour que le total reste le même tous les mois, même quand le PTZ commence à se rembourser.","La banque vérifie trois choses : 35 % d'endettement maximum, 25 ans de durée maximum (27 avec différé), et un TAEG sous le taux d'usure."],
+    mots:[["Lissage","Ajuster la mensualité du prêt principal pour que la mensualité totale reste constante."],["Différé","Période où le PTZ ne se rembourse pas encore."],["TAEG","Taux annuel effectif global : le vrai coût du crédit, assurance, garantie et frais compris."],["Taux d'usure","Le TAEG maximum autorisé, fixé chaque trimestre par la Banque de France."],["Reste à vivre","Ce qui reste au foyer chaque mois une fois les crédits payés."]]},
+  ifi:{ex:["L'IFI est un impôt annuel sur le patrimoine immobilier, pas sur l'épargne financière.","On le paie si l'immobilier net de dettes dépasse 1,3 million d'euros au 1er janvier, et il se déclare avec l'impôt sur le revenu."]},
+  compar:{ex:["Deux placements qui rapportent pareil ne laissent pas la même somme au client : tout dépend de l'impôt à la sortie.","L'outil fait grandir la même épargne dans chaque placement, puis retire les impôts au moment où le client récupère son argent."]},
+  persortie:{ex:["À la retraite, le PER se récupère en capital (en une ou plusieurs fois), en rente à vie, ou un mélange.","Le capital est plus souple et se transmet ; la rente rapporte plus si l'on vit longtemps, mais elle s'arrête au décès."]},
+  strat:{ex:["Donner de son vivant utilise les abattements tout de suite (100 000 € par enfant et par parent), et ils se rechargent après 15 ans.","Donner la nue-propriété coûte moins de droits, et la valeur que prend le bien ensuite échappe aux droits de succession."]}
 });
 
+
 /* ---------- démarrage ---------- */
-fetch("questions.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
-  DATA = d; DATA.byId = {}; d.questions.forEach(q => DATA.byId[q.id] = q); DATA.unitById = {}; d.units.forEach(u => DATA.unitById[u.id] = u);
-  fetch("dci.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(x => { if (!x) return; DATA.dci = x; x.modules.forEach(m => DATA.unitById[m.id] = m); x.questions.forEach(q => DATA.byId[q.id] = q); if (!L && tab === "dci") render(); }).catch(() => {});
+fetch("cours.json?t=" + Date.now(), {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = {cours:d, unitById:{}}; d.modules.forEach(m => DATA.unitById[m.id] = m);
+  fetch("dci.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(x => { if (!x) return; DATA.dci = x; x.modules.forEach(m => DATA.unitById[m.id] = m); if (tab === "dci" || tab === "cours") render(); }).catch(() => {});
   if (!C) throw new Error("calc");
   load(); save(); render();
-  const loadNews = () => fetch("news.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(n => { if (n && JSON.stringify(n) !== JSON.stringify(DATA.news)){ DATA.news = n; if (!L && tab === "news") render(); } }).catch(() => {});
+  const loadNews = () => fetch("news.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : null).then(n => { if (n && JSON.stringify(n) !== JSON.stringify(DATA.news)){ DATA.news = n; if (tab === "news") render(); } }).catch(() => {});
   loadNews();
   // Recharge les cours quand on revient sur l'appli, et toutes les 5 minutes si elle reste ouverte
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") loadNews(); });
   setInterval(() => { if (document.visibilityState === "visible") loadNews(); }, 5 * 60 * 1000);
   try { if ("serviceWorker" in navigator && location.protocol === "https:" && /github\.io$|netlify|vercel|pages\.dev/.test(location.hostname)) navigator.serviceWorker.register("sw.js").catch(() => {}); } catch(e){}
-}).catch(err => { try { console.error(err); } catch(e){} app.innerHTML = ""; app.append(h("div", {class:"error"}, h("b", null, "Impossible de charger l'application."), h("p", null, "Les fichiers questions.json et calc.js doivent être à côté de cette page. Recharge pour réessayer."))); });
+}).catch(err => { try { console.error(err); } catch(e){} app.innerHTML = ""; app.append(h("div", {class:"error"}, h("b", null, "Impossible de charger l'application."), h("p", null, "Les fichiers cours.json et calc.js doivent être à côté de cette page. Recharge pour réessayer."))); });
 })();
 </script>
 </body>

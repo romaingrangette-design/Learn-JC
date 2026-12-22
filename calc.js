@@ -1,4 +1,4 @@
-/* Calculs des simulateurs (règles au 16 novembre 2026). Fonctions pures, testables hors navigateur. */
+/* Calculs des simulateurs (règles au 22 décembre 2026). Fonctions pures, testables hors navigateur. */
 (function (root) {
   "use strict";
   const R = {
@@ -370,6 +370,190 @@
       tauxMoyen: rni ? round2(Math.max(0, net) / rni * 100) : 0, tauxPAS: Math.round(tauxPAS * 10) / 10};
   }
 
-  const C = {R, EMOL, impotComplet, abatSal, IR, notaire, amortissement, budgetAchat, epargne, objectifEpargne, partsFiscales, impotRevenu, enveloppes, rembPartiel, assurance, LIENS, usufruit, QD, succession, droits, bareme, baremeDetail, BAREMES, avDeces, avRachat, placement, PRODUITS, quinzaines, interetsQuinzaines, capacite, mensualite, per, bonusMalus, ira};
+  /* ===== Outils avancés (règles au 22 décembre 2026) ===== */
+
+  /* PTZ (depuis le 1er avril 2025, prolongé jusqu'au 31/12/2027) */
+  const PTZ = {
+    ress: {A: [49000, 73500, 88200, 102900, 117600, 132300, 147000, 161700], B1: [34500, 51750, 62100, 72450, 82800, 93150, 103500, 113850],
+      B2: [31500, 47250, 56700, 66150, 75600, 85050, 94500, 103950], C: [28500, 42750, 51300, 59850, 68400, 76950, 85500, 94050]},
+    cout: {A: [150000, 225000, 270000, 315000, 360000], B1: [135000, 202500, 243000, 283500, 324000], B2: [110000, 165000, 198000, 231000, 264000], C: [100000, 150000, 180000, 210000, 240000]},
+    tranches: {A: [25000, 31000, 37000, 49000], B1: [21500, 26000, 30000, 34500], B2: [18000, 22500, 27000, 31500], C: [15000, 19500, 24000, 28500]},
+    coef: [1, 1.5, 1.8, 2.1, 2.4],
+    quotites: {collectif: [.5, .4, .4, .2], maison: [.3, .2, .2, .1], ancien: [.5, .4, .4, .2]},
+    durees: [[25, 10], [20, 8], [15, 2], [10, 0]]
+  };
+  function ptz(o) {
+    const z = o.zone === "Abis" ? "A" : o.zone, np = Math.max(1, Math.round(o.personnes || 1));
+    if (!o.primo) return {eligible: false, raison: "Il faut ne pas avoir été propriétaire de sa résidence principale depuis 2 ans."};
+    if (o.type === "ancien" && !(z === "B2" || z === "C")) return {eligible: false, raison: "Dans l'ancien, le PTZ n'existe qu'en zones B2 et C (avec au moins 25 % de travaux)."};
+    if (o.type === "ancien" && (o.travaux || 0) < 0.25 * o.cout) return {eligible: false, raison: "Dans l'ancien, les travaux doivent faire au moins 25 % du coût total de l'opération."};
+    const plancher = o.cout / 9, revenu = Math.max(o.rfr || 0, plancher), plafond = PTZ.ress[z][Math.min(8, np) - 1];
+    if (revenu > plafond) return {eligible: false, revenu, plancher, plafond, raison: "Revenu retenu de " + Math.round(revenu).toLocaleString("fr-FR") + " € au-dessus du plafond de " + plafond.toLocaleString("fr-FR") + " €."};
+    const coef = PTZ.coef[Math.min(5, np) - 1], quot = revenu / coef;
+    let t = PTZ.tranches[z].findIndex(lim => quot <= lim); if (t < 0) t = 3;
+    const coutPlaf = PTZ.cout[z][Math.min(5, np) - 1], coutRetenu = Math.min(o.cout, coutPlaf), quotite = PTZ.quotites[o.type][t];
+    return {eligible: true, revenu, plancher, plafond, coef, quotient: round2(quot), tranche: t + 1, coutPlaf, coutRetenu, quotite,
+      montant: Math.floor(quotite * coutRetenu), duree: PTZ.durees[t][0], differe: PTZ.durees[t][1]};
+  }
+
+  /* Taux actuariel par dichotomie : flux[0] reçu, flux[t] payés (t en mois) */
+  function tauxActuariel(recu, paiements) {
+    let lo = 0, hi = 0.05;
+    const va = i => paiements.reduce((s, p, t) => s + p / Math.pow(1 + i, t + 1), 0);
+    if (va(0) <= recu) return 0;
+    for (let k = 0; k < 100; k++) { const mid = (lo + hi) / 2; if (va(mid) > recu) lo = mid; else hi = mid; }
+    return Math.pow(1 + (lo + hi) / 2, 12) - 1;
+  }
+  const USURE = {moins10: 4.09, de10a20: 4.68, plus20: 5.40, trimestre: "4e trimestre 2026"};
+
+  /* Plan de financement complet : prêt principal + PTZ + prêt épargne logement, lissage, HCSF, TAEG */
+  function planFinancement(o) {
+    const neuf = o.type !== "ancien", prix = Math.max(0, o.prix || 0), travaux = Math.max(0, o.travaux || 0);
+    const nt = notaire({prix, neuf, primo: o.primo});
+    const g = Math.max(0, o.garantiePct || 0) / 100, frais = Math.max(0, o.fraisDossier || 0), apport = Math.max(0, o.apport || 0);
+    const cout = prix + travaux, besoin = cout + nt.total + frais;
+    const L = Math.max(0, (besoin - apport) / (1 - g)), garantie = L * g;
+    const P = o.ptzOn ? ptz({zone: o.zone, personnes: o.personnes, rfr: o.rfr, cout, type: o.type, travaux, primo: o.primo}) : null;
+    let ptzAmt = P && P.eligible ? Math.min(P.montant, Math.floor(L / 2)) : 0;   // le PTZ ne peut pas dépasser les autres prêts
+    const pelAmt = Math.max(0, Math.min(o.pel && o.pel.montant || 0, L - ptzAmt));
+    const princ = Math.max(0, L - ptzAmt - pelAmt);
+    const n = Math.round((o.duree || 20) * 12), r = (o.taux || 0) / 1200, ta = (o.tauxAss || 0) / 1200;
+    // échéanciers des prêts annexes
+    const ptzN = P && ptzAmt ? P.duree * 12 : 0, ptzD = P && ptzAmt ? P.differe * 12 : 0;
+    const ptzPay = t => (ptzAmt && t > ptzD && t <= ptzN) ? ptzAmt / (ptzN - ptzD) : 0;
+    const pelN = pelAmt ? Math.round((o.pel.duree || 10) * 12) : 0, pr = pelAmt ? (o.pel.taux || 0) / 1200 : 0;
+    const pelM = pelAmt ? (pr === 0 ? pelAmt / pelN : pelAmt * pr / (1 - Math.pow(1 + pr, -pelN))) : 0;
+    const pelPay = t => t <= pelN ? pelM : 0;
+    const N = Math.max(n, ptzN, pelN);
+    // prêt principal : classique ou lissé
+    const annuite = r === 0 ? princ / n : princ * r / (1 - Math.pow(1 + r, -n));
+    let lisse = false, lissageImpossible = false, Mtot = 0, princPay = () => annuite;
+    if (o.lissage && (ptzAmt || pelAmt) && princ > 0) {
+      if (ptzN > n || pelN > n) lissageImpossible = true;
+      else {
+        const autres = t => ptzPay(t) + pelPay(t) + (t <= ptzN ? ta * ptzAmt : 0) + (t <= pelN ? ta * pelAmt : 0);
+        let sv = 0, so = 0; for (let t = 1; t <= n; t++) { const v = Math.pow(1 + r, -t); sv += v; so += autres(t) * v; }
+        Mtot = (princ + so) / sv;
+        let ok = true; for (let t = 1; t <= n; t++) if (Mtot - autres(t) < 0) ok = false;
+        if (ok) { lisse = true; princPay = t => Mtot - autres(t); } else lissageImpossible = true;
+      }
+    }
+    const assM = ta * (princ + ptzAmt + pelAmt);
+    let crdP = princ, crdT = ptzAmt, crdE = pelAmt, intP = 0, intE = 0, assT = 0, maxM = 0, minM = Infinity;
+    const mois = [], ans = []; let cur = null;
+    for (let t = 1; t <= N; t++) {
+      let pp = 0, ip = 0; if (t <= n && crdP > 0.005) { ip = crdP * r; pp = Math.min(crdP + ip, princPay(t)); crdP = Math.max(0, crdP - (pp - ip)); }
+      const tp = Math.min(crdT, ptzPay(t)); crdT = Math.max(0, crdT - tp);
+      let ep = 0, ie = 0; if (t <= pelN && crdE > 0.005) { ie = crdE * pr; ep = Math.min(crdE + ie, pelM); crdE = Math.max(0, crdE - (ep - ie)); }
+      const a = (t <= n ? ta * princ : 0) + (t <= ptzN ? ta * ptzAmt : 0) + (t <= pelN ? ta * pelAmt : 0);
+      const tot = pp + tp + ep + a; intP += ip; intE += ie; assT += a; maxM = Math.max(maxM, tot); if (tot > 0.5) minM = Math.min(minM, tot);
+      mois.push({t, principal: pp, ptz: tp, pel: ep, ass: a, total: tot});
+      if (!cur) cur = {annee: Math.ceil(t / 12), paye: 0, interets: 0, assurance: 0, capital: 0};
+      cur.paye += tot; cur.interets += ip + ie; cur.assurance += a; cur.capital += (pp - ip) + tp + (ep - ie);
+      if (t % 12 === 0 || t === N) { cur.crd = crdP + crdT + crdE; cur.mensualite = cur.paye / (t % 12 === 0 ? 12 : t % 12); ans.push(Object.fromEntries(Object.entries(cur).map(([k, v]) => [k, k === "annee" ? v : round2(v)]))); cur = null; }
+    }
+    // paliers (périodes à mensualité constante)
+    const paliers = []; mois.forEach(m => { const v = Math.round(m.total); const last = paliers[paliers.length - 1]; if (last && Math.abs(last.montant - v) <= 1) last.fin = m.t; else paliers.push({debut: m.t, fin: m.t, montant: v}); });
+    const recu = L - frais - garantie, taeg = tauxActuariel(recu, mois.map(m => m.total)) * 100;
+    const dureeMax = Math.max(n, ptzN, pelN) / 12, usure = n >= 240 ? USURE.plus20 : n >= 120 ? USURE.de10a20 : USURE.moins10;
+    const revenus = Math.max(0, o.revenus || 0), charges = Math.max(0, o.charges || 0);
+    const endet = revenus ? (maxM + charges) / revenus * 100 : 0;
+    const dureeMaxHCSF = (neuf || travaux > 0) ? 27 : 25;
+    return {neuf, prix, travaux, cout, notaire: nt, frais, garantie: round2(garantie), besoin: round2(besoin), apport, L: round2(L), ptz: P, ptzAmt, pelAmt: round2(pelAmt), pelM: round2(pelM), princ: round2(princ),
+      annuite: round2(annuite), lisse, lissageImpossible, Mtot: round2(Mtot), assM: round2(assM), interets: round2(intP + intE), assurance: round2(assT), coutCredit: round2(intP + intE + assT + garantie + frais),
+      maxM: round2(maxM), minM: round2(minM === Infinity ? 0 : minM), paliers, annees: ans, taeg: round2(taeg), usure, usureTrim: USURE.trimestre, depasseUsure: taeg > usure,
+      endettement: round2(endet), resteAVivre: round2(revenus - charges - maxM), hcsfOk: endet <= 35.0001 && n / 12 <= 25 && dureeMax <= dureeMaxHCSF, dureeMax, dureeMaxHCSF, n, ptzN, ptzD, pelN};
+  }
+
+  /* IFI 2026 */
+  const IFI = {seuil: 1300000, tranches: [[800000, 0], [1300000, .005], [2570000, .007], [5000000, .01], [10000000, .0125], [Infinity, .015]], abattRP: .3, plafDons: 50000};
+  function ifi(o) {
+    const rp = Math.max(0, o.rp || 0), autres = Math.max(0, o.autres || 0), dettes = Math.max(0, o.dettes || 0);
+    const abatRP = rp * IFI.abattRP, brut = rp - abatRP + autres, net = Math.max(0, brut - dettes);
+    if (net < IFI.seuil) return {rp, abatRP: round2(abatRP), autres, brut: round2(brut), dettes, net: round2(net), assujetti: false, du: 0, detail: baremeDetail(net, IFI.tranches)};
+    const brutIfi = bareme(net, IFI.tranches), decote = net < 1400000 ? Math.max(0, 17500 - 0.0125 * net) : 0;
+    const apresDecote = Math.max(0, brutIfi - decote), dons = Math.min(IFI.plafDons, 0.75 * Math.max(0, o.dons || 0), apresDecote);
+    let du = apresDecote - dons, plaf = 0;
+    if ((o.revenus || 0) > 0) { const exces = du + Math.max(0, o.impotsRevenus || 0) - 0.75 * o.revenus; if (exces > 0) { plaf = Math.min(du, exces); du -= plaf; } }
+    return {rp, abatRP: round2(abatRP), autres, brut: round2(brut), dettes, net: round2(net), assujetti: true, brutIfi: round2(brutIfi), decote: round2(decote), apresDecote: round2(apresDecote), dons: round2(dons), plafonnement: round2(plaf), du: Math.round(du), detail: baremeDetail(net, IFI.tranches)};
+  }
+
+  /* Comparatif de placements dans la durée, net de fiscalité à la sortie */
+  function croissance(initial, mensuel, taux, mois) {
+    const r = Math.pow(1 + taux / 100, 1 / 12) - 1; let c = initial;
+    for (let m = 1; m <= mois; m++) c = c * (1 + r) + mensuel;
+    return c;
+  }
+  function comparPlacements(o) {
+    const A = Math.max(1, Math.round(o.annees || 1)), M = A * 12, I = Math.max(0, o.initial || 0), V = Math.max(0, o.mensuel || 0), verse = I + V * M;
+    const ab = o.couple ? R.AV_ABATT_COUPLE : R.AV_ABATT_SEUL, tmi = (o.tmi || 0) / 100, tmiR = (o.tmiRetraite === undefined ? o.tmi : o.tmiRetraite) / 100;
+    const out = [];
+    const add = (id, nom, capital, impot, detail, extra) => out.push(Object.assign({id, nom, verse, capital: round2(capital), impot: round2(impot), net: round2(capital - impot), gainNet: round2(capital - impot - verse), detail}, extra || {}));
+    // Livret A : intérêts nets d'impôt
+    const cl = croissance(I, V, o.tLivret, M); add("livret", "Livret A / LDDS", cl, 0, "Aucun impôt. Plafond de 22 950 € (Livret A) + 12 000 € (LDDS) : au-delà, l'argent ne peut pas y aller.", {plafond: verse > 34950});
+    // Assurance vie fonds euros : PS de 17,2 % prélevés chaque année sur les intérêts
+    const cfe = croissance(I, V, o.tFE * (1 - R.PS_AV), M), gfe = Math.max(0, cfe - verse);
+    const irFe = A >= 8 ? Math.max(0, gfe - ab) * (verse <= R.AV_SEUIL_VERS ? R.AV_TAUX_8ANS : R.IR_PFU) : gfe * R.IR_PFU;
+    add("avfe", "Assurance vie · fonds euros", cfe, irFe, "17,2 % de prélèvements sociaux pris chaque année sur les intérêts. À la sortie : " + (A >= 8 ? "abattement de " + ab.toLocaleString("fr-FR") + " € puis 7,5 %." : "12,8 % (contrat de moins de 8 ans)."));
+    // Assurance vie UC
+    const cuc = croissance(I, V, o.tUC, M), guc = Math.max(0, cuc - verse);
+    const irUc = A >= 8 ? Math.max(0, guc - ab) * (verse <= R.AV_SEUIL_VERS ? R.AV_TAUX_8ANS : R.IR_PFU) : guc * R.IR_PFU;
+    add("avuc", "Assurance vie · unités de compte", cuc, irUc + guc * R.PS_AV, "Prélèvements sociaux de 17,2 % à la sortie" + (A >= 8 ? ", abattement de " + ab.toLocaleString("fr-FR") + " € puis 7,5 % d'impôt." : " + 12,8 % d'impôt."));
+    // PEA
+    const cpea = croissance(I, V, o.tActions, M), gpea = Math.max(0, cpea - verse);
+    add("pea", "PEA (actions)", cpea, gpea * (A >= 5 ? R.PS_STD : R.PFU), A >= 5 ? "Après 5 ans : pas d'impôt, 18,6 % de prélèvements sociaux sur les gains." : "Retrait avant 5 ans : 31,4 % sur les gains et clôture du plan.", {plafond: verse > 150000});
+    // CTO
+    const ccto = croissance(I, V, o.tActions, M), gcto = Math.max(0, ccto - verse);
+    add("cto", "Compte-titres (mêmes actions)", ccto, gcto * R.PFU, "Flat tax de 31,4 % sur la plus-value (les dividendes, taxés chaque année, ne sont pas comptés à part ici).");
+    // PER : versements déduits, sortie en capital
+    const cper = croissance(I, V, o.tPER, M), gper = Math.max(0, cper - verse), econ = verse * tmi;
+    add("per", "PER (sortie en capital)", cper, verse * tmiR + gper * R.PFU, "Versements déduits à " + Math.round(tmi * 100) + " % : " + Math.round(econ).toLocaleString("fr-FR") + " € d'impôt économisé en route. À la sortie : versements au barème (TMI " + Math.round(tmiR * 100) + " %), gains à 31,4 %. Bloqué jusqu'à la retraite.", {economie: round2(econ), effort: round2(verse - econ)});
+    return {annees: A, verse, liste: out};
+  }
+
+  /* PER : sortie en capital ou en rente */
+  function fractionRVTO(age) { return age < 50 ? .7 : age < 60 ? .5 : age < 70 ? .4 : .3; }
+  function perSortie(o) {
+    const K = Math.max(0, o.capital || 0), Vv = Math.min(K, Math.max(0, o.versements || 0)), G = K - Vv, age = o.age || 64;
+    const R0 = Math.max(0, o.revenu || 0), fam = {couple: !!o.couple, enfants: 0}, imp = x => impotRevenu(Object.assign({revenu: x}, fam)).net;
+    const base = imp(R0), surplus = x => Math.max(0, imp(R0 + x) - base);
+    const tmi = impotRevenu(Object.assign({revenu: R0}, fam)).tmi;
+    const N = Math.max(1, Math.round(o.fraction || 5));
+    const irV = o.deduits ? surplus(Vv) : 0, irVfrac = o.deduits ? surplus(Vv / N) * N : 0, taxeG = G * R.PFU;
+    const netCap = K - irV - taxeG, netFrac = K - irVfrac - taxeG;
+    const renteB = K * (o.conversion || 0) / 100, frac = fractionRVTO(age);
+    let irR, psR;
+    if (o.deduits) { irR = surplus(renteB * 0.9); psR = renteB * frac * R.PS_STD; }
+    else { irR = surplus(renteB * frac); psR = renteB * frac * R.PS_STD; }
+    const netR = renteB - irR - psR, equilibre = netR > 0 ? netFrac / netR : Infinity;
+    const esp = Math.max(age, o.esperance || 88), totalRente = netR * (esp - age);
+    return {K, versements: Vv, gains: round2(G), tmi, irV: round2(irV), irVfrac: round2(irVfrac), N, taxeG: round2(taxeG), netCap: round2(netCap), netFrac: round2(netFrac), renteB: round2(renteB), renteBM: round2(renteB / 12), irR: round2(irR), psR: round2(psR), netR: round2(netR), netRM: round2(netR / 12),
+      frac, equilibre: round2(equilibre), ageEquilibre: round2(age + equilibre), esperance: esp, totalRente: round2(totalRente)};
+  }
+
+  /* Stratégie de transmission : ne rien faire vs donner maintenant (+ assurance vie) */
+  function strategieTransmission(o) {
+    const n = Math.max(1, Math.round(o.enfants || 1)), age = o.age || 60, ageD = Math.max(age, o.ageDeces || 85), ans = ageD - age;
+    const gr = Math.pow(1 + (o.croissance || 0) / 100, ans), Pat = Math.max(0, o.patrimoine || 0);
+    // A : tout en succession
+    const partA = Pat * gr / n, dA = droits(partA, "enfant"), totalA = dA.droits * n;
+    // B : donation (pleine ou nue-propriété) + don familial + assurance vie avant 70 ans
+    const D = Math.min(Pat / n, Math.max(0, o.donation || 0)), np = o.mode === "np", u = usufruit(age), valTax = np ? D * (1 - u) : D;
+    const fam = o.donFamilial && age < 80 ? Math.min(31865, Math.max(0, Pat / n - D)) : 0;
+    const avTot = Math.min(Math.max(0, Pat - n * (D + fam)), Math.max(0, o.av || 0)), avParEnf = avTot / n;
+    const dDon = droits(valTax, "enfant"), droitsDon = dDon.droits;
+    const rappel = ans < 15, deja = rappel ? Math.min(100000, valTax) : 0;
+    const resteNow = Pat - n * (D + fam) - avTot;
+    const resteDec = resteNow * gr + (np ? 0 : 0);
+    const dB = droits(resteDec / n, "enfant", {dejaUtilise: deja});
+    const avCap = avParEnf * gr, taxeAV = avDeces({capitalAvant70: avCap}).taxe990I;
+    const totalB = (droitsDon + dB.droits + taxeAV) * n;
+    const recuB = (D * gr + fam * gr + avCap + resteDec / n) - (droitsDon + dB.droits + taxeAV);
+    return {n, age, ageD, ans, gr: round2(gr), partA: round2(partA), droitsA: round2(dA.droits), totalA: round2(totalA), recuA: round2(partA - dA.droits),
+      D, np, u, valTax: round2(valTax), fam, avTot, avParEnf: round2(avParEnf), avCap: round2(avCap), taxeAV: round2(taxeAV), droitsDon: round2(droitsDon), abattDon: dDon.abattement,
+      rappel, deja: round2(deja), resteNow: round2(resteNow), resteDec: round2(resteDec), droitsSuccB: round2(dB.droits), abattSuccB: dB.abattement, totalB: round2(totalB), recuB: round2(recuB), economie: round2(totalA - totalB)};
+  }
+
+  const C = {PTZ, ptz, planFinancement, tauxActuariel, USURE, IFI, ifi, comparPlacements, croissance, perSortie, fractionRVTO, strategieTransmission, R, EMOL, impotComplet, abatSal, IR, notaire, amortissement, budgetAchat, epargne, objectifEpargne, partsFiscales, impotRevenu, enveloppes, rembPartiel, assurance, LIENS, usufruit, QD, succession, droits, bareme, baremeDetail, BAREMES, avDeces, avRachat, placement, PRODUITS, quinzaines, interetsQuinzaines, capacite, mensualite, per, bonusMalus, ira};
   if (typeof module !== "undefined" && module.exports) module.exports = C; else root.Calc = C;
 })(typeof window !== "undefined" ? window : this);

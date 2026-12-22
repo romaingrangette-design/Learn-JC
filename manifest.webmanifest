@@ -1,7 +1,7 @@
 {
   "name": "Learn JC",
   "short_name": "Learn JC",
-  "description": "S'entraîner chaque jour sur l'épargne, le crédit et l'assurance.",
+  "description": "Cours complets, règles à jour et simulateurs avancés pour le conseiller bancaire.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
