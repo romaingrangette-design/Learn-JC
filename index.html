@@ -588,6 +588,41 @@ button.pill svg{color:var(--green)!important}
 .dtab-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .htab tr.best td{background:var(--green-soft);font-weight:600}
 details.drop>ul.plain{margin-top:8px}
+.modebar{display:flex;gap:10px;align-items:center;margin:0 0 6px}
+.mode-seg{flex:1}
+.dl.sm{width:auto;flex:none;padding:10px 14px}
+.mode-hint{font-size:13px;color:var(--muted);margin:0 0 12px}
+.ess{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.5}
+.ess li::marker{color:var(--green)}
+.faq{display:flex;flex-direction:column;gap:8px}
+.faq-i{border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--surface)}
+.faq-i summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none;display:flex;gap:8px}
+.faq-i summary::before{content:"?";flex:none;width:20px;height:20px;border-radius:50%;background:var(--blue-soft);color:var(--blue);font-size:12px;display:grid;place-items:center;font-weight:700}
+.faq-i[open] summary{color:var(--blue)}
+.faq-i p{margin:0 0 12px 28px;line-height:1.5;font-size:14.5px}
+.big.more{width:100%;margin:14px 0 4px}
+.clair{margin-top:12px;background:var(--green-soft);border-radius:12px;padding:12px 14px}
+.clair small{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--green);margin-bottom:4px}
+.clair p{margin:4px 0;font-size:15px;line-height:1.5}
+details.adv{margin-top:8px}
+details.adv summary{font-weight:600;color:var(--blue)}
+.adv-b{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:640px){.paths{grid-template-columns:1fr}}
+.path{border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line)}
+.path.a{background:#FDF1F0}.path.b{background:var(--green-soft)}
+.path-t{font-size:15px}
+.path-r{display:flex;justify-content:space-between;gap:8px;font-size:13.5px}.path-r span{color:var(--muted)}
+.path-tot{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:8px;margin-top:2px;font-size:14px}
+.path.a .path-tot b{color:var(--bad)}.path.b .path-tot b{color:var(--green)}
+.raisons{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.raisons p{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--ink2,#3C4642)}
+.frise{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:relative}
+.fr-i{background:var(--soft);border-radius:12px;padding:10px;border-top:3px solid var(--blue)}
+.fr-i.off{opacity:.55;border-top-color:var(--line)}
+.fr-a{display:block;font-size:12px;font-weight:700;color:var(--blue)}
+.fr-i b{display:block;font-size:13.5px;margin:2px 0}
+.fr-i p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.4}
 </style>
 </head>
 <body>
@@ -729,7 +764,7 @@ const coursPdf = m => "cours-" + String(m.n).padStart(2,"0") + "-" + m.id + ".pd
 const dciPdf = m => "dci-" + String(m.n).padStart(2,"0") + "-" + m.id + ".pdf";
 const fold = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 let coursOpen = null, coursQuery = "";
-function moduleMatches(m, Q){ return fold(JSON.stringify([m.titre, m.intro, m.points, m.chiffres, m.tableaux, m.pieges, m.mots, m.memo])).includes(Q); }
+function moduleMatches(m, Q){ return fold(JSON.stringify([m.titre, m.intro, m.essentiel, m.faq, m.points, m.chiffres, m.tableaux, m.pieges, m.mots, m.memo])).includes(Q); }
 function coursView(body){
   if (!DATA.cours){ body.append(pageTitle("Cours", "Chargement…")); return; }
   if (coursOpen) return moduleDetail(body, DATA.unitById[coursOpen], "cours");
@@ -765,28 +800,47 @@ function dtable(t){
 /* Affichage complet d'un module (cours ou DCI) */
 function moduleDetail(body, m, kind){
   const isDci = kind === "dci", total = isDci ? DATA.dci.modules.length : DATA.cours.modules.length;
+  const mode = S.mode === "detail" ? "detail" : "simple", simple = mode === "simple";
   const back = () => { if (isDci) dciOpen = null; else coursOpen = null; render(); };
+  const setMode = md => { S.mode = md; save(); const y = window.scrollY; render(); window.scrollTo(0, Math.min(y, 300)); };
   body.append(h("div", {class:"backbar"}, h("button", {class:"iconbtn", "aria-label":"Retour", onclick:back}, svg(ICON.back)), h("span", null, isDci ? "DCI" : "Cours")));
   body.append(pageTitle(m.titre, (isDci ? "Module " : "Cours ") + m.n + " sur " + total + (m.verifie ? " · vérifié au " + m.verifie : "")));
   const pdf = isDci ? dciPdf(m) : coursPdf(m), nom = (isDci ? "DCI " : "Cours ") + String(m.n).padStart(2,"0") + " - " + m.titre.replace(/[:\/«»'’?]/g, "") + ".pdf";
-  // Sommaire
-  const secs = [["ptsec", "Comment ça marche"], ["chsec", "Les chiffres"], (m.tableaux || []).length ? ["tbsec", "Les tableaux"] : null, ["exsec", "Exemple"], ["pgsec", "Les pièges"], (m.maj || []).length ? ["mjsec", "Changements récents"] : null].filter(Boolean);
-  body.append(h("div", {class:"actions-row"}, h("button", {class:"dl", onclick:() => downloadFile(pdf, nom)}, svg(ICON.dl), "PDF")),
-    h("nav", {class:"toc-chips", "aria-label":"Sommaire"}, ...secs.map(([id, l]) => h("button", {class:"chipb", onclick:() => { const el = document.getElementById(id); if (el) el.scrollIntoView({behavior:"smooth", block:"start"}); }}, l))));
+  body.append(h("div", {class:"modebar"},
+    h("div", {class:"seg mode-seg", role:"group", "aria-label":"Niveau de lecture"}, [["simple", "En simple"], ["detail", "En détail"]].map(([k, l]) => h("button", {"aria-pressed": mode === k ? "true" : "false", onclick:() => setMode(k)}, l))),
+    h("button", {class:"dl sm", onclick:() => downloadFile(pdf, nom)}, svg(ICON.dl), "PDF")));
+  body.append(h("p", {class:"mode-hint"}, simple ? "L'essentiel, les questions des clients et des exemples. Pour toutes les règles, passe « En détail »." : "Toutes les règles, les chiffres, les tableaux et les cas particuliers."));
   const anchor = (id, el) => { el.id = id; return el; };
+  const ex = (e, t) => block(ICON.calc, "o", t, null, h("p", {class:"f-ex-t"}, e.titre), h("ol", {class:"f-ex"}, e.etapes.map(x => h("li", null, x))), h("p", {class:"f-ex-c"}, e.conclusion));
+  const faq = () => block(ICON.chat, "b", "Les questions des clients", m.faq.length + " questions", h("div", {class:"faq"}, m.faq.map((q, i) => h("details", {class:"faq-i", open: i === 0 ? true : null}, h("summary", null, q[0]), h("p", null, q[1])))));
+  const secs = simple ? [["essec", "L'essentiel"], ["fqsec", "Questions"], ["exsec", "Exemples"]] : [["essec", "L'essentiel"], ["ptsec", "Comment ça marche"], ["chsec", "Les chiffres"], (m.tableaux || []).length ? ["tbsec", "Tableaux"] : null, ["exsec", "Exemples"], ["pgsec", "Pièges"], ["fqsec", "Questions"]].filter(Boolean);
+  if ((m.maj || []).length) secs.push(["mjsec", "Changements"]);
+  body.append(h("nav", {class:"toc-chips", "aria-label":"Sommaire"}, ...secs.map(([id, l]) => h("button", {class:"chipb", onclick:() => { const el = document.getElementById(id); if (el) el.scrollIntoView({behavior:"smooth", block:"start"}); }}, l))));
   body.append(h("div", {class:"f-intro"}, h("small", null, "En bref"), h("p", null, m.intro)));
+  if (m.essentiel) body.append(anchor("essec", block(ICON.target, "g", "L'essentiel", "à retenir", h("ul", {class:"ess"}, m.essentiel.map(x => h("li", null, x))))));
   if (m.histoire) body.append(h("div", {class:"story"}, h("small", null, "En situation"), h("p", null, m.histoire)));
-  body.append(anchor("ptsec", block(ICON.spark, "g", "Comment ça marche", m.points.length + " points", h("div", {class:"f-points"}, m.points.map((p, i) => h("div", {class:"f-point"}, h("span", null, i + 1), h("div", null, h("b", null, p[0]), h("p", null, p[1]))))))));
-  body.append(anchor("chsec", block(ICON.percent, "b", "Les chiffres à connaître", null, h("div", {class:"f-chif"}, m.chiffres.map(c => h("div", {class:"f-c"}, h("small", null, c[0]), h("b", null, c[1]), c[2] ? h("p", null, c[2]) : null))))));
-  const tb = h("div", {id:"tbsec"}); (m.tableaux || []).forEach(t => tb.append(block(ICON.chart, "b", t.titre, "tableau", dtable(t)))); body.append(tb);
-  (m.schemas || []).forEach(sc => { const box = h("div", {class:"schema-app"}); box.innerHTML = window.Fiches ? window.Fiches.render(sc) : ""; body.append(block(ICON.chart, "v", sc.title, "schéma", box)); });
-  body.append(anchor("exsec", block(ICON.calc, "o", "Exemple", null, h("p", {class:"f-ex-t"}, m.exemple.titre), h("ol", {class:"f-ex"}, m.exemple.etapes.map(x => h("li", null, x))), h("p", {class:"f-ex-c"}, m.exemple.conclusion))));
-  body.append(anchor("pgsec", block(ICON.alert, "r", "Les pièges", null, h("div", {class:"f-pieges"}, m.pieges.map(p => h("div", null, h("b", null, p[0]), h("p", null, p[1])))))));
-  body.append(block(ICON.book, "v", "Les mots à comprendre", null, h("dl", {class:"f-mots"}, ...m.mots.flatMap(x => [h("dt", null, x[0]), h("dd", null, x[1])]))));
-  body.append(h("div", {class:"memo"}, h("small", null, "Le mémo"), h("p", null, m.memo)));
-  if (m.maj && m.maj.length) body.append(h("div", {class:"maj", id:"mjsec"}, h("small", null, isDci ? "À jour 2026 · différent du support" : "Changements récents · à surveiller"), h("ul", null, m.maj.map(x => h("li", null, x)))));
-  if (m.sources && m.sources.length) body.append(h("details", {class:"drop"}, h("summary", null, "Sources officielles (" + m.sources.length + ")"), h("ul", {class:"plain srcs"}, m.sources.map(s => h("li", null, h("a", {href:s[1], target:"_blank", rel:"noopener noreferrer"}, s[0] + " ↗"))))));
-  // Navigation entre modules
+  if (simple){
+    if (m.faq) body.append(anchor("fqsec", faq()));
+    body.append(anchor("exsec", ex(m.exemple, "Exemple")));
+    if (m.exemple2) body.append(ex(m.exemple2, "Un autre exemple"));
+    body.append(block(ICON.percent, "b", "Les chiffres clés", null, h("div", {class:"f-chif"}, m.chiffres.slice(0, 6).map(c => h("div", {class:"f-c"}, h("small", null, c[0]), h("b", null, c[1]), c[2] ? h("p", null, c[2]) : null)))));
+    body.append(h("div", {class:"memo"}, h("small", null, "Le mémo"), h("p", null, m.memo)));
+    if (m.maj && m.maj.length) body.append(h("div", {class:"maj", id:"mjsec"}, h("small", null, isDci ? "À jour 2026 · différent du support" : "Changements récents · à surveiller"), h("ul", null, m.maj.map(x => h("li", null, x)))));
+    body.append(h("button", {class:"big more", onclick:() => setMode("detail")}, "Voir le cours en détail (" + m.points.length + " points, chiffres, tableaux, pièges)"));
+  } else {
+    body.append(anchor("ptsec", block(ICON.spark, "g", "Comment ça marche", m.points.length + " points", h("div", {class:"f-points"}, m.points.map((p, i) => h("div", {class:"f-point"}, h("span", null, i + 1), h("div", null, h("b", null, p[0]), h("p", null, p[1]))))))));
+    body.append(anchor("chsec", block(ICON.percent, "b", "Les chiffres à connaître", null, h("div", {class:"f-chif"}, m.chiffres.map(c => h("div", {class:"f-c"}, h("small", null, c[0]), h("b", null, c[1]), c[2] ? h("p", null, c[2]) : null))))));
+    const tb = h("div", {id:"tbsec"}); (m.tableaux || []).forEach(t => tb.append(block(ICON.chart, "b", t.titre, "tableau", dtable(t)))); body.append(tb);
+    (m.schemas || []).forEach(sc => { const box = h("div", {class:"schema-app"}); box.innerHTML = window.Fiches ? window.Fiches.render(sc) : ""; body.append(block(ICON.chart, "v", sc.title, "schéma", box)); });
+    body.append(anchor("exsec", ex(m.exemple, "Exemple")));
+    if (m.exemple2) body.append(ex(m.exemple2, "Un autre exemple"));
+    body.append(anchor("pgsec", block(ICON.alert, "r", "Les pièges", null, h("div", {class:"f-pieges"}, m.pieges.map(p => h("div", null, h("b", null, p[0]), h("p", null, p[1])))))));
+    if (m.faq) body.append(anchor("fqsec", faq()));
+    body.append(block(ICON.book, "v", "Les mots à comprendre", null, h("dl", {class:"f-mots"}, ...m.mots.flatMap(x => [h("dt", null, x[0]), h("dd", null, x[1])]))));
+    body.append(h("div", {class:"memo"}, h("small", null, "Le mémo"), h("p", null, m.memo)));
+    if (m.maj && m.maj.length) body.append(h("div", {class:"maj", id:"mjsec"}, h("small", null, isDci ? "À jour 2026 · différent du support" : "Changements récents · à surveiller"), h("ul", null, m.maj.map(x => h("li", null, x)))));
+    if (m.sources && m.sources.length) body.append(h("details", {class:"drop"}, h("summary", null, "Sources officielles (" + m.sources.length + ")"), h("ul", {class:"plain srcs"}, m.sources.map(s => h("li", null, h("a", {href:s[1], target:"_blank", rel:"noopener noreferrer"}, s[0] + " ↗"))))));
+  }
   const L = isDci ? DATA.dci.modules : DATA.cours.modules, k = L.indexOf(m), prev = L[k - 1], next = L[k + 1];
   const go = x => { if (isDci) dciOpen = x.id; else coursOpen = x.id; render(); window.scrollTo(0, 0); };
   body.append(h("div", {class:"pn"}, prev ? h("button", {class:"ghost", onclick:() => go(prev)}, "← " + prev.court) : h("span"), next ? h("button", {class:"ghost", onclick:() => go(next)}, next.court + " →") : h("span")));
@@ -925,7 +979,7 @@ function toolsView(body){
   const upd = SP.build(form); let last = null;
   const run = () => { const r = upd(); last = r;
     if (r.err){ res.replaceChildren(h("p", {class:"res-err"}, r.err)); steps.replaceChildren(); extra.replaceChildren(); say.replaceChildren(h("p", {class:"muted"}, "Complète les infos ci-dessus.")); return; }
-    res.replaceChildren(...[h("span", {class:"res-label"}, r.label), h("b", {class:"res-val"}, r.value), r.sub ? h("p", {class:"res-sub"}, r.sub) : null, r.chart || null, ...(r.lines || []).map(l => line(l[0], l[1])), r.table || null].filter(Boolean));
+    res.replaceChildren(...[h("span", {class:"res-label"}, r.label), h("b", {class:"res-val"}, r.value), r.sub ? h("p", {class:"res-sub"}, r.sub) : null, r.clair ? h("div", {class:"clair"}, h("small", null, "En clair"), ...r.clair.map(c => h("p", null, c))) : null, r.chart || null, ...(r.lines || []).map(l => line(l[0], l[1])), r.table || null].filter(Boolean));
     extra.replaceChildren(...(r.blocks || []));
     steps.replaceChildren(...r.steps.map(s => h("li", null, h("b", null, s[0]), s[1] ? h("div", {class:"op"}, s[1]) : null, s[2] ? h("p", null, s[2]) : null)));
     const copy = h("button", {class:"ghost copybtn", type:"button", onclick:() => {
@@ -1755,7 +1809,7 @@ const TOOL_SPECS_V5 = {
       const pz = checkbox("pl-pz", "Ajouter un PTZ s'il y a droit", true), li = checkbox("pl-li", "Lisser les prêts (mensualité constante)", true);
       const pm = field("pl-pm", "Prêt épargne logement (PEL)", 0, {suf:"€", hint:"Montant des droits à prêt du client, 0 si aucun."}), pt = field("pl-pt", "Taux du prêt PEL", 3.2, {suf:"%"}), pd = field("pl-pd", "Durée du prêt PEL", 10, {suf:"ans"});
       const pelBox = h("div", null, pt.el, pd.el);
-      form.append(fsec("Le projet"), ty.el, px.el, tr.el, zo.el, pr.el, fsec("Le foyer"), pe.el, rf.el, re.el, ch.el, fsec("Le financement"), ap.el, ta.el, du.el, as.el, ga.el, fd.el, pz.el, li.el, pm.el, pelBox);
+      form.append(fsec("Le projet"), ty.el, px.el, tr.el, zo.el, pr.el, fsec("Le foyer"), pe.el, rf.el, re.el, ch.el, fsec("Le financement"), ap.el, ta.el, du.el, pz.el, adv(as.el, ga.el, fd.el, li.el, pm.el, pelBox));
       return () => { pelBox.hidden = !(pm.get() > 0);
         if (!(px.get() > 0)) return {err:"Indique le prix du logement."};
         const D = Math.min(30, Math.max(5, Math.round(du.get())));
@@ -1785,7 +1839,10 @@ const TOOL_SPECS_V5 = {
           ok(!x.depasseUsure, "TAEG : " + nf.format(x.taeg) + " % pour un taux d'usure de " + nf.format(x.usure) + " %"),
           ok(x.resteAVivre >= 800 * Math.max(1, Math.round(pe.get())) * 0.75, "Reste à vivre : " + E0(x.resteAVivre) + " par mois (" + E0(x.resteAVivre / Math.max(1, Math.round(pe.get()))) + " par personne ; repère de place, pas une règle)"),
           ok(x.apport >= x.notaire.total + x.frais, "Apport " + (x.apport >= x.notaire.total + x.frais ? "qui couvre" : "qui ne couvre pas") + " les frais (" + E0(x.notaire.total + x.frais) + ") : les banques l'attendent souvent")));
-        return {label: x.lisse ? "Mensualité lissée, assurance comprise" : "Mensualité la plus haute, assurance comprise", value:E0(x.maxM),
+        const clair = ["Il faut " + E0(x.besoin + x.garantie) + " en tout (logement + frais). Avec " + E0(x.apport) + " d'apport, il emprunte " + E0(x.L) + (x.ptzAmt ? ", dont " + E0(x.ptzAmt) + " à taux zéro (PTZ)" : "") + ".",
+          "Il paiera " + E0(x.maxM) + " par mois" + (x.lisse ? ", toujours le même montant," : "") + " pendant " + dur(x.n) + ". C'est " + nf.format(x.endettement) + " % de ses revenus : la limite est 35 %.",
+          "Le crédit lui coûte " + E0(x.coutCredit) + " en tout (intérêts, assurance, garantie, frais)." + (x.hcsfOk && !x.depasseUsure ? " Le dossier respecte les règles." : " Attention : le dossier ne respecte pas toutes les règles (voir ci-dessous).")];
+        return {clair, label: x.lisse ? "Mensualité lissée, assurance comprise" : "Mensualité la plus haute, assurance comprise", value:E0(x.maxM),
           sub: x.lisse ? "Constante pendant " + dur(x.n) + ", pour " + E0(x.L) + " empruntés au total." : x.paliers.length > 1 ? "Elle change " + (x.paliers.length - 1) + " fois : voir les paliers." : "Pendant " + dur(x.n) + ".",
           chart: stack([{l:"Apport", v:x.apport, c:COL.l}, {l:"Prêt principal", v:x.princ, c:COL.b}, {l:"PTZ", v:x.ptzAmt, c:COL.g}, {l:"PEL", v:x.pelAmt, c:COL.v}].filter(p => p.v > 0)),
           lines:[["Coût total du projet", E0(x.besoin + x.garantie)], ["Taux d'endettement", nf.format(x.endettement) + " %"], ["TAEG", nf.format(x.taeg) + " %"], ["Coût total du crédit", E0(x.coutCredit)], ["Reste à vivre", E0(x.resteAVivre) + " / mois"]],
@@ -1803,7 +1860,7 @@ const TOOL_SPECS_V5 = {
       const rp = field("if-rp", "Résidence principale (valeur)", 900000, {suf:"€"}), au = field("if-au", "Autre immobilier (secondaire, locatif, SCPI, terrains…)", 700000, {suf:"€"});
       const de = field("if-de", "Dettes sur ces biens (capital restant dû, taxe foncière…)", 150000, {suf:"€"}), dn = field("if-dn", "Dons à des organismes d'intérêt général", 0, {suf:"€", hint:"75 % du don retiré de l'IFI, jusqu'à 50 000 €."});
       const rv = field("if-rv", "Revenus de l'année précédente (pour le plafonnement)", 0, {suf:"€", hint:"Laisser 0 si le client n'est pas concerné."}), ir = field("if-ir", "Impôts sur ces revenus (IR + prélèvements sociaux)", 0, {suf:"€"});
-      form.append(fsec("Le patrimoine immobilier au 1er janvier"), rp.el, au.el, de.el, fsec("Pour réduire"), dn.el, rv.el, ir.el);
+      form.append(fsec("Le patrimoine immobilier au 1er janvier"), rp.el, au.el, de.el, dn.el, adv(rv.el, ir.el));
       return () => { const x = C.ifi({rp:rp.get(), autres:au.get(), dettes:de.get(), dons:dn.get(), revenus:rv.get(), impotsRevenus:ir.get()});
         const st = [["La résidence principale", E0(x.rp) + " − 30 % = " + E0(x.rp - x.abatRP), "Abattement de 30 % sur la résidence principale, si elle est occupée par le client."],
           ["Le patrimoine brut taxable", E0(x.rp - x.abatRP) + " + " + E0(x.autres) + " = " + E0(x.brut)],
@@ -1814,7 +1871,8 @@ const TOOL_SPECS_V5 = {
         if (x.decote) st.push(["La décote", "17 500 € − 1,25 % × " + E0(x.net) + " = − " + E0(x.decote), "Elle adoucit l'entrée entre 1,3 et 1,4 million."]);
         if (x.dons) st.push(["Les dons", "75 % × " + E0(dn.get()) + " = − " + E0(x.dons)]);
         if (x.plafonnement) st.push(["Le plafonnement", "IFI + impôts sur les revenus ne peuvent dépasser 75 % de " + E0(rv.get()) + " → − " + E0(x.plafonnement)]);
-        return {label:"IFI à payer", value:E0(x.du), sub:"Sur un patrimoine immobilier net de " + E0(x.net) + ".",
+        const clair = ["L'IFI ne concerne que l'immobilier. Son immobilier vaut " + E0(x.net) + " une fois les dettes retirées (et 30 % de moins sur sa résidence principale).", "Au-dessus de 1,3 million, on paie chaque année : ici environ " + E0(x.du) + "."];
+        return {clair, label:"IFI à payer", value:E0(x.du), sub:"Sur un patrimoine immobilier net de " + E0(x.net) + ".",
           lines:[["Patrimoine net taxable", E0(x.net)], ["IFI avant réductions", E0(x.apresDecote)], ["Taux moyen", nf.format(Math.round(x.du / x.net * 10000) / 100) + " %"]],
           blocks:[block(ICON.spark, "v", "Les pistes à étudier", "pour conseiller", h("ul", {class:"tl"},
             h("li", null, h("b", null, "Dons : "), "chaque 1 000 € donné à une fondation reconnue d'utilité publique enlève 750 € d'IFI."),
@@ -1831,12 +1889,15 @@ const TOOL_SPECS_V5 = {
       const tm = select("cp-tm", "Tranche marginale aujourd'hui (TMI)", [["0","0 %"],["11","11 %"],["30","30 %"],["41","41 %"],["45","45 %"]], "30"), tr = select("cp-tr", "TMI prévue à la sortie (pour le PER)", [["0","0 %"],["11","11 %"],["30","30 %"],["41","41 %"]], "11");
       const cu = seg("cp-cu", "Pour l'assurance vie", [["seul","Personne seule"],["couple","Couple"]], "seul");
       const tl = field("cp-tl", "Livret A", 1.7, {suf:"%"}), tf = field("cp-tf", "Fonds euros (net de frais)", 2.5, {suf:"%"}), tu = field("cp-tu", "Unités de compte (net de frais)", 4.5, {suf:"%"}), tac = field("cp-ta", "Actions (PEA, compte-titres)", 6, {suf:"%"}), tp = field("cp-tp", "PER (gestion pilotée)", 4.5, {suf:"%"});
-      form.append(i.el, m.el, a.el, tm.el, tr.el, cu.el, fsec("Rendements par an supposés"), tl.el, tf.el, tu.el, tac.el, tp.el);
+      form.append(i.el, m.el, a.el, tm.el, tr.el, cu.el, adv(h("p", {class:"hint"}, "Rendements par an supposés, nets de frais :"), tl.el, tf.el, tu.el, tac.el, tp.el));
       return () => { if (!(i.get() > 0 || m.get() > 0)) return {err:"Indique une somme de départ ou un versement mensuel."};
         const x = C.comparPlacements({initial:i.get(), mensuel:m.get(), annees:a.get(), tmi:Number(tm.get()), tmiRetraite:Number(tr.get()), couple:cu.get() === "couple", tLivret:tl.get(), tFE:tf.get(), tUC:tu.get(), tActions:tac.get(), tPER:tp.get()});
         const L = x.liste.slice().sort((p, q) => q.net - p.net), best = L[0], per = x.liste.find(z => z.id === "per");
         const rows = L.map(z => Object.assign([z.nom + (z.plafond ? " *" : ""), E0(z.capital), E0(z.impot), E0(z.net)], {_cls: z === best ? "best" : null}));
-        return {label:"Le plus rentable après impôts", value:best.nom, sub:E0(best.net) + " nets au bout de " + x.annees + " ans, pour " + E0(x.verse) + " versés.",
+        const liv = x.liste.find(z => z.id === "livret");
+        const clair = ["Il met " + E0(x.verse) + " de côté en " + x.annees + " ans.", "Une fois les impôts payés, il récupère de " + E0(L[L.length - 1].net) + " à " + E0(best.net) + " selon le placement.",
+          "Le Livret A est sans risque et sans impôt (" + E0(liv.net) + "). Les placements en actions rapportent plus en moyenne, mais leur valeur peut baisser."];
+        return {clair, label:"Le plus rentable après impôts", value:best.nom, sub:E0(best.net) + " nets au bout de " + x.annees + " ans, pour " + E0(x.verse) + " versés.",
           chart:hbars(L.map(z => ({l:z.nom, v:z.net, c: z === best ? COL.g : z.id === "livret" ? COL.l : COL.b})), E0),
           table:tbl(["Placement", "Capital", "Impôts", "Net"], rows, {cls:"cmp"}),
           blocks:[block(ICON.alert, "o", "À dire aussi", null, h("ul", {class:"tl"},
@@ -1854,12 +1915,15 @@ const TOOL_SPECS_V5 = {
       const d = seg("ps-d", "Les versements ont été", [["oui","Déduits du revenu"],["non","Non déduits"]], "oui");
       const r = field("ps-r", "Revenu imposable du foyer à la retraite", 28000, {suf:"€", hint:"Pensions après abattement de 10 %, hors PER."}), c = seg("ps-c", "Situation", [["seul","Seul"],["couple","Marié ou pacsé"]], "seul");
       const ag = field("ps-a", "Âge à la sortie", 64, {suf:"ans"}), cv = field("ps-cv", "Taux de conversion en rente", 4.2, {suf:"%", hint:"Rente annuelle ÷ capital ; vers 4 à 4,5 % à 64 ans."}), fr = field("ps-f", "Capital fractionné sur", 5, {suf:"ans"}), es = field("ps-e", "Espérance de vie retenue", 88, {suf:"ans"});
-      form.append(k.el, v.el, d.el, fsec("Le foyer à la retraite"), r.el, c.el, ag.el, fsec("Les options"), cv.el, fr.el, es.el);
+      form.append(k.el, v.el, d.el, fsec("Le foyer à la retraite"), r.el, c.el, ag.el, adv(cv.el, fr.el, es.el));
       return () => { if (!(k.get() > 0)) return {err:"Indique le capital du PER."};
         const x = C.perSortie({capital:k.get(), versements:v.get(), deduits:d.get() === "oui", revenu:r.get(), couple:c.get() === "couple", age:Math.round(ag.get()), conversion:cv.get(), fraction:fr.get(), esperance:es.get()});
         const opts = [["Capital en une fois", x.netCap], ["Capital en " + x.N + " fois", x.netFrac], ["Rente jusqu'à " + x.esperance + " ans", x.totalRente]];
         const best = opts.slice().sort((a, b) => b[1] - a[1])[0];
-        return {label:"Le plus avantageux (jusqu'à " + x.esperance + " ans)", value:best[0], sub:"Capital net : " + E0(x.netCap) + " en une fois, " + E0(x.netFrac) + " fractionné. Rente : " + E0(x.netRM) + " nets par mois, à vie.",
+        const clair = ["En une fois, il touche " + E0(x.netCap) + " après impôts. En étalant sur " + x.N + " ans, il touche " + E0(x.netFrac) + " : il paie moins d'impôts.",
+          "En rente, il touche " + E0(x.netRM) + " par mois à vie. La rente devient plus intéressante s'il vit au-delà de " + nf0.format(x.ageEquilibre) + " ans.",
+          "Le capital peut se transmettre aux enfants ; la rente s'arrête au décès."];
+        return {clair, label:"Le plus avantageux (jusqu'à " + x.esperance + " ans)", value:best[0], sub:"Capital net : " + E0(x.netCap) + " en une fois, " + E0(x.netFrac) + " fractionné. Rente : " + E0(x.netRM) + " nets par mois, à vie.",
           chart:hbars(opts.map(([l, v2]) => ({l, v:v2, c: l === best[0] ? COL.g : COL.b})), E0),
           lines:[["Rente brute", E0(x.renteBM) + " / mois"], ["Rente nette", E0(x.netRM) + " / mois"], ["La rente rattrape le capital fractionné", "vers " + nf0.format(x.ageEquilibre) + " ans"], ["TMI du foyer", x.tmi + " %"]],
           steps:[["Capital en une fois", (x.irV ? E0(x.versements) + " de versements au barème → + " + E0(x.irV) + " d'impôt" : "Versements non déduits : pas d'impôt dessus") + "\n" + E0(x.gains) + " de gains × 31,4 % = " + E0(x.taxeG) + "\nNet : " + E0(x.netCap), "Ajouter d'un coup une grosse somme au revenu fait monter dans les tranches."],
@@ -1868,34 +1932,59 @@ const TOOL_SPECS_V5 = {
             ["Quand la rente devient gagnante", E0(x.netFrac) + " ÷ " + E0(x.netR) + " = " + nf.format(x.equilibre) + " ans → vers " + nf0.format(x.ageEquilibre) + " ans", "Au-delà, la rente rapporte plus que le capital. Mais au décès, le capital restant n'est pas transmis (sauf option de réversion ou annuités garanties)."]],
           say:"Si vous sortez votre PER en capital en " + x.N + " fois, vous toucherez environ " + E0(x.netFrac) + " nets. En rente, ce serait " + E0(x.netRM) + " nets par mois à vie : elle devient plus intéressante si vous vivez au-delà de " + nf0.format(x.ageEquilibre) + " ans. On peut aussi mélanger les deux."}; };
     }},
-  strat:{ q:"Est-ce que ça vaut le coup de donner maintenant à mes enfants plutôt que tout laisser en succession ?",
-    note:"Un seul parent transmet (pour un couple, refaire le calcul pour chacun). Enfants à parts égales, droits en ligne directe 2026 (abattement de 100 000 € par parent et par enfant, rechargé tous les 15 ans). Démembrement : nue-propriété évaluée selon l'article 669 du CGI ; au décès, l'enfant récupère la pleine propriété sans droits. Don familial de sommes d'argent : 31 865 €, donateur de moins de 80 ans et enfant majeur. Assurance vie : primes versées avant 70 ans, 152 500 € par bénéficiaire. Le rappel fiscal est simplifié (seul l'abattement est consommé). Frais de notaire de la donation non comptés. Loi de finances 2027 (don familial porté à 70 000 €) pas encore promulguée au 22/12/2026 : non intégrée.",
+  strat:{ q:"Est-ce que je donne maintenant à mes enfants, ou j'attends et tout passe en succession ?",
+    note:"Un seul parent donne (pour un couple, l'autre parent peut faire pareil : l'économie se double). Enfants à parts égales, règles 2026 : 100 000 € sans impôt par parent et par enfant, compteur rechargé tous les 15 ans ; barème en ligne directe de 5 à 45 %. Nue-propriété : valeur fiscale selon l'âge (article 669 du CGI). Don familial d'argent : 31 865 € en plus, si le parent a moins de 80 ans et l'enfant est majeur. Assurance vie : sommes versées avant 70 ans, 152 500 € sans impôt par enfant. Calcul simplifié : frais de notaire non comptés. Le budget 2027 (don familial porté à 70 000 €) n'est pas encore en vigueur au 22/12/2026.",
     build(form){
-      const p = field("st-p", "Patrimoine du parent (hors assurance vie déjà en place)", 800000, {suf:"€"}), e = field("st-e", "Nombre d'enfants", 2), ag = field("st-a", "Âge du parent", 65, {suf:"ans"});
-      const ad = field("st-ad", "Âge de décès supposé", 85, {suf:"ans"}), cr = field("st-c", "Valorisation du patrimoine par an", 2, {suf:"%", hint:"Les biens donnés ne prennent plus de valeur taxable."});
-      const dn = field("st-d", "Donation à chaque enfant (valeur du bien)", 100000, {suf:"€"}), mo = seg("st-m", "Ce qu'il donne", [["pp","Pleine propriété"],["np","Nue-propriété (il garde l'usufruit)"]], "np");
-      const df = checkbox("st-df", "En plus, un don familial de 31 865 € en argent à chaque enfant", true), av = field("st-av", "Placé en assurance vie avant 70 ans (total, pour les enfants)", 100000, {suf:"€"});
-      form.append(fsec("La situation"), p.el, e.el, ag.el, ad.el, cr.el, fsec("La stratégie"), dn.el, mo.el, df.el, av.el);
-      return () => { if (!(p.get() > 0)) return {err:"Indique le patrimoine."};
-        const x = C.strategieTransmission({patrimoine:p.get(), enfants:e.get(), age:Math.round(ag.get()), ageDeces:Math.round(ad.get()), croissance:cr.get(), donation:dn.get(), mode:mo.get(), donFamilial:df.get(), av:av.get()});
-        const st = [["Sans rien faire", "Patrimoine au décès : " + E0(p.get()) + " × " + nf.format(x.gr) + " (" + x.ans + " ans de valorisation) ÷ " + x.n + " = " + E0(x.partA) + " par enfant\nDroits : " + E0(x.droitsA) + " × " + x.n + " = " + E0(x.totalA)]];
-        st.push(["La donation aujourd'hui", (x.np ? E0(x.D) + " × " + nf0.format((1 - x.u) * 100) + " % (nue-propriété à " + x.age + " ans) = " + E0(x.valTax) : E0(x.valTax)) + " taxables par enfant → " + E0(x.droitsDon) + " de droits chacun", x.np ? "Au décès, l'enfant récupère la pleine propriété sans payer de droits, plus-value comprise." : null]);
-        if (x.fam) st.push(["Le don familial", E0(x.fam) + " par enfant, sans droits", "En plus de l'abattement de 100 000 €."]);
-        if (x.avTot) st.push(["L'assurance vie", E0(x.avParEnf) + " par enfant → " + E0(x.avCap) + " au décès, taxe : " + E0(x.taxeAV), "152 500 € exonérés par bénéficiaire, hors succession."]);
-        st.push(["La succession ensuite", E0(x.resteNow) + " restants → " + E0(x.resteDec) + " au décès ÷ " + x.n + " = " + E0(x.resteDec / x.n) + " par enfant\nAbattement disponible : " + E0(x.abattSuccB) + (x.rappel ? " (donation de moins de 15 ans : rappel fiscal)" : " (donation de plus de 15 ans : abattement rechargé)") + "\nDroits : " + E0(x.droitsSuccB) + " par enfant"]);
-        st.push(["Le bilan", E0(x.totalA) + " − " + E0(x.totalB) + " = " + E0(x.economie) + " de droits en moins"]);
-        return {label:"Droits économisés pour la famille", value:E0(Math.max(0, x.economie)), sub:"De " + E0(x.totalA) + " sans rien faire à " + E0(x.totalB) + " avec la stratégie.",
-          chart:hbars([{l:"Sans rien faire", v:x.totalA, c:COL.r}, {l:"Avec la stratégie", v:x.totalB, c:COL.g}], E0),
-          lines:[["Reçu net par enfant, sans rien faire", E0(x.recuA)], ["Reçu net par enfant, avec la stratégie", E0(x.recuB)], ["Rappel fiscal", x.rappel ? "oui (décès moins de 15 ans après)" : "non"]],
-          blocks:[block(ICON.alert, "o", "Avant de proposer", null, h("ul", {class:"tl"},
-            h("li", null, h("b", null, "Garder de quoi vivre : "), "une donation est irrévocable. Le parent garde l'usufruit en nue-propriété, mais pas en pleine propriété."),
-            h("li", null, h("b", null, "Le notaire : "), "obligatoire pour donner un bien immobilier ; la donation-partage évite les conflits entre enfants."),
-            h("li", null, h("b", null, "15 ans : "), "donner tôt permet de recharger les abattements avant le décès."),
-            h("li", null, h("b", null, "Le conjoint : "), "s'il y en a un, il a aussi ses propres abattements : la stratégie se double.")))],
+      const p = field("st-p", "Ce que possède le parent (tout compris)", 800000, {suf:"€", hint:"Maison, appartement, épargne… sans l'assurance vie déjà ouverte."}), e = field("st-e", "Nombre d'enfants", 2), ag = field("st-a", "Âge du parent aujourd'hui", 65, {suf:"ans"});
+      const dn = field("st-d", "Ce qu'il donnerait à chaque enfant maintenant", 100000, {suf:"€", hint:"100 000 € par enfant, c'est le montant sans impôt."});
+      const mo = seg("st-m", "Il veut garder l'usage de ce qu'il donne ?", [["np","Oui, il le garde"],["pp","Non, il donne tout"]], "np");
+      const moH = h("p", {class:"hint"}, "« Garder l'usage » : il continue d'habiter le logement ou de toucher les loyers. On parle de donner la nue-propriété.");
+      const ad = field("st-ad", "Âge de décès supposé", 85, {suf:"ans", hint:"Pour le calcul seulement."}), cr = field("st-c", "Hausse de la valeur du patrimoine par an", 2, {suf:"%"});
+      const df = checkbox("st-df", "En plus, un don d'argent de 31 865 € à chaque enfant (sans impôt)", false), av = field("st-av", "Argent placé en assurance vie avant 70 ans pour les enfants (total)", 0, {suf:"€"});
+      form.append(fsec("La famille"), p.el, e.el, ag.el, fsec("Le projet de donation"), dn.el, mo.el, moH, adv(ad.el, cr.el, df.el, av.el));
+      return () => { if (!(p.get() > 0)) return {err:"Indique ce que possède le parent."};
+        const n = Math.max(1, Math.round(e.get()));
+        const x = C.strategieTransmission({patrimoine:p.get(), enfants:n, age:Math.round(ag.get()), ageDeces:Math.round(ad.get()), croissance:cr.get(), donation:dn.get(), mode:mo.get(), donFamilial:df.get(), av:av.get()});
+        const enf = n > 1 ? "ses " + n + " enfants" : "son enfant", chacun = n > 1 ? "chaque enfant" : "l'enfant";
+        const recuDonNow = x.D + x.fam, impNow = x.droitsDon, impLater = x.droitsSuccB + x.taxeAV;
+        const card = (cls, titre, rows, total) => h("div", {class:"path " + cls}, h("b", {class:"path-t"}, titre), ...rows.map(([l, v]) => h("div", {class:"path-r"}, h("span", null, l), h("b", null, v))), h("div", {class:"path-tot"}, h("span", null, "Impôts payés par la famille"), h("b", null, E0(total))));
+        const paths = h("div", {class:"paths"},
+          card("a", "S'il attend", [["Au décès, " + chacun + " reçoit", E0(x.partA)], ["Impôts pour " + chacun, E0(x.droitsA)], [cap(chacun) + " garde", E0(x.recuA)]], x.totalA),
+          card("b", "S'il donne maintenant", [["Aujourd'hui, " + chacun + " reçoit", E0(recuDonNow) + (x.np ? " (sans l'usage)" : "")], ["Impôts aujourd'hui", E0(impNow)], ["Au décès, " + chacun + " reçoit encore", E0(x.resteDec / x.n + x.avCap)], ["Impôts au décès", E0(impLater)], [cap(chacun) + " garde en tout", E0(x.recuB)]], x.totalB));
+        const raisons = [];
+        raisons.push(["Le compteur de 100 000 €", "Un parent peut donner 100 000 € à chaque enfant sans impôt. Ce compteur repart à zéro 15 ans après la donation. " + (x.rappel ? "Ici, il n'y a que " + x.ans + " ans entre la donation et le décès supposé : le compteur n'a pas le temps de se recharger." : "Ici, " + x.ans + " ans séparent la donation du décès supposé : le compteur se recharge, il sert deux fois.")]);
+        if (x.np) raisons.push(["Garder l'usage, ça coûte moins d'impôts", "À " + x.age + " ans, le fisc ne compte que " + nf0.format((1 - x.u) * 100) + " % de la valeur quand le parent garde l'usage. Donner " + E0(x.D) + " n'est taxé que sur " + E0(x.valTax) + ". À son décès, " + chacun + " récupère le bien en entier sans rien payer de plus."]);
+        else raisons.push(["Il peut aussi garder l'usage", "En donnant seulement la nue-propriété (il garde l'usage), le fisc ne compterait que " + nf0.format((1 - x.u) * 100) + " % de la valeur à " + x.age + " ans. Essaie le choix « Oui, il le garde »."]);
+        if (cr.get() > 0) raisons.push(["La valeur donnée est figée", "Ce qui est donné ne grossit plus dans le patrimoine taxé. Avec " + P_(cr.get()) + " par an, " + E0(x.D) + " deviennent " + E0(x.D * x.gr) + " en " + x.ans + " ans, sans impôt en plus."]);
+        if (x.fam) raisons.push(["Le don d'argent en plus", E0(x.fam) + " d'argent par enfant, sans impôt, en plus des 100 000 € (parent de moins de 80 ans, enfant majeur)."]);
+        if (x.avTot) raisons.push(["L'assurance vie à part", "L'assurance vie versée avant 70 ans ne compte pas dans la succession : 152 500 € sans impôt par enfant."]);
+        const frise = h("div", {class:"frise"}, ...[[x.age + " ans", "Aujourd'hui", "Il donne " + E0(x.D) + (n > 1 ? " à chaque enfant" : "")], [x.age + 15 + " ans", "15 ans plus tard", "Le compteur de 100 000 € est rechargé"], [x.ageD + " ans", "Décès supposé", "La succession règle le reste"]].map(([a, t, d], k) => h("div", {class:"fr-i" + (k === 1 && x.rappel ? " off" : "")}, h("span", {class:"fr-a"}, a), h("b", null, t), h("p", null, d))));
+        const st = [["S'il attend", "Au décès : " + E0(p.get()) + (x.gr !== 1 ? " × " + nf.format(x.gr) + " (la valeur augmente pendant " + x.ans + " ans)" : "") + " ÷ " + x.n + " = " + E0(x.partA) + " par enfant\nOn retire 100 000 € sans impôt → " + E0(Math.max(0, x.partA - 100000)) + " taxés\nImpôts : " + E0(x.droitsA) + " par enfant, " + E0(x.totalA) + " en tout", "Le barème va de 5 % à 45 % selon les tranches : plus la part est grosse, plus le taux monte."]];
+        st.push(["S'il donne maintenant", (x.np ? "Valeur comptée : " + E0(x.D) + " × " + nf0.format((1 - x.u) * 100) + " % = " + E0(x.valTax) : "Valeur comptée : " + E0(x.valTax)) + "\nOn retire 100 000 € sans impôt → impôts : " + E0(x.droitsDon) + " par enfant"]);
+        if (x.fam) st.push(["Le don d'argent", E0(x.fam) + " par enfant, 0 € d'impôt"]);
+        if (x.avTot) st.push(["L'assurance vie", E0(x.avParEnf) + " par enfant (" + E0(x.avCap) + " au décès) → impôt : " + E0(x.taxeAV)]);
+        st.push(["Au décès, pour le reste", "Il reste " + E0(x.resteNow) + " aujourd'hui → " + E0(x.resteDec) + " au décès, soit " + E0(x.resteDec / x.n) + " par enfant\nSans impôt : " + E0(x.abattSuccB) + (x.rappel ? " (le compteur n'est pas rechargé)" : " (compteur rechargé)") + "\nImpôts : " + E0(x.droitsSuccB) + " par enfant"]);
+        st.push(["La différence", E0(x.totalA) + " − " + E0(x.totalB) + " = " + E0(x.economie) + " d'impôts en moins"]);
+        const gain = Math.max(0, x.economie);
+        return {label: gain > 0 ? "Impôts évités pour la famille" : "Impôts évités", value:E0(gain), sub: gain > 0 ? "Ses enfants paieraient " + E0(x.totalB) + " au lieu de " + E0(x.totalA) + "." : "Ici, donner maintenant ne change rien aux impôts.",
+          clair:[gain > 0 ? "S'il ne fait rien, " + enf + " paieront " + E0(x.totalA) + " d'impôts à son décès." : "S'il ne fait rien, " + enf + " paieront " + E0(x.totalA) + " d'impôts.",
+            "S'il donne maintenant" + (x.np ? " en gardant l'usage" : "") + ", ils paieront " + E0(x.totalB) + " en tout.",
+            gain > 0 ? "Donner tôt fait donc garder " + E0(gain) + " de plus à la famille." : "La donation reste utile pour organiser le partage, mais elle ne fait pas baisser les impôts ici."],
+          chart:hbars([{l:"S'il attend", v:x.totalA, c:COL.r}, {l:"S'il donne maintenant", v:x.totalB, c:COL.g}], E0),
+          blocks:[block(ICON.target, "g", "Les deux chemins, côte à côte", null, paths),
+            block(ICON.spark, "v", "Pourquoi ça marche ?", raisons.length + " raisons", h("ol", {class:"raisons"}, raisons.map(([t, d]) => h("li", null, h("b", null, t), h("p", null, d))))),
+            block(ICON.chart, "b", "Dans le temps", null, frise),
+            block(ICON.alert, "o", "Avant de proposer", null, h("ul", {class:"tl"},
+              h("li", null, h("b", null, "On ne peut pas reprendre "), "ce qu'on a donné. Le parent doit garder assez pour vivre."),
+              h("li", null, h("b", null, "Le notaire "), "est obligatoire pour donner un logement. Il conseille aussi la « donation-partage », qui évite les disputes entre enfants."),
+              h("li", null, h("b", null, "Donner tôt "), "laisse le temps au compteur de 100 000 € de se recharger."),
+              h("li", null, h("b", null, "En couple, "), "chaque parent a son propre compteur : on peut faire le calcul deux fois.")))],
           steps:st,
-          say:"En donnant dès maintenant " + (x.np ? "la nue-propriété de " : "") + E0(x.D) + " à chacun de vos enfants" + (x.fam ? ", avec un don familial de " + E0(x.fam) : "") + (x.avTot ? " et en plaçant " + E0(x.avTot) + " en assurance vie" : "") + ", vos enfants paieraient " + E0(x.totalB) + " de droits au lieu de " + E0(x.totalA) + ". Je vous propose d'en parler avec votre notaire."}; };
+          say: gain > 0 ? "Si vous donnez dès maintenant" + (x.np ? ", tout en gardant l'usage de vos biens," : "") + " " + E0(x.D) + " à " + (n > 1 ? "chacun de vos enfants" : "votre enfant") + ", " + (n > 1 ? "ils paieront" : "il paiera") + " " + E0(x.totalB) + " d'impôts au lieu de " + E0(x.totalA) + ". C'est " + E0(gain) + " de plus pour votre famille. On peut en parler avec votre notaire." : "Dans votre situation, donner maintenant ne fait pas baisser les impôts, mais cela peut aider à organiser le partage entre vos enfants."}; };
     }}
 };
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+function adv(...els){ return h("details", {class:"drop adv"}, h("summary", null, "Plus de réglages (facultatif)"), h("div", {class:"adv-b"}, ...els)); }
 const P_ = x => nf.format(x) + " %";
 Object.assign(TOOL_SPECS, TOOL_SPECS_V5);
 Object.assign(TOOL_EXTRA, {

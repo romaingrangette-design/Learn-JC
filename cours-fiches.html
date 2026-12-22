@@ -58,6 +58,8 @@ td:first-child{font-weight:600}
 dl{margin:0;display:flex;flex-direction:column;gap:1.6mm}
 dt{font-weight:600}
 dd{margin:0;color:#3C4642;font-size:8.7pt}
+.ess{background:#EEF6F2;margin-top:3mm}.ess small{color:var(--green)}.ess ul{margin:0;padding-left:4.5mm;display:flex;flex-direction:column;gap:1mm;font-size:9.4pt}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm 6mm}.faq>div{break-inside:avoid;border-left:.7mm solid #2F6FEB;padding-left:3mm}.faq b{display:block;font-weight:600}.faq p{color:#3C4642;font-size:8.7pt}
 .memo{background:var(--gold-soft);border:1px dashed #E3C98F;margin-top:4mm;font-weight:600;font-size:10pt}
 .memo small{color:var(--gold)}
 .maj{background:#FFF4E5;border-left:1mm solid #E08A00;margin-top:3mm}
@@ -92,13 +94,16 @@ fetch("cours.json").then(r => r.json()).then(d => {
     html += '<section class="fiche"><div class="kicker">Cours ' + N + ' / ' + d.modules.length + '</div><h1>' + e(m.titre) + '</h1>' +
       '<div class="box intro"><small>En bref</small>' + e(m.intro) + '</div>' +
       (m.histoire ? '<div class="box story"><small>En situation</small>' + e(m.histoire) + '</div>' : '') +
+      ((m.essentiel || []).length ? '<div class="box ess"><small>L\'essentiel</small><ul>' + m.essentiel.map(x => '<li>' + e(x) + '</li>').join("") + '</ul></div>' : '') +
       '<h2>Comment ça marche</h2><div class="points">' + m.points.map((p, k) => '<div class="pt"><span>' + (k+1) + '</span><div><b>' + e(p[0]) + '</b><p>' + e(p[1]) + '</p></div></div>').join("") + '</div>' +
       '<h2>Les chiffres à connaître</h2><div class="chif">' + m.chiffres.map(c => '<div class="c"><small>' + e(c[0]) + '</small><b>' + e(c[1]) + '</b>' + (c[2] ? '<p>' + e(c[2]) + '</p>' : '') + '</div>').join("") + '</div>' +
       ((m.tableaux || []).length ? '<h2>Les tableaux</h2>' + m.tableaux.map(t => '<table><caption>' + e(t.titre) + '</caption><thead><tr>' + t.entetes.map(x => '<th>' + e(x) + '</th>').join("") + '</tr></thead><tbody>' + t.lignes.map(r => '<tr>' + r.map(c => '<td>' + e(c) + '</td>').join("") + '</tr>').join("") + '</tbody></table>').join("") : '') +
       (sch.length ? '<h2>En schéma</h2>' + sch.map(s => '<div class="schema"><h3>' + e(s.title) + '</h3>' + Fiches.render(s) + '</div>').join("") : '') +
       '<h2>Exemple</h2><div class="box ex"><div class="t">' + e(m.exemple.titre) + '</div><ol>' + m.exemple.etapes.map(x => '<li>' + e(x) + '</li>').join("") + '</ol><div class="c2">' + e(m.exemple.conclusion) + '</div></div>' +
+      (m.exemple2 ? '<h2>Un autre exemple</h2><div class="box ex"><div class="t">' + e(m.exemple2.titre) + '</div><ol>' + m.exemple2.etapes.map(x => '<li>' + e(x) + '</li>').join("") + '</ol><div class="c2">' + e(m.exemple2.conclusion) + '</div></div>' : '') +
       '<div class="cols"><div><h2>Les pièges</h2><div class="pg">' + m.pieges.map(p => '<div><b>' + e(p[0]) + '</b><p>' + e(p[1]) + '</p></div>').join("") + '</div></div>' +
       '<div><h2>Les mots à comprendre</h2><dl>' + m.mots.map(x => '<dt>' + e(x[0]) + '</dt><dd>' + e(x[1]) + '</dd>').join("") + '</dl></div></div>' +
+      ((m.faq || []).length ? '<h2>Les questions des clients</h2><div class="faq">' + m.faq.map(q => '<div><b>' + e(q[0]) + '</b><p>' + e(q[1]) + '</p></div>').join("") + '</div>' : '') +
       '<div class="box memo"><small>Le mémo</small>' + e(m.memo) + '</div>' +
       ((m.maj || []).length ? '<div class="box maj"><small>Changements récents · à surveiller</small><ul>' + m.maj.map(x => '<li>' + e(x) + '</li>').join("") + '</ul></div>' : '') +
       ((m.sources || []).length ? '<div class="srcs"><b>Sources :</b> ' + m.sources.map(x => e(x[0])).join(' · ') + '</div>' : '') + '<div class="foot"><span>Learn JC · Cours ' + N + ' · ' + e(m.titre) + '</span><span>Mise à jour : ' + e(d.meta.maj) + '</span></div></section>';
