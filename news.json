@@ -1,77 +1,69 @@
 {
- "date": "2026-12-21",
- "titre": "Le point du matin · lundi 21 décembre",
- "maj": "21/12/2026 à 9 h 18",
+ "date": "2026-12-22",
+ "titre": "Le point du matin · mardi 22 décembre",
+ "maj": "22/12/2026 à 7 h 45",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 177,70 pts",
-   "variation": 0.29,
-   "note": "Ouverture du 21/12 · 9 h 13"
+   "valeur": "8 221,56 pts",
+   "variation": 0.82,
+   "note": "Clôture du 21/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,24 €",
-   "variation": 0.0,
-   "note": "Ouverture du 21/12 · 9 h 17"
+   "valeur": "15,39 €",
+   "variation": 0.98,
+   "note": "Clôture du 21/12"
   }
  ],
  "actus": [
   {
-   "tag": "Politique",
-   "titre": "Budget 2027 adopté définitivement, en attente du Conseil constitutionnel",
-   "resume": "Le Parlement a définitivement adopté le budget 2027 vendredi 18 décembre, après plusieurs recours au 49.3 et le rejet des motions de censure. Des parlementaires vont saisir le Conseil constitutionnel, qui peut encore censurer certaines mesures avant la promulgation attendue d'ici fin décembre.",
-   "impact": "Présenter les nouvelles règles fiscales comme votées mais pas encore promulguées : certaines, comme la taxation des indemnités de rupture, pourraient être censurées.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/impot/actualites/111729/abattement-des-retraites-donations-impots-tout-ce-que-change-le-budget-2027-definitivement-adopte"
+   "tag": "Groupe",
+   "titre": "Bruxelles autorise le rachat de la banque allemande IKB par Crédit Agricole",
+   "resume": "La Commission européenne a validé lundi, en procédure simplifiée, la prise de contrôle exclusif d'IKB Deutsche Industriebank par Crédit Agricole S.A. Elle estime que l'opération ne pose pas de problème de concurrence.",
+   "impact": "Étape vers la finalisation de cette acquisition qui renforce le groupe dans le financement des entreprises en Allemagne, sans effet sur les clients particuliers en France.",
+   "source": "Boursorama",
+   "url": "https://boursorama.com/bourse/actualites/bruxelles-approuve-le-rachat-d-ikb-par-credit-agricole-3bf368a24fc0a2c6273a2fbc35702dd2"
   },
   {
    "tag": "Réglementation",
-   "titre": "Assurance vie, donations, déshérence : ce que le budget change pour l'épargne",
-   "resume": "L'abattement successoral de 152 500 € par bénéficiaire en assurance vie est maintenu et l'exonération de certains dons est portée à 70 000 € en 2027. Les avoirs en déshérence déjà transférés à la Caisse des dépôts subiront un prélèvement de 40 %.",
-   "impact": "Utile pour les rendez-vous de transmission, mais les modalités des dons restent à confirmer au Journal officiel avant tout chiffrage auprès d'un client.",
-   "source": "Meilleurtaux Placement",
-   "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/budget-2027-ou-en-est-on-et-quest-ce-qui-pourrait-changer-pour-votre-epargne.html"
+   "titre": "Cybermenace : le Haut Conseil de stabilité financière appelle les banques à la vigilance",
+   "resume": "Réuni lundi, le HCSF, qui associe notamment Bercy et la Banque de France, juge le risque cyber de plus en plus important pour le système financier, sur fond de progrès de l'IA. Il intervient après plusieurs incidents récents, dont la fuite de données de Linxo, filiale du Crédit Agricole, touchant environ 400 000 utilisateurs.",
+   "impact": "Moment opportun pour rappeler aux clients de ne jamais communiquer leurs codes ou valider une opération à la demande d'un tiers, et de se méfier des faux conseillers.",
+   "source": "Economie Matin",
+   "url": "https://www.economiematin.fr/cyberattaques-banques-alerte-bercy-intelligence-artificielle"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget 2027 : le Conseil constitutionnel saisi, promulgation suspendue",
+   "resume": "Adopté définitivement le 18 décembre, le budget fait l'objet de plusieurs saisines annoncées, notamment du Premier ministre et de parlementaires. Le Conseil dispose d'un mois pour statuer ; sont contestées entre autres l'imposition rétroactive des indemnités de rupture versées en 2026 et la limitation de l'amortissement en location meublée.",
+   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter les nouvelles mesures fiscales comme adoptées mais susceptibles d'être censurées en tout ou partie.",
+   "source": "NosParlementaires",
+   "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "Le CAC 40 gagne 0,82 %, Vinci et Eiffage pénalisés par le budget",
+   "resume": "La Bourse de Paris a terminé lundi à 8 221,56 points, portée par l'automobile et la défense dans des volumes réduits avant Noël. Vinci a perdu environ 3,7 % et Eiffage 2,2 % après avoir revu leurs perspectives en raison des nouvelles taxes du budget 2027.",
+   "impact": "Illustration concrète de l'effet des décisions fiscales sur certaines valeurs, utile pour expliquer la volatilité aux clients détenant un PEA ou des actions en direct.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
   },
   {
    "tag": "Taux",
-   "titre": "BCE : le taux de dépôt à 2,75 % s'applique dès le 23 décembre",
-   "resume": "La hausse de 0,25 point décidée jeudi entre en vigueur mercredi : dépôt à 2,75 %, refinancement à 2,90 %. Le Livret A reste à 1,7 % jusqu'au 31 janvier, et l'effet de cette hausse sur sa révision de février serait très limité.",
-   "impact": "Les prêts immobiliers à taux fixe déjà signés ne bougent pas ; pour l'épargne réglementée, éviter d'annoncer un taux de février avant la publication officielle.",
+   "titre": "BCE : le taux de dépôt passe à 2,75 % mercredi 23 décembre",
+   "resume": "La troisième hausse de l'année décidée le 17 décembre entre en vigueur demain, portant le taux de dépôt à 2,75 %. Le Livret A reste fixé à 1,7 % jusqu'à sa prochaine révision.",
+   "impact": "Les crédits immobiliers à taux fixe en cours ne changent pas ; pour les nouveaux projets, anticiper des barèmes encore orientés à la hausse sans promettre de taux futur.",
    "source": "JeChange",
    "url": "https://jechange.fr/credit/news/bce-taux-releves-0-25-point-17-decembre-credit-immobilier-livret-a"
   },
   {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : 3,91 % en moyenne sur 25 ans en décembre",
-   "resume": "Selon Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, en hausse de quelques centièmes sur un mois. Les ménages aux revenus les plus modestes dépassent 4 % sur 25 ans.",
-   "impact": "Aider les clients en projet à mesurer l'écart selon la durée et le profil, et rappeler qu'une offre émise reste valable au moins 30 jours.",
-   "source": "Pretto",
-   "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "LCL sanctionné de 7 millions d'euros par l'AMF",
-   "resume": "La commission des sanctions de l'AMF a infligé une amende et un blâme à LCL pour des manquements en gestion sous mandat entre 2021 et 2025, liés notamment à des conflits d'intérêts et à des rétrocessions non reversées. LCL indique avoir indemnisé les clients concernés et dispose de deux mois pour faire appel.",
-   "impact": "Rappel concret de l'importance de la transparence sur les frais et les conflits d'intérêts dans le conseil en placement, à anticiper si un client en parle.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111759/gestion-sous-mandat-7-millions-euros-amende-pour-lcl"
-  },
-  {
    "tag": "Banque",
-   "titre": "Banque de France : croissance de 0,5 % et inflation à 2,9 % en 2027",
-   "resume": "La Banque de France a abaissé sa prévision de croissance pour 2027 à 0,5 % et relevé celle d'inflation à 2,9 %. Elle anticipe un déficit public de 5,4 % du PIB et un chômage culminant à 8,4 %.",
-   "impact": "Contexte utile pour expliquer aux clients la hausse des taux et l'intérêt de préserver une épargne de précaution face à une conjoncture plus fragile.",
+   "titre": "BNP Paribas cède Cetelem Portugal à CaixaBank pour 620 millions d'euros",
+   "resume": "BNP Paribas vend sa filiale portugaise de crédit à la consommation à l'espagnol CaixaBank, pour 620 millions d'euros en numéraire. La finalisation est attendue mi-2027, sous réserve des autorisations réglementaires.",
+   "impact": "Signe de la poursuite des recentrages chez les grandes banques françaises, sans conséquence pour les clients en France.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Société Générale prévoit environ 700 suppressions de postes informatiques",
-   "resume": "Selon un document interne cité par l'AFP, la banque supprimerait environ 700 postes dans l'informatique dans le monde, dont 229 en France d'ici fin 2028. Les syndicats dénoncent une externalisation.",
-   "impact": "Illustre la pression sur les coûts dans le secteur bancaire français, sans effet direct pour les clients du groupe Crédit Agricole.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111781/societe-generale-la-banque-sg-prevoit-de-supprimer-700-postes-dans-informatique"
+   "url": "https://www.moneyvox.fr/banque/actualites/111820/bnp-paribas-sa-filiere-cetelem-portugal-vendue-a-caixabank"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
