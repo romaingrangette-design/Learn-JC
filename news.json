@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "titre": "Le point du matin · mercredi 23 décembre",
- "maj": "23/12/2026 à 7 h 40",
+ "maj": "23/12/2026 à 9 h 08",
  "marches": [
   {
    "nom": "CAC 40",
@@ -18,9 +18,9 @@
   {
    "zone": "Europe",
    "nom": "Euro Stoxx 50",
-   "valeur": "6 173,03 pts",
-   "variation": 0.21,
-   "note": "Clôture du 22/12"
+   "valeur": "6 219,85 pts",
+   "variation": 0.76,
+   "note": "Ouverture du 23/12 · 9 h 07"
   },
   {
    "zone": "Amérique du Nord",
