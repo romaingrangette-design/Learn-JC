@@ -30,13 +30,6 @@
    "note": "Clôture du 22/12"
   },
   {
-   "zone": "Amérique du Sud",
-   "nom": "Ibovespa",
-   "valeur": "165 945 pts",
-   "variation": -0.86,
-   "note": "Clôture du 22/12"
-  },
-  {
    "zone": "Asie",
    "nom": "Nikkei 225",
    "valeur": "60 228,02 pts",
@@ -49,13 +42,6 @@
    "valeur": "8 969 pts",
    "variation": 0.88,
    "note": "Fin de séance du 23/12"
-  },
-  {
-   "zone": "Afrique",
-   "nom": "JSE Top 40",
-   "valeur": "—",
-   "variation": null,
-   "note": "Mis à jour à l'ouverture de Johannesburg"
   }
  ],
  "actus": [
