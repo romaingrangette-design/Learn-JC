@@ -1,13 +1,13 @@
 {
- "date": "2026-12-22",
- "titre": "Le point du matin · mardi 22 décembre",
- "maj": "22/12/2026 à 9 h 13",
+ "date": "2026-12-23",
+ "titre": "Le point du matin · mercredi 23 décembre",
+ "maj": "23/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 283,54 pts",
-   "variation": 0.75,
-   "note": "Ouverture du 22/12 · 9 h 00"
+   "valeur": "8 266,13 pts",
+   "variation": 0.54,
+   "note": "Clôture du 22/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -18,52 +18,52 @@
  ],
  "actus": [
   {
-   "tag": "Groupe",
-   "titre": "Bruxelles autorise le rachat de la banque allemande IKB par Crédit Agricole",
-   "resume": "La Commission européenne a validé lundi, en procédure simplifiée, la prise de contrôle exclusif d'IKB Deutsche Industriebank par Crédit Agricole S.A. Elle estime que l'opération ne pose pas de problème de concurrence.",
-   "impact": "Étape vers la finalisation de cette acquisition qui renforce le groupe dans le financement des entreprises en Allemagne, sans effet sur les clients particuliers en France.",
-   "source": "Boursorama",
-   "url": "https://boursorama.com/bourse/actualites/bruxelles-approuve-le-rachat-d-ikb-par-credit-agricole-3bf368a24fc0a2c6273a2fbc35702dd2"
+   "tag": "Taux",
+   "titre": "BCE : le taux de dépôt passe à 2,75 % dès aujourd'hui",
+   "resume": "Décidée le 17 décembre, la troisième hausse de l'année des taux directeurs de la BCE (+0,25 point) entre en vigueur ce 23 décembre. Prochaine réunion le 4 février 2027.",
+   "impact": "Les crédits immobiliers à taux fixe en cours ne bougent pas ; pour le Livret A, l'effet attendu au 1er février serait faible, davantage possible au 1er août 2027, le taux officiel restant à confirmer.",
+   "source": "Ouest-France (MCE TV)",
+   "url": "https://mcetv.ouest-france.fr/2026/bce-taux-275-credit-immobilier-livret-a/"
   },
   {
-   "tag": "Réglementation",
-   "titre": "Cybermenace : le Haut Conseil de stabilité financière appelle les banques à la vigilance",
-   "resume": "Réuni lundi, le HCSF, qui associe notamment Bercy et la Banque de France, juge le risque cyber de plus en plus important pour le système financier, sur fond de progrès de l'IA. Il intervient après plusieurs incidents récents, dont la fuite de données de Linxo, filiale du Crédit Agricole, touchant environ 400 000 utilisateurs.",
-   "impact": "Moment opportun pour rappeler aux clients de ne jamais communiquer leurs codes ou valider une opération à la demande d'un tiers, et de se méfier des faux conseillers.",
-   "source": "Economie Matin",
-   "url": "https://www.economiematin.fr/cyberattaques-banques-alerte-bercy-intelligence-artificielle"
+   "tag": "Paiements",
+   "titre": "Noël : virements classiques bloqués du 25 au 27 décembre",
+   "resume": "Les systèmes de règlement interbancaire ferment du 25 au 27 décembre puis du 1er au 3 janvier inclus : un virement standard émis le 24 ne serait traité que le 28. Le virement instantané, au même prix que le virement classique depuis janvier 2025, et Wero continuent de fonctionner.",
+   "impact": "Prévenir les clients qui doivent verser un loyer ou un cadeau d'argent et leur rappeler de vérifier l'activation et le plafond du virement instantané dans leur appli.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111856/virements-bancaires-de-noel-2026-voici-la-solution-pour-quils-arrivent-a-heure"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : le Conseil constitutionnel saisi, promulgation suspendue",
-   "resume": "Adopté définitivement le 18 décembre, le budget fait l'objet de plusieurs saisines annoncées, notamment du Premier ministre et de parlementaires. Le Conseil dispose d'un mois pour statuer ; sont contestées entre autres l'imposition rétroactive des indemnités de rupture versées en 2026 et la limitation de l'amortissement en location meublée.",
-   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter les nouvelles mesures fiscales comme adoptées mais susceptibles d'être censurées en tout ou partie.",
-   "source": "NosParlementaires",
-   "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+   "titre": "Budget 2027 : six saisines du Conseil constitutionnel, décision attendue",
+   "resume": "Définitivement adopté mais pas encore promulgué, le budget est contesté par le Premier ministre et par des groupes de députés et de sénateurs. Sont notamment visés le plafonnement de l'abattement de 10 % sur les pensions, celui de l'amortissement en LMNP et le plafond rétroactif d'exonération des indemnités de rupture.",
+   "impact": "Présenter ces mesures comme adoptées mais susceptibles d'être censurées, et attendre la décision et la publication de la loi avant d'en tirer des conséquences fiscales pour un client.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111846/budget-2027-ces-mesures-qui-doivent-etre-validees-par-le-conseil-constitutionnel"
   },
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 gagne 0,82 %, Vinci et Eiffage pénalisés par le budget",
-   "resume": "La Bourse de Paris a terminé lundi à 8 221,56 points, portée par l'automobile et la défense dans des volumes réduits avant Noël. Vinci a perdu environ 3,7 % et Eiffage 2,2 % après avoir revu leurs perspectives en raison des nouvelles taxes du budget 2027.",
-   "impact": "Illustration concrète de l'effet des décisions fiscales sur certaines valeurs, utile pour expliquer la volatilité aux clients détenant un PEA ou des actions en direct.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+   "titre": "Le CAC 40 gagne 0,54 % malgré le recul des valeurs des puces",
+   "resume": "La Bourse de Paris a fini mardi à 8 266,13 points, alors que Soitec et STMicroelectronics ont chuté après de nouvelles restrictions américaines sur l'export de puces d'IA vers la Chine. Le pétrole a bondi d'environ 3 %.",
+   "impact": "Séance de fin d'année calme pour l'indice, mais forte dispersion selon les secteurs : à garder en tête si un client s'interroge sur un fonds technologique.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-semi-conducteurs-ont-flanche-le-cac-40-poursuit-sa-remontee-vers-les-8300-points-1176161.html"
   },
   {
    "tag": "Taux",
-   "titre": "BCE : le taux de dépôt passe à 2,75 % mercredi 23 décembre",
-   "resume": "La troisième hausse de l'année décidée le 17 décembre entre en vigueur demain, portant le taux de dépôt à 2,75 %. Le Livret A reste fixé à 1,7 % jusqu'à sa prochaine révision.",
-   "impact": "Les crédits immobiliers à taux fixe en cours ne changent pas ; pour les nouveaux projets, anticiper des barèmes encore orientés à la hausse sans promettre de taux futur.",
-   "source": "JeChange",
-   "url": "https://jechange.fr/credit/news/bce-taux-releves-0-25-point-17-decembre-credit-immobilier-livret-a"
+   "titre": "Crédit immobilier : nouvelle hausse des taux en décembre",
+   "resume": "Selon PAP, les taux moyens atteignent environ 3,70 % sur 15 ans, 3,90 % sur 20 ans et 4,10 % sur 25 ans, en hausse de 0,10 point sur le mois. Les courtiers anticipent encore 0,10 à 0,30 point de plus d'ici le printemps 2027.",
+   "impact": "Pour les projets en cours, la réactivité compte : les offres restent valables moins longtemps et un apport d'au moins 10 % est souvent attendu.",
+   "source": "PAP",
+   "url": "https://www.pap.fr/actualites/credit-immobilier-en-decembre-les-taux-passent-encore-la-barre-des/a32807"
   },
   {
-   "tag": "Banque",
-   "titre": "BNP Paribas cède Cetelem Portugal à CaixaBank pour 620 millions d'euros",
-   "resume": "BNP Paribas vend sa filiale portugaise de crédit à la consommation à l'espagnol CaixaBank, pour 620 millions d'euros en numéraire. La finalisation est attendue mi-2027, sous réserve des autorisations réglementaires.",
-   "impact": "Signe de la poursuite des recentrages chez les grandes banques françaises, sans conséquence pour les clients en France.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111820/bnp-paribas-sa-filiere-cetelem-portugal-vendue-a-caixabank"
+   "tag": "Groupe",
+   "titre": "Crédit Agricole S.A. déprécie 372 millions d'euros sur Leasys",
+   "resume": "Le conseil d'administration a approuvé la dépréciation totale de l'écart d'acquisition lié à la coentreprise de location longue durée avec Stellantis, comptabilisée au quatrième trimestre 2026. La banque indique que cette charge non monétaire n'affecte ni sa solvabilité ni le dividende 2026.",
+   "impact": "Si un client actionnaire pose la question, la banque assure que le dividende n'est pas concerné ; les résultats annuels sont attendus le 4 février 2027.",
+   "source": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/en/stock-news/credit-agricole-writes-down-eur372-million-on-leasys-with-no-effect-on-the-2026-dividend/31748.html"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
