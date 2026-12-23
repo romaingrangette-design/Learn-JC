@@ -279,6 +279,7 @@ textarea{width:100%;min-height:76px;border:1px solid var(--line);border-radius:1
 .mkts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mkt{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);padding:12px 14px;display:flex;flex-direction:column;gap:2px}
 .mkt small{color:var(--muted);font-size:12px}
+.mkt .mnote{font-style:normal;color:var(--muted);font-size:11px;line-height:1.3;margin-top:2px}
 .mkt b{font-size:22px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .var{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
 .var.up{color:var(--green)} .var.down{color:var(--bad)}
@@ -731,8 +732,12 @@ function newsView(body){
   body.append(pageTitle("Aujourd'hui", jour.charAt(0).toUpperCase() + jour.slice(1)));
   if (!N || !N.actus){ body.append(block(ICON.news, "g", "Actualités", null, h("p", {class:"muted"}, "Actualités indisponibles pour le moment."))); return; }
   const fmtVar = v => (v > 0 ? "+" : "") + nf.format(v) + " %";
-  body.append(block(ICON.chart, "b", "Marchés", N.marches[0] ? N.marches[0].note : "",
-    h("div", {class:"mkts"}, N.marches.map(m => h("div", {class:"mkt"}, h("small", null, m.nom), h("b", null, m.valeur), h("span", {class:"var " + (m.variation >= 0 ? "up" : "down")}, (m.variation >= 0 ? "▲ " : "▼ ") + fmtVar(m.variation)))))));
+  const hasVar = v => typeof v === "number" && isFinite(v);
+  body.append(block(ICON.chart, "b", "Marchés", N.marches.some(m => m.zone) ? "À l'ouverture de chaque Bourse" : (N.marches[0] ? N.marches[0].note : ""),
+    h("div", {class:"mkts"}, N.marches.map(m => h("div", {class:"mkt"},
+      h("small", null, m.zone ? m.zone + " · " + m.nom : m.nom), h("b", null, m.valeur || "—"),
+      hasVar(m.variation) ? h("span", {class:"var " + (m.variation >= 0 ? "up" : "down")}, (m.variation >= 0 ? "▲ " : "▼ ") + fmtVar(m.variation)) : h("span", {class:"var"}, "en attente"),
+      m.note ? h("em", {class:"mnote"}, m.note) : null)))));
   body.append(block(ICON.news, "g", "Actualités", N.actus.length + " infos",
     h("div", {class:"nlist"}, N.actus.map(a => h("article", {class:"nitem"},
       h("div", {class:"nmeta"}, h("span", {class:"tag " + a.tag}, a.tag), h("span", null, a.source)),

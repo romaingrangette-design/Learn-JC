@@ -14,6 +14,48 @@
    "valeur": "15,60 €",
    "variation": 1.36,
    "note": "Ouverture du 22/12 · 9 h 06"
+  },
+  {
+   "zone": "Europe",
+   "nom": "Euro Stoxx 50",
+   "valeur": "6 173,03 pts",
+   "variation": 0.21,
+   "note": "Clôture du 22/12"
+  },
+  {
+   "zone": "Amérique du Nord",
+   "nom": "S&P 500",
+   "valeur": "7 318,07 pts",
+   "variation": -0.42,
+   "note": "Clôture du 22/12"
+  },
+  {
+   "zone": "Amérique du Sud",
+   "nom": "Ibovespa",
+   "valeur": "165 945 pts",
+   "variation": -0.86,
+   "note": "Clôture du 22/12"
+  },
+  {
+   "zone": "Asie",
+   "nom": "Nikkei 225",
+   "valeur": "60 228,02 pts",
+   "variation": -1.29,
+   "note": "Clôture du 23/12"
+  },
+  {
+   "zone": "Océanie",
+   "nom": "S&P/ASX 200",
+   "valeur": "8 969 pts",
+   "variation": 0.88,
+   "note": "Fin de séance du 23/12"
+  },
+  {
+   "zone": "Afrique",
+   "nom": "JSE Top 40",
+   "valeur": "—",
+   "variation": null,
+   "note": "Mis à jour à l'ouverture de Johannesburg"
   }
  ],
  "actus": [
@@ -66,5 +108,5 @@
    "url": "https://www.ideal-investisseur.fr/en/stock-news/credit-agricole-writes-down-eur372-million-on-leasys-with-no-effect-on-the-2026-dividend/31748.html"
   }
  ],
- "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de la Bourse · à vérifier avant d'en parler à un client."
+ "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
 }
