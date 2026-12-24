@@ -1,13 +1,13 @@
 {
- "date": "2026-12-23",
- "titre": "Le point du matin · mercredi 23 décembre",
- "maj": "23/12/2026 à 9 h 13",
+ "date": "2026-12-24",
+ "titre": "Le point du matin · jeudi 24 décembre",
+ "maj": "24/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 329,45 pts",
-   "variation": 0.75,
-   "note": "Ouverture du 23/12 · 9 h 09"
+   "valeur": "8 355,68 pts",
+   "variation": 1.07,
+   "note": "Clôture du 23/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -46,52 +46,52 @@
  ],
  "actus": [
   {
-   "tag": "Taux",
-   "titre": "BCE : le taux de dépôt passe à 2,75 % dès aujourd'hui",
-   "resume": "Décidée le 17 décembre, la troisième hausse de l'année des taux directeurs de la BCE (+0,25 point) entre en vigueur ce 23 décembre. Prochaine réunion le 4 février 2027.",
-   "impact": "Les crédits immobiliers à taux fixe en cours ne bougent pas ; pour le Livret A, l'effet attendu au 1er février serait faible, davantage possible au 1er août 2027, le taux officiel restant à confirmer.",
-   "source": "Ouest-France (MCE TV)",
-   "url": "https://mcetv.ouest-france.fr/2026/bce-taux-275-credit-immobilier-livret-a/"
-  },
-  {
-   "tag": "Paiements",
-   "titre": "Noël : virements classiques bloqués du 25 au 27 décembre",
-   "resume": "Les systèmes de règlement interbancaire ferment du 25 au 27 décembre puis du 1er au 3 janvier inclus : un virement standard émis le 24 ne serait traité que le 28. Le virement instantané, au même prix que le virement classique depuis janvier 2025, et Wero continuent de fonctionner.",
-   "impact": "Prévenir les clients qui doivent verser un loyer ou un cadeau d'argent et leur rappeler de vérifier l'activation et le plafond du virement instantané dans leur appli.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111856/virements-bancaires-de-noel-2026-voici-la-solution-pour-quils-arrivent-a-heure"
-  },
-  {
-   "tag": "Politique",
-   "titre": "Budget 2027 : six saisines du Conseil constitutionnel, décision attendue",
-   "resume": "Définitivement adopté mais pas encore promulgué, le budget est contesté par le Premier ministre et par des groupes de députés et de sénateurs. Sont notamment visés le plafonnement de l'abattement de 10 % sur les pensions, celui de l'amortissement en LMNP et le plafond rétroactif d'exonération des indemnités de rupture.",
-   "impact": "Présenter ces mesures comme adoptées mais susceptibles d'être censurées, et attendre la décision et la publication de la loi avant d'en tirer des conséquences fiscales pour un client.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111846/budget-2027-ces-mesures-qui-doivent-etre-validees-par-le-conseil-constitutionnel"
+   "tag": "Bourse",
+   "titre": "Le CAC 40 signe une cinquième hausse d'affilée, à 8 355 points",
+   "resume": "La Bourse de Paris a gagné 1,07 % mercredi, portée notamment par Stellantis et les valeurs industrielles, tandis qu'Eurazeo a perdu environ 11 % après un avertissement sur la valeur de son portefeuille.",
+   "impact": "Une fin d'année plutôt favorable aux indices, mais avec de fortes disparités entre valeurs : à rappeler si un client regarde la performance d'un fonds actions.",
+   "source": "Zonebourse",
+   "url": "https://ch.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-enchaine-une-cinquieme-seance-de-hausse-ce7959dade8cf324"
   },
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 gagne 0,54 % malgré le recul des valeurs des puces",
-   "resume": "La Bourse de Paris a fini mardi à 8 266,13 points, alors que Soitec et STMicroelectronics ont chuté après de nouvelles restrictions américaines sur l'export de puces d'IA vers la Chine. Le pétrole a bondi d'environ 3 %.",
-   "impact": "Séance de fin d'année calme pour l'indice, mais forte dispersion selon les secteurs : à garder en tête si un client s'interroge sur un fonds technologique.",
-   "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-semi-conducteurs-ont-flanche-le-cac-40-poursuit-sa-remontee-vers-les-8300-points-1176161.html"
+   "titre": "Bourse de Paris : séance écourtée aujourd'hui, reprise lundi 28 décembre",
+   "resume": "En ce 24 décembre, la Bourse de Paris ferme plus tôt, vers 14 h 05, puis reste fermée le 25 décembre ; les cotations reprennent lundi 28 décembre.",
+   "impact": "Un ordre de bourse passé cet après-midi ne sera exécuté qu'à la reprise : le signaler aux clients qui veulent arbitrer avant la fin de l'année.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111883/belle-hausse-du-cac-40-le-luxe-inquiete-le-journal-de-la-bourse-du-mercredi-23-decembre-2026"
   },
   {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : nouvelle hausse des taux en décembre",
-   "resume": "Selon PAP, les taux moyens atteignent environ 3,70 % sur 15 ans, 3,90 % sur 20 ans et 4,10 % sur 25 ans, en hausse de 0,10 point sur le mois. Les courtiers anticipent encore 0,10 à 0,30 point de plus d'ici le printemps 2027.",
-   "impact": "Pour les projets en cours, la réactivité compte : les offres restent valables moins longtemps et un apport d'au moins 10 % est souvent attendu.",
-   "source": "PAP",
-   "url": "https://www.pap.fr/actualites/credit-immobilier-en-decembre-les-taux-passent-encore-la-barre-des/a32807"
+   "tag": "Paiements",
+   "titre": "CIC et Crédit Mutuel : virement instantané et Wero coupés pendant les fêtes",
+   "resume": "Pour une maintenance, le CIC et plusieurs Crédit Mutuel suspendent virements instantanés et Wero du 24 décembre à 22 h au 28 décembre à 9 h, puis du 31 décembre à 18 h au 4 janvier à 9 h. Crédit Mutuel Arkéa n'est pas concerné.",
+   "impact": "Un client qui attend un virement d'un proche banqué dans ces réseaux peut le recevoir en retard : le dire avant de chercher un incident côté Crédit Agricole.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111869/credit-mutuel-cic-pas-de-virement-instantane-ni-de-wero-pendant-les-fetes"
   },
   {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole S.A. déprécie 372 millions d'euros sur Leasys",
-   "resume": "Le conseil d'administration a approuvé la dépréciation totale de l'écart d'acquisition lié à la coentreprise de location longue durée avec Stellantis, comptabilisée au quatrième trimestre 2026. La banque indique que cette charge non monétaire n'affecte ni sa solvabilité ni le dividende 2026.",
-   "impact": "Si un client actionnaire pose la question, la banque assure que le dividende n'est pas concerné ; les résultats annuels sont attendus le 4 février 2027.",
-   "source": "Ideal Investisseur",
-   "url": "https://www.ideal-investisseur.fr/en/stock-news/credit-agricole-writes-down-eur372-million-on-leasys-with-no-effect-on-the-2026-dividend/31748.html"
+   "tag": "Réglementation",
+   "titre": "La Banque Postale sanctionnée de 6,5 millions d'euros par l'ACPR",
+   "resume": "La commission des sanctions de l'ACPR a prononcé le 22 décembre un blâme et une amende contre La Banque Postale pour la vente de contrats d'assurance de prévoyance : information insuffisante lors des ventes par téléphone et conseil trop standardisé. La banque peut faire appel sous deux mois.",
+   "impact": "Rappel concret que le devoir de conseil en assurance doit être personnalisé et documenté, surtout en vente à distance et lorsqu'un client cumule plusieurs contrats.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/banque/actualites/111863/la-banque-postale-une-amende-de-6-5-millions-euros-infligee-par-acpr"
+  },
+  {
+   "tag": "Politique",
+   "titre": "Budget 2027 : le Conseil constitutionnel saisi, la loi pas encore promulguée",
+   "resume": "Adoptée définitivement, la loi de finances 2027 fait l'objet de six saisines, dont une du Premier ministre. Sont notamment visés le plafonnement de l'abattement de 10 % sur les retraites, l'imposition rétroactive de certaines indemnités de rupture et le régime des amortissements en LMNP.",
+   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter ces mesures comme adoptées mais susceptibles d'être censurées, sans en tirer de conséquence fiscale ferme pour un client.",
+   "source": "Légifiscal",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Fusions-acquisitions : année record en vue en France, 2027 plus incertaine",
+   "resume": "Selon des chiffres Dealogic, les opérations concernant la France atteignaient 280 milliards de dollars fin novembre, un niveau qui pourrait dépasser le record de 2021. Les banquiers d'affaires jugent 2027 plus incertaine, entre faible croissance et élection présidentielle.",
+   "impact": "Contexte utile pour les clients actionnaires ou dirigeants d'entreprise : les rachats d'entreprises sont nombreux, mais l'environnement politique et économique peut ralentir les projets l'an prochain.",
+   "source": "MoneyVox (AFP)",
+   "url": "https://www.moneyvox.fr/banque/actualites/111875/banque-affaires-excellente-annee-pour-les-fusions-acquisitions-la-presidentielle-plane-sur-2027"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
