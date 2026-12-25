@@ -1,13 +1,13 @@
 {
- "date": "2026-12-24",
- "titre": "Le point du matin · jeudi 24 décembre",
- "maj": "24/12/2026 à 9 h 26",
+ "date": "2026-12-25",
+ "titre": "Le point du matin · vendredi 25 décembre",
+ "maj": "25/12/2026 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 372,43 pts",
-   "variation": 0.2,
-   "note": "Ouverture du 24/12 · 9 h 00"
+   "valeur": "8 382,20 pts",
+   "variation": 0.32,
+   "note": "Clôture du 24/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -47,51 +47,67 @@
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 signe une cinquième hausse d'affilée, à 8 355 points",
-   "resume": "La Bourse de Paris a gagné 1,07 % mercredi, portée notamment par Stellantis et les valeurs industrielles, tandis qu'Eurazeo a perdu environ 11 % après un avertissement sur la valeur de son portefeuille.",
-   "impact": "Une fin d'année plutôt favorable aux indices, mais avec de fortes disparités entre valeurs : à rappeler si un client regarde la performance d'un fonds actions.",
-   "source": "Zonebourse",
-   "url": "https://ch.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-enchaine-une-cinquieme-seance-de-hausse-ce7959dade8cf324"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Bourse de Paris : séance écourtée aujourd'hui, reprise lundi 28 décembre",
-   "resume": "En ce 24 décembre, la Bourse de Paris ferme plus tôt, vers 14 h 05, puis reste fermée le 25 décembre ; les cotations reprennent lundi 28 décembre.",
-   "impact": "Un ordre de bourse passé cet après-midi ne sera exécuté qu'à la reprise : le signaler aux clients qui veulent arbitrer avant la fin de l'année.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111883/belle-hausse-du-cac-40-le-luxe-inquiete-le-journal-de-la-bourse-du-mercredi-23-decembre-2026"
+   "titre": "Le CAC 40 finit à 8 382 points avant la pause de Noël",
+   "resume": "Lors de la demi-séance du 24 décembre, l'indice parisien a gagné 0,32 %, aidé par la prolongation de six mois de la trêve douanière entre Washington et Pékin ; l'automobile (Renault, Stellantis) a mené la hausse. Sur la semaine, le CAC 40 progresse de près de 2,8 %.",
+   "impact": "La Bourse de Paris est fermée aujourd'hui et reprend lundi 28 décembre : un ordre passé d'ici là ne sera exécuté qu'à la réouverture.",
+   "source": "Boursorama",
+   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec"
   },
   {
    "tag": "Paiements",
-   "titre": "CIC et Crédit Mutuel : virement instantané et Wero coupés pendant les fêtes",
-   "resume": "Pour une maintenance, le CIC et plusieurs Crédit Mutuel suspendent virements instantanés et Wero du 24 décembre à 22 h au 28 décembre à 9 h, puis du 31 décembre à 18 h au 4 janvier à 9 h. Crédit Mutuel Arkéa n'est pas concerné.",
-   "impact": "Un client qui attend un virement d'un proche banqué dans ces réseaux peut le recevoir en retard : le dire avant de chercher un incident côté Crédit Agricole.",
+   "titre": "Noël : les virements classiques à l'arrêt jusqu'au 28 décembre",
+   "resume": "Le système de règlement européen étant fermé les jours fériés, les virements SEPA classiques émis pendant le week-end de Noël ne sont traités qu'à la reprise. Le virement instantané, gratuit, reste disponible dans la plupart des banques.",
+   "impact": "Pour un client qui doit payer ou recevoir une somme pendant les fêtes, proposer le virement instantané plutôt que d'attendre un virement classique.",
    "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111869/credit-mutuel-cic-pas-de-virement-instantane-ni-de-wero-pendant-les-fetes"
+   "url": "https://www.moneyvox.fr/banque/actualites/111856/virements-bancaires-de-noel-2026-voici-la-solution-pour-quils-arrivent-a-heure"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "Bruxelles autorise le rachat de l'allemande IKB par Crédit Agricole",
+   "resume": "La Commission européenne a validé le 21 décembre, en procédure simplifiée, la prise de contrôle à 100 % d'IKB Deutsche Industriebank, banque des PME allemandes (14,3 Md€ de bilan), cédée par Lone Star. Elle n'y voit pas de problème de concurrence.",
+   "impact": "Une étape de plus dans le développement du groupe en Allemagne, utile à connaître si un client actionnaire ou un professionnel interroge sur la stratégie du groupe.",
+   "source": "Option Finance (Zonebourse)",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-21-bruxelles-approuve-le-rachat-dikb-par-credit-agricole.html"
   },
   {
    "tag": "Réglementation",
-   "titre": "La Banque Postale sanctionnée de 6,5 millions d'euros par l'ACPR",
-   "resume": "La commission des sanctions de l'ACPR a prononcé le 22 décembre un blâme et une amende contre La Banque Postale pour la vente de contrats d'assurance de prévoyance : information insuffisante lors des ventes par téléphone et conseil trop standardisé. La banque peut faire appel sous deux mois.",
-   "impact": "Rappel concret que le devoir de conseil en assurance doit être personnalisé et documenté, surtout en vente à distance et lorsqu'un client cumule plusieurs contrats.",
+   "titre": "Dès le 1er janvier, plus de contrat conclu par simple « oui » au téléphone",
+   "resume": "À partir du 1er janvier 2027, un contrat de banque ou d'assurance proposé par téléphone n'engage le client qu'après signature d'une offre écrite envoyée au préalable. Le délai de rétractation reste de 14 jours (30 jours en assurance vie).",
+   "impact": "Toute vente à distance par téléphone devra être suivie d'une offre écrite signée : sans signature, pas de contrat. À intégrer dès la reprise de janvier.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/souscription-telephone-2027-signature-banque"
+  },
+  {
+   "tag": "Taux",
+   "titre": "La BCE a relevé son taux de dépôt à 2,75 %",
+   "resume": "Troisième hausse de l'année décidée le 17 décembre face au choc énergétique, applicable depuis le 23 décembre ; l'inflation de la zone euro est retombée à 3,7 % en novembre. Prochaine réunion le 4 février, juste avant l'arrivée de Pablo Hernández de Cos à la présidence.",
+   "impact": "Le coût du crédit continue de monter tandis que les placements à court terme rémunèrent un peu mieux : à garder en tête pour expliquer les barèmes de janvier.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : environ 3,80 % sur 20 ans en décembre",
+   "resume": "Selon le courtier Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, en hausse de quelques centièmes sur un mois. Il faut désormais environ 3 585 € de revenus nets mensuels pour emprunter 240 000 € sur 25 ans.",
+   "impact": "La capacité d'emprunt des primo-accédants se resserre : vérifier les simulations des dossiers en cours avant de confirmer un montant à un client.",
+   "source": "Pretto",
+   "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Livret A : une hausse vers 2,6 % attendue au 1er février",
+   "resume": "Le Livret A est à 1,70 % et le LEP à 2,50 %. En appliquant la formule officielle, MoneyVox estime le Livret A à 2,60 % et le LEP à au moins 3,10 % au 1er février ; le gouvernement a déjà annoncé une hausse, mais le taux exact n'est pas fixé.",
+   "impact": "Parler d'une hausse probable sans promettre de taux précis tant que l'annonce officielle n'est pas faite, mi-janvier en général.",
    "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111863/la-banque-postale-une-amende-de-6-5-millions-euros-infligee-par-acpr"
+   "url": "https://www.moneyvox.fr/livret-a/actualites/111752/livret-a-lep-apres-fevrier-une-deuxieme-hausse-des-taux-est-elle-possible-en-2027"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : le Conseil constitutionnel saisi, la loi pas encore promulguée",
-   "resume": "Adoptée définitivement, la loi de finances 2027 fait l'objet de six saisines, dont une du Premier ministre. Sont notamment visés le plafonnement de l'abattement de 10 % sur les retraites, l'imposition rétroactive de certaines indemnités de rupture et le régime des amortissements en LMNP.",
-   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter ces mesures comme adoptées mais susceptibles d'être censurées, sans en tirer de conséquence fiscale ferme pour un client.",
+   "titre": "Budget 2027 : adopté, en attente du Conseil constitutionnel",
+   "resume": "Les lois de finances et de financement de la Sécurité sociale pour 2027 ont été adoptées par le Parlement, mais plusieurs saisines du Conseil constitutionnel, dont celle du Premier ministre le 21 décembre, retardent leur promulgation. Sont visés notamment le plafonnement de l'abattement de 10 % sur les retraites et l'amortissement en LMNP.",
+   "impact": "Présenter ces mesures fiscales comme adoptées mais encore susceptibles d'être censurées, sans en tirer de conséquence ferme pour un client.",
    "source": "Légifiscal",
-   "url": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Fusions-acquisitions : année record en vue en France, 2027 plus incertaine",
-   "resume": "Selon des chiffres Dealogic, les opérations concernant la France atteignaient 280 milliards de dollars fin novembre, un niveau qui pourrait dépasser le record de 2021. Les banquiers d'affaires jugent 2027 plus incertaine, entre faible croissance et élection présidentielle.",
-   "impact": "Contexte utile pour les clients actionnaires ou dirigeants d'entreprise : les rachats d'entreprises sont nombreux, mais l'environnement politique et économique peut ralentir les projets l'an prochain.",
-   "source": "MoneyVox (AFP)",
-   "url": "https://www.moneyvox.fr/banque/actualites/111875/banque-affaires-excellente-annee-pour-les-fusions-acquisitions-la-presidentielle-plane-sur-2027"
+   "url": "https://www.legifiscal.fr/la-matinale/2026-12-23.html"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
