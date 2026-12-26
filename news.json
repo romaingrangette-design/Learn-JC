@@ -1,7 +1,7 @@
 {
- "date": "2026-12-25",
- "titre": "Le point du matin · vendredi 25 décembre",
- "maj": "25/12/2026 à 7 h 41",
+ "date": "2026-12-26",
+ "titre": "Le point du matin · samedi 26 décembre",
+ "maj": "26/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -47,67 +47,67 @@
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "Le CAC 40 finit à 8 382 points avant la pause de Noël",
-   "resume": "Lors de la demi-séance du 24 décembre, l'indice parisien a gagné 0,32 %, aidé par la prolongation de six mois de la trêve douanière entre Washington et Pékin ; l'automobile (Renault, Stellantis) a mené la hausse. Sur la semaine, le CAC 40 progresse de près de 2,8 %.",
-   "impact": "La Bourse de Paris est fermée aujourd'hui et reprend lundi 28 décembre : un ordre passé d'ici là ne sera exécuté qu'à la réouverture.",
-   "source": "Boursorama",
-   "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec"
+   "titre": "Le CAC 40 aligne six séances de hausse avant la trêve",
+   "resume": "Jeudi 24 décembre, en séance écourtée, le CAC 40 a clôturé à 8 382,20 points (+0,32 %), soutenu par la prolongation jusqu'en juillet 2027 de la trêve commerciale sino-américaine. Les volumes sont restés faibles.",
+   "impact": "Euronext est fermé ce week-end : les ordres de bourse passés d'ici là ne seront exécutés qu'à la reprise, lundi 28 décembre.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html"
   },
   {
    "tag": "Paiements",
-   "titre": "Noël : les virements classiques à l'arrêt jusqu'au 28 décembre",
-   "resume": "Le système de règlement européen étant fermé les jours fériés, les virements SEPA classiques émis pendant le week-end de Noël ne sont traités qu'à la reprise. Le virement instantané, gratuit, reste disponible dans la plupart des banques.",
-   "impact": "Pour un client qui doit payer ou recevoir une somme pendant les fêtes, proposer le virement instantané plutôt que d'attendre un virement classique.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111856/virements-bancaires-de-noel-2026-voici-la-solution-pour-quils-arrivent-a-heure"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Bruxelles autorise le rachat de l'allemande IKB par Crédit Agricole",
-   "resume": "La Commission européenne a validé le 21 décembre, en procédure simplifiée, la prise de contrôle à 100 % d'IKB Deutsche Industriebank, banque des PME allemandes (14,3 Md€ de bilan), cédée par Lone Star. Elle n'y voit pas de problème de concurrence.",
-   "impact": "Une étape de plus dans le développement du groupe en Allemagne, utile à connaître si un client actionnaire ou un professionnel interroge sur la stratégie du groupe.",
-   "source": "Option Finance (Zonebourse)",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-21-bruxelles-approuve-le-rachat-dikb-par-credit-agricole.html"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Dès le 1er janvier, plus de contrat conclu par simple « oui » au téléphone",
-   "resume": "À partir du 1er janvier 2027, un contrat de banque ou d'assurance proposé par téléphone n'engage le client qu'après signature d'une offre écrite envoyée au préalable. Le délai de rétractation reste de 14 jours (30 jours en assurance vie).",
-   "impact": "Toute vente à distance par téléphone devra être suivie d'une offre écrite signée : sans signature, pas de contrat. À intégrer dès la reprise de janvier.",
-   "source": "Selectra",
-   "url": "https://selectra.info/finance/actualites/marche/souscription-telephone-2027-signature-banque"
-  },
-  {
-   "tag": "Taux",
-   "titre": "La BCE a relevé son taux de dépôt à 2,75 %",
-   "resume": "Troisième hausse de l'année décidée le 17 décembre face au choc énergétique, applicable depuis le 23 décembre ; l'inflation de la zone euro est retombée à 3,7 % en novembre. Prochaine réunion le 4 février, juste avant l'arrivée de Pablo Hernández de Cos à la présidence.",
-   "impact": "Le coût du crédit continue de monter tandis que les placements à court terme rémunèrent un peu mieux : à garder en tête pour expliquer les barèmes de janvier.",
-   "source": "Euronews",
-   "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : environ 3,80 % sur 20 ans en décembre",
-   "resume": "Selon le courtier Pretto, les taux moyens atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans, en hausse de quelques centièmes sur un mois. Il faut désormais environ 3 585 € de revenus nets mensuels pour emprunter 240 000 € sur 25 ans.",
-   "impact": "La capacité d'emprunt des primo-accédants se resserre : vérifier les simulations des dossiers en cours avant de confirmer un montant à un client.",
-   "source": "Pretto",
-   "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Livret A : une hausse vers 2,6 % attendue au 1er février",
-   "resume": "Le Livret A est à 1,70 % et le LEP à 2,50 %. En appliquant la formule officielle, MoneyVox estime le Livret A à 2,60 % et le LEP à au moins 3,10 % au 1er février ; le gouvernement a déjà annoncé une hausse, mais le taux exact n'est pas fixé.",
-   "impact": "Parler d'une hausse probable sans promettre de taux précis tant que l'annonce officielle n'est pas faite, mi-janvier en général.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/livret-a/actualites/111752/livret-a-lep-apres-fevrier-une-deuxieme-hausse-des-taux-est-elle-possible-en-2027"
+   "titre": "Nouvel An : virements classiques suspendus du 1er au 3 janvier",
+   "resume": "Comme à Noël, le système de règlement européen sera fermé le 1er janvier : les virements SEPA standard ne seront pas traités du vendredi 1er au dimanche 3 janvier et repartiront le lundi 4. Les virements instantanés et ceux entre comptes d'une même banque continuent de fonctionner.",
+   "impact": "Pour une échéance du début janvier (loyer, paiement important), conseiller d'émettre le virement vers le 30 décembre ou d'utiliser le virement instantané.",
+   "source": "LaBanque.org",
+   "url": "https://labanque.org/actualites/virements-standards-fetes-fin-annee"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : adopté, en attente du Conseil constitutionnel",
-   "resume": "Les lois de finances et de financement de la Sécurité sociale pour 2027 ont été adoptées par le Parlement, mais plusieurs saisines du Conseil constitutionnel, dont celle du Premier ministre le 21 décembre, retardent leur promulgation. Sont visés notamment le plafonnement de l'abattement de 10 % sur les retraites et l'amortissement en LMNP.",
-   "impact": "Présenter ces mesures fiscales comme adoptées mais encore susceptibles d'être censurées, sans en tirer de conséquence ferme pour un client.",
-   "source": "Légifiscal",
-   "url": "https://www.legifiscal.fr/la-matinale/2026-12-23.html"
+   "titre": "Budget 2027 : la décision du Conseil constitutionnel se fait attendre",
+   "resume": "Adoptées définitivement le 18 décembre, la loi de finances et la loi de financement de la Sécurité sociale pour 2027 ne sont toujours pas promulguées : neuf saisines sont en cours d'examen. Le Conseil a en principe jusqu'au 21 janvier, mais il a souvent statué avant le 31 décembre les années précédentes.",
+   "impact": "Tant que la décision n'est pas rendue, présenter les mesures fiscales 2027 comme adoptées mais pas encore en vigueur, et susceptibles d'être censurées.",
+   "source": "NosParlementaires",
+   "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Avoirs en déshérence : le budget prévoit un prélèvement de 40 %",
+   "resume": "Le texte adopté institue un prélèvement exceptionnel de 40 % sur les sommes oubliées déjà transférées à la Caisse des dépôts, calculé sur le solde au 31 décembre 2026. Cette mesure fait partie de celles contestées devant le Conseil constitutionnel.",
+   "impact": "Un client qui pense avoir un compte ou un contrat oublié peut vérifier dès maintenant sur Ciclade ; rester prudent sur l'application finale de la mesure.",
+   "source": "Meilleurtaux Placement",
+   "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/budget-2027-ou-en-est-on-et-quest-ce-qui-pourrait-changer-pour-votre-epargne.html"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "PER : derniers jours pour un versement déductible au titre de 2026",
+   "resume": "Les versements effectués avant le 31 décembre peuvent être déduits des revenus 2026 dans la limite du plafond indiqué sur l'avis d'impôt. Depuis 2026, les versements ne sont plus déductibles à partir de 70 ans et les plafonds non utilisés se reportent sur cinq ans.",
+   "impact": "Pour un client intéressé, vérifier son plafond et la date limite de prise en compte du versement chez l'assureur, sans promettre un gain fiscal qui dépend de sa situation.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/per-changements-2026-avant-31-decembre"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Nouveaux PEL : un taux révisé au 1er janvier",
+   "resume": "Le taux des PEL ouverts à partir du 1er janvier 2027 sera recalculé selon la formule officielle ; il est de 2 % brut aujourd'hui et MoneyVox l'attend au-dessus de 2,5 %. Le Livret A (1,70 %) et le LEP (2,50 %) ne bougeront, eux, qu'au 1er février.",
+   "impact": "Attendre la publication officielle du nouveau taux avant d'en parler comme acquis ; un PEL déjà ouvert conserve son taux d'origine.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111521/livret-a-assurance-vie-lep-le-barometre-de-decembre-2026-avant-le-gros-rebond-des-taux-debut-2027"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : de nouvelles hausses attendues début 2027",
+   "resume": "Après la hausse de la BCE du 17 décembre (taux de dépôt à 2,75 %), les courtiers anticipent une nouvelle remontée des taux immobiliers au premier trimestre, freinée par les objectifs commerciaux de début d'année. Plusieurs banques proposent déjà plus de 4 % sur 20 et 25 ans.",
+   "impact": "Pour les projets en cours, sécuriser rapidement les accords de principe et prévenir les clients que les barèmes de janvier pourraient être moins favorables.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/credit/actualites/111774/credit-immobilier-la-troisieme-hausse-de-la-bce-en-2026-va-amplifier-envolee-des-taux"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Multidétention de livrets : les banques ont jusqu'au 1er juillet",
+   "resume": "Un arrêté du 13 novembre 2026 renforce le contrôle des doublons sur l'épargne réglementée (Livret A, LDDS, PEL…). Entré en vigueur le 1er décembre, il laisse aux établissements jusqu'au 1er juillet 2027 pour s'y conformer.",
+   "impact": "Profiter des rendez-vous pour repérer les clients détenant un livret réglementé dans une autre banque et les inviter à régulariser.",
+   "source": "MoneyVox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111512/succes-de-wero-controle-des-livrets-a-et-budget-de-noel-les-3-infos-argent-du-jour"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
