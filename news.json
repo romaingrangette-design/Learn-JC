@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27",
- "titre": "Le point du matin · dimanche 27 décembre",
- "maj": "27/12/2026 à 7 h 39",
+ "date": "2026-12-28",
+ "titre": "Le point du matin · lundi 28 décembre",
+ "maj": "28/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
@@ -47,67 +47,59 @@
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "CAC 40 : reprise lundi après six hausses d'affilée",
-   "resume": "Le CAC 40 a fini la séance écourtée du 24 décembre à 8 382 points (+0,32 %), soit +4,6 % en six séances, portée notamment par les banques et Stellantis. Depuis janvier, il ne gagne qu'environ 2,9 %, loin de l'Euro Stoxx 50.",
-   "impact": "Euronext rouvre lundi 28 décembre ; la séance du 31 décembre sera écourtée, à anticiper pour les ordres de fin d'année.",
-   "source": "Upside",
-   "url": "https://www.upside24.com/articles/cac-40-cinq-hausses-avant-demi-seance-noel"
+   "titre": "Bourse de Paris : semaine courte après un rallye de Noël",
+   "resume": "Le CAC 40 a gagné 2,79 % sur la semaine de Noël et clôturé le 24 décembre à 8 382,20 points, mais ne progresse que d'environ 2,9 % depuis janvier, contre 8 % pour l'Euro Stoxx 50. Euronext fonctionne normalement du 28 au 30 décembre, ferme vers 14 h le 31 et reste fermé le 1er janvier.",
+   "impact": "Prévenir les clients qui veulent passer des ordres de fin d'année (PEA, compte-titres) que la dernière séance de 2026 est écourtée et que les volumes sont faibles.",
+   "source": "Le Conseil Patrimoine",
+   "url": "https://www.leconseilpatrimoine.fr/actualites/investissement/bourse/cac-40-semaine-28-decembre-2026/"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : toujours en attente du Conseil constitutionnel",
-   "resume": "Adoptées définitivement le 18 décembre, la loi de finances et la loi de financement de la Sécurité sociale pour 2027 n'étaient pas publiées au Journal officiel au 25 décembre. Plusieurs mesures fiscales contestées restent suspendues à la décision des Sages, dont la date n'est pas annoncée.",
-   "impact": "Présenter les nouvelles règles fiscales 2027 comme adoptées mais pas encore en vigueur, et susceptibles d'être censurées en tout ou partie.",
-   "source": "stephanelarue.com",
-   "url": "https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Intérêts 2026 des livrets : le Crédit Agricole crédite au 31 décembre",
-   "resume": "Les intérêts des livrets réglementés apparaîtront le 31 décembre au Crédit Agricole, au Crédit Mutuel et au CIC, et entre le 1er et le 6 janvier dans les autres grandes banques. La date de valeur reste en général le 31 décembre.",
-   "impact": "Rassurer les clients qui ne voient pas leurs intérêts dès le 1er janvier : un affichage tardif ne réduit pas leur rémunération.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/livret/actualites/111831/credit-agricole-sg-boursobank-banque-postale-quand-vos-interets-2026-seront-verses-sur-vos-livrets"
-  },
-  {
-   "tag": "Banque",
-   "titre": "Hausse des frais bancaires 2027 : refus possible jusqu'au 31 décembre",
-   "resume": "Plusieurs banques et caisses régionales relèvent leurs tarifs au 1er janvier, notamment la tenue de compte et les retraits hors réseau. Le client qui refuse une modification notifiée peut clôturer sans frais avant son entrée en vigueur.",
-   "impact": "Être prêt à expliquer la nouvelle grille tarifaire et à proposer une offre mieux adaptée aux clients qui contestent la hausse.",
-   "source": "Swigg",
-   "url": "https://www.swigg.fr/actu/frais-bancaires-2027-refuser-hausse-31-decembre"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : les courtiers anticipent de nouvelles hausses en 2027",
-   "resume": "Après le relèvement de ses taux directeurs le 17 décembre (taux de dépôt à 2,75 %), la BCE pèse sur le coût du crédit : environ 3,90 % sur 20 ans en décembre selon un courtier. De nouvelles hausses sont attendues au premier trimestre 2027.",
-   "impact": "Inciter les porteurs de projet à sécuriser rapidement leur dossier et vérifier leur capacité d'emprunt avec des taux un peu plus élevés.",
-   "source": "MySweetImmo",
-   "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-hausse-taux-bce-decembre-2026/"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Livret A : une remontée vers 2,5 % ou 2,6 % envisagée en février",
-   "resume": "Avec la hausse de l'inflation et des taux courts, plusieurs projections, dont celle de BPCE L'Observatoire, voient le Livret A passer de 1,7 % à 2,5-2,6 % au 1er février 2027. Le taux officiel ne sera calculé qu'en janvier et le gouvernement peut s'écarter de la formule.",
-   "impact": "Parler d'une hausse probable mais non confirmée ; ne pas présenter de chiffre comme acquis avant l'annonce officielle.",
-   "source": "JeChange",
-   "url": "https://www.jechange.fr/banques/news/livret-a-2-60-pourcent-1er-fevrier-2027-projection-bpce-inflation"
+   "titre": "Budget 2027 : décision du Conseil constitutionnel attendue avant le 1er janvier",
+   "resume": "Adoptée le 18 décembre, la loi de finances 2027 fait l'objet de six saisines (affaire 2026-919 DC) et ne peut pas être promulguée avant la décision des Sages. Sont notamment contestés le plafonnement de l'exonération des indemnités de rupture, le plafond d'amortissement en LMNP et la hausse de TVA sur la télévision.",
+   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter ces mesures fiscales comme adoptées mais pas encore applicables, et susceptibles d'être censurées.",
+   "source": "LégiFiscal",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html"
   },
   {
    "tag": "Réglementation",
-   "titre": "Retraites de base : revalorisation de 1,8 % prévue au 1er janvier",
-   "resume": "Les pensions du régime général doivent augmenter de 1,8 % au 1er janvier 2027, avec un premier versement revalorisé le 9 février. L'Agirc-Arrco a déjà été revalorisée de 1,4 % en novembre.",
-   "impact": "Utile pour les bilans budgétaires des clients retraités ; la mesure reste liée à la promulgation de la loi de financement de la Sécurité sociale.",
-   "source": "MoneyVox",
-   "url": "https://www.moneyvox.fr/retraite/actualites/111891/ma-retraite-carsat-va-etre-augmentee-pour-2027"
+   "titre": "Retraités : le plafond de l'abattement de 10 % contesté",
+   "resume": "Le budget 2027 ramène le plafond de l'abattement de 10 % sur les pensions à 1 000 € par foyer, contre 4 439 € auparavant. Des députés ont saisi le Conseil constitutionnel sur cette mesure, qui alourdirait l'impôt de nombreux retraités.",
+   "impact": "Pour les clients retraités, attendre la décision des Sages avant de chiffrer l'effet sur leur impôt ou leur budget.",
+   "source": "SeniorActu",
+   "url": "https://www.senioractu.com/Abattement-fiscal-des-retraites-le-plafond-de-1-000-conteste-devant-le-Conseil-constitutionnel-et-ce-qu-une-censure_a28586.html"
   },
   {
-   "tag": "Paiements",
-   "titre": "Nouvel An : virements classiques suspendus du 1er au 3 janvier",
-   "resume": "Le système de règlement européen sera fermé le 1er janvier : les virements SEPA standard ne seront traités qu'à partir du lundi 4 janvier. Les virements instantanés et internes à une même banque continuent de fonctionner.",
-   "impact": "Pour une échéance de début janvier, conseiller d'émettre le virement vers le 30 décembre ou d'utiliser le virement instantané.",
-   "source": "LaBanque.org",
-   "url": "https://labanque.org/actualites/virements-standards-fetes-fin-annee"
+   "tag": "Taux",
+   "titre": "PEL : 2,5 % brut pour les plans ouverts dès le 1er janvier",
+   "resume": "Le taux des PEL ouverts à partir du 1er janvier 2027 sera de 2,5 % brut, soit environ 1,75 % net après prélèvement forfaitaire. Les intérêts 2026 des livrets sont arrêtés au 31 décembre, et l'inflation de décembre, publiée le 15 janvier, fixera le taux du Livret A au 1er février.",
+   "impact": "Les clients qui hésitent à ouvrir un PEL peuvent comparer dès maintenant le taux 2027 avec les autres solutions d'épargne logement ou de précaution.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111879/livret-a-pel-taux-de-assurance-vie-le-calendrier-des-annonces-et-changements-de-janvier-2027"
+  },
+  {
+   "tag": "Taux",
+   "titre": "BCE : le taux de dépôt à 2,75 % depuis le 23 décembre",
+   "resume": "La hausse décidée le 17 décembre, troisième de l'année, est entrée en vigueur le 23 décembre : dépôt à 2,75 %, refinancement à 2,90 %. La prochaine réunion de politique monétaire est prévue le 4 février 2027.",
+   "impact": "Les nouveaux comptes à terme et produits indexés sur les taux courts suivent cette hausse, tandis que le coût du crédit reste orienté à la hausse.",
+   "source": "JeChange",
+   "url": "https://jechange.fr/credit/news/bce-taux-releves-0-25-point-17-decembre-credit-immobilier-livret-a"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Crédit immobilier : les 4 % sur 20 ans en vue début 2027",
+   "resume": "Les taux moyens tournent autour de 3,8 % sur 20 ans en décembre, et plusieurs banques, dont des caisses régionales, ont relevé leurs barèmes. Un courtier anticipe un passage au-dessus de 4 % sur 20 ans dès le premier trimestre 2027.",
+   "impact": "Pour les projets immobiliers en cours, mieux vaut sécuriser vite les accords de prêt et revérifier la capacité d'emprunt avec les nouveaux barèmes.",
+   "source": "Moneyvox",
+   "url": "https://moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Assurance-vie : des fonds en euros attendus près de 3 % pour 2026",
+   "resume": "Les spécialistes tablent sur un rendement moyen des fonds en euros entre 2,8 % et 3 % pour 2026, contre environ 2,6 % les deux années précédentes. Les premiers assureurs publient leurs taux dès début janvier.",
+   "impact": "Les clients interrogeront sur le rendement de leur contrat : rappeler que les taux 2026 ne sont pas encore connus et qu'ils sont bruts de prélèvements sociaux.",
+   "source": "Meilleurtaux Placement",
+   "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/fonds-en-euros-vers-un-rendement-proche-de-3-en-2026.html"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
