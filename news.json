@@ -1,13 +1,13 @@
 {
- "date": "2026-12-28",
- "titre": "Le point du matin · lundi 28 décembre",
- "maj": "28/12/2026 à 9 h 08",
+ "date": "2026-12-29",
+ "titre": "Le point du matin · mardi 29 décembre",
+ "maj": "29/12/2026 à 7 h 45",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 372,96 pts",
-   "variation": -0.11,
-   "note": "Ouverture du 28/12 · 9 h 00"
+   "valeur": "8 401,16 pts",
+   "variation": 0.23,
+   "note": "Clôture du 28/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -47,59 +47,51 @@
  "actus": [
   {
    "tag": "Bourse",
-   "titre": "Bourse de Paris : semaine courte après un rallye de Noël",
-   "resume": "Le CAC 40 a gagné 2,79 % sur la semaine de Noël et clôturé le 24 décembre à 8 382,20 points, mais ne progresse que d'environ 2,9 % depuis janvier, contre 8 % pour l'Euro Stoxx 50. Euronext fonctionne normalement du 28 au 30 décembre, ferme vers 14 h le 31 et reste fermé le 1er janvier.",
-   "impact": "Prévenir les clients qui veulent passer des ordres de fin d'année (PEA, compte-titres) que la dernière séance de 2026 est écourtée et que les volumes sont faibles.",
-   "source": "Le Conseil Patrimoine",
-   "url": "https://www.leconseilpatrimoine.fr/actualites/investissement/bourse/cac-40-semaine-28-decembre-2026/"
+   "titre": "Le CAC 40 aligne une septième séance de hausse",
+   "resume": "L'indice parisien a terminé lundi à 8 401,16 points (+0,23 %), malgré les frappes américaines sur Cuba et un repli de Wall Street. Thales a mené la cote, tandis que Stellantis et Renault ont reculé dans des volumes de fin d'année faibles.",
+   "impact": "Rappeler aux clients actifs en Bourse que la séance du 31 décembre est écourtée et que la Bourse est fermée le 1er janvier : les ordres de fin d'année sont à passer d'ici là.",
+   "source": "BFM Bourse",
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-faisant-fi-de-l-offensive-americaine-sur-cuba-et-des-craintes-sur-les-semi-conducteurs-le-cac-40-enchaine-une-septieme-hausse-consecutive-1176309.html"
+  },
+  {
+   "tag": "Taux",
+   "titre": "OAT à 10 ans stable autour de 4,70 %",
+   "resume": "Le rendement de l'emprunt d'État français à 10 ans est resté stable lundi à 4,70 %, contre 3,26 % pour son équivalent allemand. L'écart entre la France et l'Allemagne reste donc élevé.",
+   "impact": "Ce niveau des taux longs pèse sur le coût du crédit immobilier à taux fixe mais soutient le rendement des nouveaux placements obligataires et des fonds en euros.",
+   "source": "AFP",
+   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-legere-hausse-afp-dbf42d49ac9d62a654edfef3835f6b1952ba8c73"
   },
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : décision du Conseil constitutionnel attendue avant le 1er janvier",
-   "resume": "Adoptée le 18 décembre, la loi de finances 2027 fait l'objet de six saisines (affaire 2026-919 DC) et ne peut pas être promulguée avant la décision des Sages. Sont notamment contestés le plafonnement de l'exonération des indemnités de rupture, le plafond d'amortissement en LMNP et la hausse de TVA sur la télévision.",
-   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter ces mesures fiscales comme adoptées mais pas encore applicables, et susceptibles d'être censurées.",
-   "source": "LégiFiscal",
-   "url": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Retraités : le plafond de l'abattement de 10 % contesté",
-   "resume": "Le budget 2027 ramène le plafond de l'abattement de 10 % sur les pensions à 1 000 € par foyer, contre 4 439 € auparavant. Des députés ont saisi le Conseil constitutionnel sur cette mesure, qui alourdirait l'impôt de nombreux retraités.",
-   "impact": "Pour les clients retraités, attendre la décision des Sages avant de chiffrer l'effet sur leur impôt ou leur budget.",
-   "source": "SeniorActu",
-   "url": "https://www.senioractu.com/Abattement-fiscal-des-retraites-le-plafond-de-1-000-conteste-devant-le-Conseil-constitutionnel-et-ce-qu-une-censure_a28586.html"
-  },
-  {
-   "tag": "Taux",
-   "titre": "PEL : 2,5 % brut pour les plans ouverts dès le 1er janvier",
-   "resume": "Le taux des PEL ouverts à partir du 1er janvier 2027 sera de 2,5 % brut, soit environ 1,75 % net après prélèvement forfaitaire. Les intérêts 2026 des livrets sont arrêtés au 31 décembre, et l'inflation de décembre, publiée le 15 janvier, fixera le taux du Livret A au 1er février.",
-   "impact": "Les clients qui hésitent à ouvrir un PEL peuvent comparer dès maintenant le taux 2027 avec les autres solutions d'épargne logement ou de précaution.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111879/livret-a-pel-taux-de-assurance-vie-le-calendrier-des-annonces-et-changements-de-janvier-2027"
-  },
-  {
-   "tag": "Taux",
-   "titre": "BCE : le taux de dépôt à 2,75 % depuis le 23 décembre",
-   "resume": "La hausse décidée le 17 décembre, troisième de l'année, est entrée en vigueur le 23 décembre : dépôt à 2,75 %, refinancement à 2,90 %. La prochaine réunion de politique monétaire est prévue le 4 février 2027.",
-   "impact": "Les nouveaux comptes à terme et produits indexés sur les taux courts suivent cette hausse, tandis que le coût du crédit reste orienté à la hausse.",
-   "source": "JeChange",
-   "url": "https://jechange.fr/credit/news/bce-taux-releves-0-25-point-17-decembre-credit-immobilier-livret-a"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Crédit immobilier : les 4 % sur 20 ans en vue début 2027",
-   "resume": "Les taux moyens tournent autour de 3,8 % sur 20 ans en décembre, et plusieurs banques, dont des caisses régionales, ont relevé leurs barèmes. Un courtier anticipe un passage au-dessus de 4 % sur 20 ans dès le premier trimestre 2027.",
-   "impact": "Pour les projets immobiliers en cours, mieux vaut sécuriser vite les accords de prêt et revérifier la capacité d'emprunt avec les nouveaux barèmes.",
-   "source": "Moneyvox",
-   "url": "https://moneyvox.fr/credit/actualites/111460/credit-immobilier-les-taux-montent-encore-en-decembre-voici-les-nouvelles-conditions-des-banques"
+   "titre": "Budget 2027 : la décision du Conseil constitutionnel se fait attendre",
+   "resume": "Définitivement adoptée le 18 décembre, la loi de finances 2027 a fait l'objet de six saisines le 21 décembre, ce qui suspend sa promulgation. La décision pourrait tomber vers le 29 décembre en cas d'urgence demandée par le gouvernement, sinon d'ici fin janvier.",
+   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter les mesures fiscales (LMNP, abattement des retraités, épargne) comme adoptées mais susceptibles d'être censurées.",
+   "source": "Pierre Fiscale",
+   "url": "https://www.pierrefiscale.fr/actualite/budget-2027-conseil-constitutionnel-saisine-immobilier/"
   },
   {
    "tag": "Banque",
-   "titre": "Assurance-vie : des fonds en euros attendus près de 3 % pour 2026",
-   "resume": "Les spécialistes tablent sur un rendement moyen des fonds en euros entre 2,8 % et 3 % pour 2026, contre environ 2,6 % les deux années précédentes. Les premiers assureurs publient leurs taux dès début janvier.",
-   "impact": "Les clients interrogeront sur le rendement de leur contrat : rappeler que les taux 2026 ne sont pas encore connus et qu'ils sont bruts de prélèvements sociaux.",
+   "titre": "Frais bancaires 2027 : jusqu'au 31 décembre pour refuser les hausses",
+   "resume": "Plusieurs banques augmentent leurs tarifs au 1er janvier, notamment les frais de tenue de compte et de retrait hors réseau. Un client qui n'a pas contesté avant la date d'effet est réputé avoir accepté les nouvelles conditions.",
+   "impact": "Des clients peuvent appeler cette semaine au sujet de la nouvelle brochure tarifaire : connaître les évolutions de sa caisse régionale et les offres groupées qui peuvent limiter la hausse.",
+   "source": "Swigg",
+   "url": "https://www.swigg.fr/actu/frais-bancaires-2027-refuser-hausse-31-decembre"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Livret A : hausse attendue vers 2,5 % à 2,6 % le 1er février",
+   "resume": "Selon les projections, le taux du Livret A pourrait passer de 1,7 % à environ 2,5 ou 2,6 % au 1er février 2027, le calcul définitif dépendant de l'inflation et du taux €STR publiés en janvier. Le relèvement du plafond, aujourd'hui de 22 950 €, a été annoncé mais son montant n'est pas encore fixé.",
+   "impact": "Présenter ces chiffres comme des prévisions : ni le nouveau taux ni le nouveau plafond ne sont officiels à ce jour.",
    "source": "Meilleurtaux Placement",
-   "url": "https://placement.meilleurtaux.com/assurance-vie/actualites/2026-decembre/fonds-en-euros-vers-un-rendement-proche-de-3-en-2026.html"
+   "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-novembre/livret-a-plafond-releve-entre-25000-30-000eur-1er-fevrier-2027-ce-qui-est-acte.html"
+  },
+  {
+   "tag": "Bourse",
+   "titre": "Semi-conducteurs : Washington durcit les exportations vers la Chine",
+   "resume": "Une loi américaine étendant les restrictions d'exportation de puces vers la Chine aux équipements de fabrication est entrée en vigueur, et Pékin menace de répliquer. STMicroelectronics a reculé lundi à Paris.",
+   "impact": "Les clients exposés aux fonds technologiques ou aux valeurs de semi-conducteurs peuvent connaître plus de volatilité : utile de rappeler l'intérêt de la diversification.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111912/7e-seance-de-hausse-pour-le-cac-40-le-journal-de-la-bourse-du-lundi-28-decembre-2026"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
