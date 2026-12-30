@@ -1,13 +1,13 @@
 {
- "date": "2026-12-29",
- "titre": "Le point du matin · mardi 29 décembre",
- "maj": "29/12/2026 à 9 h 09",
+ "date": "2026-12-30",
+ "titre": "Le point du matin · mercredi 30 décembre",
+ "maj": "30/12/2026 à 7 h 40",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 415,73 pts",
-   "variation": 0.17,
-   "note": "Ouverture du 29/12 · 9 h 06"
+   "valeur": "8 396,09 pts",
+   "variation": -0.06,
+   "note": "Clôture du 29/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
@@ -46,52 +46,68 @@
  ],
  "actus": [
   {
+   "tag": "Politique",
+   "titre": "Budget 2027 : le Conseil constitutionnel doit trancher ce mercredi",
+   "resume": "Les décisions sur la loi de finances et la loi de financement de la Sécurité sociale pour 2027, adoptées le 18 décembre et visées par onze saisines, sont attendues ce 30 décembre, en vue d'une promulgation avant la fin de l'année. Parmi les points contestés figure la fiscalité des indemnités de licenciement.",
+   "impact": "Tant que la décision n'est pas rendue et les lois publiées, présenter les mesures fiscales touchant l'épargne et les placements comme adoptées mais pas encore en vigueur.",
+   "source": "Moneyvox (AFP)",
+   "url": "https://www.moneyvox.fr/actu/111909/budgets-les-decisions-du-conseil-constitutionnel-attendues-mercredi"
+  },
+  {
    "tag": "Bourse",
-   "titre": "Le CAC 40 aligne une septième séance de hausse",
-   "resume": "L'indice parisien a terminé lundi à 8 401,16 points (+0,23 %), malgré les frappes américaines sur Cuba et un repli de Wall Street. Thales a mené la cote, tandis que Stellantis et Renault ont reculé dans des volumes de fin d'année faibles.",
-   "impact": "Rappeler aux clients actifs en Bourse que la séance du 31 décembre est écourtée et que la Bourse est fermée le 1er janvier : les ordres de fin d'année sont à passer d'ici là.",
+   "titre": "Le CAC 40 marque une pause après sept hausses d'affilée",
+   "resume": "L'indice parisien a fini mardi à 8 396,09 points (-0,06 %) dans des volumes de fin d'année réduits. TotalEnergies a mené la hausse (+1 %), Danone a le plus reculé (-1,4 %).",
+   "impact": "Pour les clients investis en actions, l'année se termine sur une progression modeste de l'indice : l'occasion de faire un point sur leur PEA ou compte-titres avant les arbitrages de début d'année.",
    "source": "BFM Bourse",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-faisant-fi-de-l-offensive-americaine-sur-cuba-et-des-craintes-sur-les-semi-conducteurs-le-cac-40-enchaine-une-septieme-hausse-consecutive-1176309.html"
+   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html"
   },
   {
    "tag": "Taux",
-   "titre": "OAT à 10 ans stable autour de 4,70 %",
-   "resume": "Le rendement de l'emprunt d'État français à 10 ans est resté stable lundi à 4,70 %, contre 3,26 % pour son équivalent allemand. L'écart entre la France et l'Allemagne reste donc élevé.",
-   "impact": "Ce niveau des taux longs pèse sur le coût du crédit immobilier à taux fixe mais soutient le rendement des nouveaux placements obligataires et des fonds en euros.",
-   "source": "AFP",
-   "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-legere-hausse-afp-dbf42d49ac9d62a654edfef3835f6b1952ba8c73"
+   "titre": "Taux d'usure en hausse au 1er janvier 2027",
+   "resume": "Le plafond légal pour un crédit immobilier à taux fixe de 20 ans et plus passe de 5,40 % à 5,53 % (assurance et frais compris), et celui des prêts relais de 6,49 % à 6,64 %. Ces seuils, publiés au Journal officiel du 27 décembre, valent jusqu'au 31 mars 2027.",
+   "impact": "Un peu plus de marge pour les dossiers proches du seuil, notamment avec une assurance emprunteur chère ; c'est la date d'émission de l'offre de prêt qui compte.",
+   "source": "JeChange",
+   "url": "https://www.jechange.fr/credit/news/taux-usure-1er-janvier-2027-credit-immobilier-5-53-pourcent-25-ans"
   },
   {
-   "tag": "Politique",
-   "titre": "Budget 2027 : la décision du Conseil constitutionnel se fait attendre",
-   "resume": "Définitivement adoptée le 18 décembre, la loi de finances 2027 a fait l'objet de six saisines le 21 décembre, ce qui suspend sa promulgation. La décision pourrait tomber vers le 29 décembre en cas d'urgence demandée par le gouvernement, sinon d'ici fin janvier.",
-   "impact": "Tant que la décision n'est pas rendue et la loi publiée, présenter les mesures fiscales (LMNP, abattement des retraités, épargne) comme adoptées mais susceptibles d'être censurées.",
-   "source": "Pierre Fiscale",
-   "url": "https://www.pierrefiscale.fr/actualite/budget-2027-conseil-constitutionnel-saisine-immobilier/"
+   "tag": "Taux",
+   "titre": "Livret A et LEP : vers une hausse au 1er février",
+   "resume": "Selon la formule réglementaire, le Livret A pourrait passer de 1,70 % à 2,60 % et le LEP de 2,50 % à environ 3,10 % au 1er février 2027. Ce ne sont que des estimations : le taux sera fixé après l'inflation de décembre, publiée mi-janvier par l'Insee.",
+   "impact": "Rester prudent face aux clients qui demandent le futur taux : il n'est pas officiel, mais c'est un bon moment pour vérifier l'éligibilité au LEP des clients modestes.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111911/hausse-du-taux-du-lep-credit-immobilier-plus-cher-frais-bancaires-harmonises-les-3-infos-du-jour"
+  },
+  {
+   "tag": "Taux",
+   "titre": "PEL : 2,5 % brut pour les plans ouverts dès le 1er janvier",
+   "resume": "Les plans d'épargne logement ouverts à partir du 1er janvier 2027 rapporteront 2,5 % brut, contre 2 % aujourd'hui, soit 1,75 % net après prélèvement forfaitaire. Les intérêts 2026 des livrets sont arrêtés au 31 décembre.",
+   "impact": "Un client qui envisage un PEL a intérêt à l'ouvrir en janvier plutôt que ces derniers jours de décembre ; les plans existants gardent leur taux.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/placement/actualites/111879/livret-a-pel-taux-de-assurance-vie-le-calendrier-des-annonces-et-changements-de-janvier-2027"
   },
   {
    "tag": "Banque",
-   "titre": "Frais bancaires 2027 : jusqu'au 31 décembre pour refuser les hausses",
-   "resume": "Plusieurs banques augmentent leurs tarifs au 1er janvier, notamment les frais de tenue de compte et de retrait hors réseau. Un client qui n'a pas contesté avant la date d'effet est réputé avoir accepté les nouvelles conditions.",
-   "impact": "Des clients peuvent appeler cette semaine au sujet de la nouvelle brochure tarifaire : connaître les évolutions de sa caisse régionale et les offres groupées qui peuvent limiter la hausse.",
-   "source": "Swigg",
-   "url": "https://www.swigg.fr/actu/frais-bancaires-2027-refuser-hausse-31-decembre"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Livret A : hausse attendue vers 2,5 % à 2,6 % le 1er février",
-   "resume": "Selon les projections, le taux du Livret A pourrait passer de 1,7 % à environ 2,5 ou 2,6 % au 1er février 2027, le calcul définitif dépendant de l'inflation et du taux €STR publiés en janvier. Le relèvement du plafond, aujourd'hui de 22 950 €, a été annoncé mais son montant n'est pas encore fixé.",
-   "impact": "Présenter ces chiffres comme des prévisions : ni le nouveau taux ni le nouveau plafond ne sont officiels à ce jour.",
-   "source": "Meilleurtaux Placement",
-   "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-novembre/livret-a-plafond-releve-entre-25000-30-000eur-1er-fevrier-2027-ce-qui-est-acte.html"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Semi-conducteurs : Washington durcit les exportations vers la Chine",
-   "resume": "Une loi américaine étendant les restrictions d'exportation de puces vers la Chine aux équipements de fabrication est entrée en vigueur, et Pékin menace de répliquer. STMicroelectronics a reculé lundi à Paris.",
-   "impact": "Les clients exposés aux fonds technologiques ou aux valeurs de semi-conducteurs peuvent connaître plus de volatilité : utile de rappeler l'intérêt de la diversification.",
+   "titre": "Crédit immobilier : des taux toujours orientés à la hausse",
+   "resume": "Le taux moyen des crédits immobiliers est passé de 3,19 % en janvier à 3,66 % fin novembre. BPCE s'attend à environ 4,25 % au troisième trimestre 2027.",
+   "impact": "Les emprunteurs qui hésitent doivent savoir que la tendance reste haussière : utile pour cadrer les simulations et les délais de décision.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111912/7e-seance-de-hausse-pour-le-cac-40-le-journal-de-la-bourse-du-lundi-28-decembre-2026"
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111911/hausse-du-taux-du-lep-credit-immobilier-plus-cher-frais-bancaires-harmonises-les-3-infos-du-jour"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Frais bancaires des professionnels : des intitulés communs au 1er janvier",
+   "resume": "Un décret publié le 23 décembre impose aux banques des noms identiques pour 59 produits et services destinés aux professionnels et associations à partir du 1er janvier 2027. Il n'y a ni plafond ni baisse de tarifs.",
+   "impact": "Les plaquettes tarifaires pros changent de vocabulaire : les clients professionnels pourront comparer plus facilement les offres entre banques.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111911/hausse-du-taux-du-lep-credit-immobilier-plus-cher-frais-bancaires-harmonises-les-3-infos-du-jour"
+  },
+  {
+   "tag": "Banque",
+   "titre": "Société Générale poursuit sa progression en Bourse",
+   "resume": "L'action Société Générale a gagné 0,70 % mardi, à 70,95 €. Son programme de rachat d'actions de 1,25 milliard d'euros, annoncé début décembre, est réalisé à 43 %.",
+   "impact": "Les valeurs bancaires restent bien orientées en fin d'année : un sujet qui peut revenir dans les échanges avec les clients actionnaires.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
