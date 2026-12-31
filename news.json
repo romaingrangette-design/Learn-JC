@@ -1,13 +1,13 @@
 {
  "date": "2026-12-31",
  "titre": "Le point du matin · jeudi 31 décembre",
- "maj": "31/12/2026 à 7 h 40",
+ "maj": "31/12/2026 à 9 h 07",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 405,01 pts",
-   "variation": 0.11,
-   "note": "Clôture du 30/12"
+   "valeur": "8 368,47 pts",
+   "variation": -0.43,
+   "note": "Ouverture du 31/12 · 9 h 00"
   },
   {
    "nom": "Crédit Agricole S.A.",
