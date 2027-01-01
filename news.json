@@ -1,19 +1,19 @@
 {
- "date": "2026-12-31",
- "titre": "Le point du matin · jeudi 31 décembre",
- "maj": "31/12/2026 à 9 h 08",
+ "date": "2027-01-01",
+ "titre": "Le point du matin · vendredi 1er janvier",
+ "maj": "01/01/2027 à 7 h 45",
  "marches": [
   {
    "nom": "CAC 40",
-   "valeur": "8 368,47 pts",
-   "variation": -0.43,
-   "note": "Ouverture du 31/12 · 9 h 00"
+   "valeur": "8 378 pts",
+   "variation": -0.32,
+   "note": "Clôture du 31/12"
   },
   {
    "nom": "Crédit Agricole S.A.",
-   "valeur": "15,88 €",
-   "variation": -0.16,
-   "note": "Ouverture du 31/12 · 9 h 07"
+   "valeur": "15,90 €",
+   "variation": -0.03,
+   "note": "Clôture du 31/12"
   },
   {
    "zone": "Europe",
@@ -47,67 +47,67 @@
  "actus": [
   {
    "tag": "Politique",
-   "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel",
-   "resume": "Saisi sur la loi de finances 2027, le Conseil constitutionnel a rendu sa décision le 30 décembre : il valide les principales mesures fiscales, dont le plafonnement de l'exonération des indemnités de rupture et le plafond de 1 000 € de l'abattement de 10 % sur les pensions, et censure huit dispositions, surtout pour vice de procédure. La loi peut désormais être promulguée.",
-   "impact": "Les mesures validées s'appliqueront une fois la loi publiée au Journal officiel : attendre cette publication avant de présenter un changement fiscal comme en vigueur.",
-   "source": "LegiFiscal",
-   "url": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
+   "titre": "La loi de finances 2027 est promulguée et publiée",
+   "resume": "Validée pour l'essentiel par le Conseil constitutionnel le 30 décembre, la loi n° 2026-1330 de finances pour 2027 a été promulguée et publiée au Journal officiel le 31 décembre. Huit articles du budget et trois de la loi de financement de la Sécurité sociale ont été censurés.",
+   "impact": "Les mesures fiscales du budget sont désormais en vigueur : on peut en parler aux clients comme adoptées, en vérifiant le détail de chaque article.",
+   "source": "budget.gouv.fr",
+   "url": "https://www.budget.gouv.fr/reperes/budget_etat/articles/LFI_2027_promulgu%C3%A9e"
+  },
+  {
+   "tag": "Taux",
+   "titre": "PEL : 2,50 % pour les plans ouverts dès aujourd'hui",
+   "resume": "Les PEL ouverts à partir du 1er janvier 2027 rapportent 2,50 % brut, contre 2 % auparavant ; les plans déjà ouverts conservent leur taux d'origine. Le Livret A reste à 1,7 % jusqu'à sa prochaine révision du 1er février.",
+   "impact": "Un PEL ouvert maintenant devient plus attractif : un argument à présenter aux clients qui épargnent en vue d'un projet immobilier.",
+   "source": "economie.gouv.fr",
+   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
+  },
+  {
+   "tag": "Taux",
+   "titre": "Taux d'usure : plafond relevé à 5,53 % au 1er janvier",
+   "resume": "La Banque de France relève les taux d'usure applicables à partir du 1er janvier 2027 ; pour les crédits immobiliers à taux fixe de 20 ans et plus, le plafond passe à 5,53 %, assurance et frais compris.",
+   "impact": "Des dossiers refusés en décembre pour dépassement du TAEG maximal peuvent être réétudiés : revoir les demandes en attente.",
+   "source": "France Épargne",
+   "url": "https://www.france-epargne.fr/news/taux-dusure-le-plafond-du-credit-immobilier-monte-moins-que-prevu-au-1er-janvier-2027"
   },
   {
    "tag": "Réglementation",
-   "titre": "LMNP : l'amortissement plafonné à partir de 2027",
-   "resume": "La loi de finances 2027 validée limite l'amortissement des locations meublées à 2,5 % par an et 10 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Les amortissements non déduits à partir de 2027 ne pourront plus être reportés.",
-   "impact": "Les clients investisseurs en location meublée verront la fiscalité de leurs loyers changer : les orienter vers leur expert-comptable ou conseiller fiscal pour mesurer l'effet.",
-   "source": "LegiFiscal",
-   "url": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Dons d'argent : un abattement exceptionnel de 70 000 € en 2027",
-   "resume": "Le budget 2027 relève temporairement l'exonération des dons familiaux de sommes d'argent à 70 000 € pour l'année, au lieu de 31 865 € habituellement. Cumulé avec l'abattement classique de 100 000 €, un parent pourrait transmettre jusqu'à 170 000 € par enfant.",
-   "impact": "Sujet attendu chez les clients qui préparent une transmission : vérifier les conditions définitives dans le texte publié avant tout rendez-vous patrimonial.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027"
+   "titre": "Avoirs en déshérence : prélèvement exceptionnel de 40 %",
+   "resume": "Au 1er janvier 2027, l'État prélève 40 % des sommes non réclamées détenues par la Caisse des dépôts au 31 décembre 2026 (comptes inactifs, assurance-vie non réclamée). Les titulaires qui se manifestent dans les délais restent intégralement remboursés, avec intérêts.",
+   "impact": "Rappeler aux clients de vérifier sur Ciclade s'ils ont des avoirs oubliés et de tenir à jour les bénéficiaires de leurs contrats.",
+   "source": "economie.gouv.fr",
+   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
   },
   {
    "tag": "Bourse",
-   "titre": "Dernière séance de l'année écourtée pour le CAC 40",
-   "resume": "Le CAC 40 a fini mercredi en hausse de 0,11 %, à 8 405 points, après avoir touché un plus haut de trois mois. La Bourse de Paris ferme ce jeudi à 14 h ; l'indice gagne environ 3 % sur 2026, la plus faible progression des grands indices européens.",
-   "impact": "Une année modeste pour la Bourse de Paris : de quoi éclairer les relevés annuels de PEA et de comptes-titres que les clients vont recevoir.",
+   "titre": "Le CAC 40 finit 2026 sur un gain modeste de 2,8 %",
+   "resume": "Pour sa dernière séance, écourtée, le CAC 40 a cédé 0,32 % à 8 378 points ; sur l'année, il gagne 2,80 % (6,15 % dividendes réinvestis), loin derrière le DAX et Milan. Le pétrole a fortement monté sur fond de tensions avec l'Iran.",
+   "impact": "Pour les bilans annuels des portefeuilles, la place de Paris a nettement sous-performé ses voisines européennes : utile pour expliquer des performances contrastées.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026"
+   "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
   },
   {
-   "tag": "Taux",
-   "titre": "Taux longs sous pression en fin d'année",
-   "resume": "Le rendement de l'emprunt d'État américain à 10 ans dépasse 5 % et l'écart entre les taux français et allemands à 10 ans tourne autour de 1,45 point. Le marché anticipe une nouvelle hausse des taux de la Fed fin janvier.",
-   "impact": "Des taux longs élevés pèsent sur le coût du crédit immobilier : rester prudent sur les simulations de taux proposées aux emprunteurs.",
-   "source": "XTB",
-   "url": "https://www.xtb.com/fr/analyses-marches/cac-40-plus-haut-3-mois-kering-30-12-2026"
-  },
-  {
-   "tag": "Taux",
-   "titre": "PEL : nouveau taux demain, les plans de 2012 fermeront en 2027",
-   "resume": "Les PEL ouverts à partir du 1er janvier 2027 devraient rapporter 2,5 % brut, contre 2 % pour ceux ouverts en 2026. Les PEL ouverts en 2012 atteindront 15 ans et seront clôturés d'ici fin 2027, avec perte des droits à prêt.",
-   "impact": "Repérer les clients détenteurs d'un PEL de 2012 pour anticiper le transfert de l'épargne et, s'ils ont un projet immobilier, l'usage des droits à prêt.",
+   "tag": "Groupe",
+   "titre": "Crédit Agricole S.A. recule de 9,4 % en 2026",
+   "resume": "L'action Crédit Agricole S.A. a terminé l'année à 15,90 €, contre 17,55 € fin 2025, quand BNP Paribas gagnait près de 20 % sur la même période.",
+   "impact": "Des clients actionnaires du groupe peuvent poser la question : rester factuel sur l'évolution du cours, sans recommandation d'achat ou de vente.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Assurance-vie : des fonds euros attendus autour de 2,9 % pour 2026",
-   "resume": "Les spécialistes prévoient un rendement moyen des fonds en euros d'environ 2,9 % brut pour 2026, contre 2,63 % en 2025. Les premiers assureurs commencent à publier leurs taux, comme MACSF à 3,40 %.",
-   "impact": "Les annonces des assureurs vont s'enchaîner en janvier : bien distinguer rendement brut et net de frais et de prélèvements dans les échanges avec les clients.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/placement/actualites/111881/pel-per-dons-argent-livret-a-tout-ce-qui-change-pour-votre-epargne-en-2027"
+   "url": "https://www.moneyvox.fr/banque/actualites/111941/cac-40-bnp-paribas-en-forte-hausse-chute-du-credit-agricole-voici-les-performances-des-banques-en-2026"
   },
   {
    "tag": "Paiements",
-   "titre": "Pas de virements standards traités le 1er janvier",
-   "resume": "Comme chaque année, le 1er janvier est un jour de fermeture des systèmes de paiement européens : les virements classiques émis ce jour-là ne seront traités qu'au jour ouvré suivant.",
-   "impact": "Prévenir les clients qui attendent un salaire, une pension ou un paiement autour du 1er janvier d'un possible décalage d'un jour.",
-   "source": "La Banque (FBF)",
+   "titre": "Virements standards en pause jusqu'à lundi 4 janvier",
+   "resume": "Le système de paiement TARGET étant fermé le 1er janvier, les virements standards entre banques émis du 1er au 3 janvier ne seront traités qu'à partir du lundi 4. Les virements instantanés fonctionnent normalement.",
+   "impact": "Pour un paiement urgent ce week-end, orienter les clients vers le virement instantané ou un virement entre comptes de la même banque.",
+   "source": "LaBanque.org",
    "url": "https://labanque.org/actualites/virements-standards-fetes-fin-annee"
+  },
+  {
+   "tag": "Réglementation",
+   "titre": "Impots.gouv.fr suspendu jusqu'au 4 janvier",
+   "resume": "La DGFiP a coupé préventivement ses services en ligne, espaces particulier et professionnel compris, jusqu'au lundi 4 janvier, en raison de cyberattaques répétées. Une tolérance est prévue pour les paiements concernés.",
+   "impact": "Les clients ne pourront pas télécharger d'avis d'imposition ce week-end : prévoir ce délai pour les dossiers de crédit qui en ont besoin.",
+   "source": "Moneyvox",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111946/performance-des-banques-du-cac-40-site-des-impots-inaccessible-les-3-infos-argent-du-jour"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
