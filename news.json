@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01",
- "titre": "Le point du matin · vendredi 1er janvier",
- "maj": "01/01/2027 à 7 h 45",
+ "date": "2027-01-02",
+ "titre": "Le point du matin · samedi 2 janvier",
+ "maj": "02/01/2027 à 7 h 41",
  "marches": [
   {
    "nom": "CAC 40",
@@ -46,52 +46,20 @@
  ],
  "actus": [
   {
-   "tag": "Politique",
-   "titre": "La loi de finances 2027 est promulguée et publiée",
-   "resume": "Validée pour l'essentiel par le Conseil constitutionnel le 30 décembre, la loi n° 2026-1330 de finances pour 2027 a été promulguée et publiée au Journal officiel le 31 décembre. Huit articles du budget et trois de la loi de financement de la Sécurité sociale ont été censurés.",
-   "impact": "Les mesures fiscales du budget sont désormais en vigueur : on peut en parler aux clients comme adoptées, en vérifiant le détail de chaque article.",
-   "source": "budget.gouv.fr",
-   "url": "https://www.budget.gouv.fr/reperes/budget_etat/articles/LFI_2027_promulgu%C3%A9e"
+   "tag": "Taux",
+   "titre": "Crédit immobilier : les taux repartent en hausse en janvier",
+   "resume": "Selon l'observatoire PAP et le courtier Vousfinancer, les barèmes progressent de 0,05 à 0,10 point en ce début d'année, avec un taux moyen d'environ 3,40 % sur 20 ans. Aucune baisse nette n'est attendue à court terme.",
+   "impact": "Prévenir les clients en projet que les simulations de décembre peuvent ne plus tenir et refaire les calculs avec les barèmes de janvier.",
+   "source": "PAP",
+   "url": "https://www.pap.fr/actualites/credit-immobilier-en-janvier-les-taux-bondissent-au-dessus-des/a29427"
   },
   {
    "tag": "Taux",
-   "titre": "PEL : 2,50 % pour les plans ouverts dès aujourd'hui",
-   "resume": "Les PEL ouverts à partir du 1er janvier 2027 rapportent 2,50 % brut, contre 2 % auparavant ; les plans déjà ouverts conservent leur taux d'origine. Le Livret A reste à 1,7 % jusqu'à sa prochaine révision du 1er février.",
-   "impact": "Un PEL ouvert maintenant devient plus attractif : un argument à présenter aux clients qui épargnent en vue d'un projet immobilier.",
-   "source": "economie.gouv.fr",
-   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
-  },
-  {
-   "tag": "Taux",
-   "titre": "Taux d'usure : plafond relevé à 5,53 % au 1er janvier",
-   "resume": "La Banque de France relève les taux d'usure applicables à partir du 1er janvier 2027 ; pour les crédits immobiliers à taux fixe de 20 ans et plus, le plafond passe à 5,53 %, assurance et frais compris.",
-   "impact": "Des dossiers refusés en décembre pour dépassement du TAEG maximal peuvent être réétudiés : revoir les demandes en attente.",
-   "source": "France Épargne",
-   "url": "https://www.france-epargne.fr/news/taux-dusure-le-plafond-du-credit-immobilier-monte-moins-que-prevu-au-1er-janvier-2027"
-  },
-  {
-   "tag": "Réglementation",
-   "titre": "Avoirs en déshérence : prélèvement exceptionnel de 40 %",
-   "resume": "Au 1er janvier 2027, l'État prélève 40 % des sommes non réclamées détenues par la Caisse des dépôts au 31 décembre 2026 (comptes inactifs, assurance-vie non réclamée). Les titulaires qui se manifestent dans les délais restent intégralement remboursés, avec intérêts.",
-   "impact": "Rappeler aux clients de vérifier sur Ciclade s'ils ont des avoirs oubliés et de tenir à jour les bénéficiaires de leurs contrats.",
-   "source": "economie.gouv.fr",
-   "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
-  },
-  {
-   "tag": "Bourse",
-   "titre": "Le CAC 40 finit 2026 sur un gain modeste de 2,8 %",
-   "resume": "Pour sa dernière séance, écourtée, le CAC 40 a cédé 0,32 % à 8 378 points ; sur l'année, il gagne 2,80 % (6,15 % dividendes réinvestis), loin derrière le DAX et Milan. Le pétrole a fortement monté sur fond de tensions avec l'Iran.",
-   "impact": "Pour les bilans annuels des portefeuilles, la place de Paris a nettement sous-performé ses voisines européennes : utile pour expliquer des performances contrastées.",
+   "titre": "LEP et Livret A : hausse attendue au 1er février",
+   "resume": "D'après la formule réglementaire, le LEP pourrait passer de 2,50 % à environ 3,10 % et le Livret A de 1,70 % à environ 2,60 % au 1er février. Ce sont des estimations : les taux officiels ne sont pas encore fixés.",
+   "impact": "Rappeler aux clients éligibles au LEP qu'il reste le livret réglementé le mieux rémunéré, sans annoncer de taux comme acquis.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
-  },
-  {
-   "tag": "Groupe",
-   "titre": "Crédit Agricole S.A. recule de 9,4 % en 2026",
-   "resume": "L'action Crédit Agricole S.A. a terminé l'année à 15,90 €, contre 17,55 € fin 2025, quand BNP Paribas gagnait près de 20 % sur la même période.",
-   "impact": "Des clients actionnaires du groupe peuvent poser la question : rester factuel sur l'évolution du cours, sans recommandation d'achat ou de vente.",
-   "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/banque/actualites/111941/cac-40-bnp-paribas-en-forte-hausse-chute-du-credit-agricole-voici-les-performances-des-banques-en-2026"
+   "url": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027"
   },
   {
    "tag": "Paiements",
@@ -102,12 +70,44 @@
    "url": "https://labanque.org/actualites/virements-standards-fetes-fin-annee"
   },
   {
+   "tag": "Taux",
+   "titre": "BCE : taux de dépôt à 2,75 %, prochaine réunion le 4 février",
+   "resume": "Après sa troisième hausse de 2026, la BCE maintient son taux de dépôt à 2,75 % face à une inflation de 3,7 % en novembre. Pablo Hernández de Cos doit succéder à Christine Lagarde le 8 février.",
+   "impact": "Le coût du crédit reste orienté à la hausse, tandis que les placements de trésorerie (comptes à terme, fonds euros) gardent des rendements soutenus.",
+   "source": "Euronews",
+   "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "Frais de tenue de compte relevés dans plusieurs caisses régionales",
+   "resume": "Depuis le 1er janvier, plusieurs caisses régionales du Crédit Agricole appliquent des frais de tenue de compte plus élevés, jusqu'à +44 % pour les Savoie (26 € par an). La hausse moyenne nationale est de 3,7 % selon l'Observatoire des tarifs bancaires.",
+   "impact": "S'attendre à des questions sur les relevés de janvier : savoir expliquer la grille tarifaire de sa caisse et les offres groupées adaptées.",
+   "source": "Selectra",
+   "url": "https://selectra.info/finance/actualites/marche/frais-tenue-compte-2027-hausse-44-pourcent-caisses"
+  },
+  {
+   "tag": "Groupe",
+   "titre": "Crédit Agricole S.A. rembourse 750 M€ d'obligations le 12 janvier",
+   "resume": "Crédit Agricole S.A. rembourse par anticipation la totalité d'une émission d'obligations senior non préférées de 750 millions d'euros émise en janvier 2022. Le remboursement interviendra le 12 janvier.",
+   "impact": "Opération de gestion courante du refinancement du groupe : utile pour répondre à un client porteur de ces titres.",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/actualite-bourse/credit-agricole-s-a-rembourse-750-meur-d-obligations-senior-non-preferees-ce7850dfdf81fe23"
+  },
+  {
+   "tag": "Banque",
+   "titre": "La Banque de France abaisse à 0,5 % sa prévision de croissance 2027",
+   "resume": "La Banque de France ramène sa prévision de croissance pour 2027 de 0,9 % à 0,5 %, avec une inflation projetée à 2,9 % et un déficit public estimé à 5,4 % du PIB.",
+   "impact": "Un contexte de croissance faible et d'inflation élevée peut peser sur le budget des ménages : rester attentif aux signes de fragilité financière des clients.",
+   "source": "TF1 Info via Titrespresse",
+   "url": "https://www.titrespresse.com/33327452603/croissance-banque-prevision"
+  },
+  {
    "tag": "Réglementation",
-   "titre": "Impots.gouv.fr suspendu jusqu'au 4 janvier",
-   "resume": "La DGFiP a coupé préventivement ses services en ligne, espaces particulier et professionnel compris, jusqu'au lundi 4 janvier, en raison de cyberattaques répétées. Une tolérance est prévue pour les paiements concernés.",
-   "impact": "Les clients ne pourront pas télécharger d'avis d'imposition ce week-end : prévoir ce délai pour les dossiers de crédit qui en ont besoin.",
+   "titre": "Surendettement : dépôt de dossier simplifié en ligne",
+   "resume": "Un décret publié au Journal officiel du 29 décembre simplifie les démarches de surendettement depuis le 30 décembre : une demande déposée en ligne via un téléservice vérifiant l'identité n'a plus besoin d'être signée.",
+   "impact": "Orienter plus facilement un client en grande difficulté vers la procédure de la Banque de France, désormais plus simple à lancer en ligne.",
    "source": "Moneyvox",
-   "url": "https://www.moneyvox.fr/votre-argent/actualites/111946/performance-des-banques-du-cac-40-site-des-impots-inaccessible-les-3-infos-argent-du-jour"
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111923/ce-qui-change-en-2027-pour-votre-argent-nouveaux-prix-des-tgv-les-3-infos-du-jour"
   }
  ],
  "avertissement": "Actus mises à jour chaque matin · cours mis à jour à l'ouverture de chaque Bourse · à vérifier avant d'en parler à un client."
